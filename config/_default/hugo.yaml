@@ -1,6 +1,6 @@
 baseURL: "https://pitchaimuthume.netlify.app/"
 #languageCode: "ta_IN"
-locale = 'ta_in'
+locale: 'ta_in'
 theme:
   #- Elfaseo
   - hugo-theme-pmistech
