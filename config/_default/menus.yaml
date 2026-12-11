@@ -1,0 +1,29 @@
+menus:
+  main:
+    - name: "🌿 Categories"
+      url: "/categories/"
+      weight: 10
+
+    - name: "🍇 Tags"
+      url: "/tags/"
+      weight: 20
+
+    - name: "👥 About"
+      url: "/pmme-p1-0002/"
+      weight: 30
+
+    - name: "📂 Archives"
+      url: "/archives/"
+      weight: 40
+
+    - name: "📂 Books"
+      url: "/title/"
+      weight: 50
+
+    - name: "📂 Companies"
+      url: "/companies/"
+      weight: 60
+
+    - name: "📂 Tops"
+      url: "/top-posts/"
+      weight: 70

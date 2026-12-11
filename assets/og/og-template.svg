@@ -1,0 +1,25 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title {
+      font-size: 56px;
+      font-weight: 700;
+      fill: #ffffff;
+      font-family: 'Noto Sans Tamil', sans-serif;
+    }
+    .site {
+      font-size: 28px;
+      fill: #cccccc;
+      font-family: 'Noto Sans Tamil', sans-serif;
+    }
+  </style>
+
+  <rect width="100%" height="100%" fill="#0f172a"/>
+
+  <text x="80" y="260" class="title">
+    {{ .Title }}
+  </text>
+
+  <text x="80" y="340" class="site">
+    {{ .Site.Title }}
+  </text>
+</svg>

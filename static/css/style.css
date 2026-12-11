@@ -1,0 +1,88 @@
+
+.bottom-nav {
+    display: none; /* Hide by default */
+}
+
+@media (max-width: 768px) {
+    .bottom-nav {
+        display: flex; /* Show only on smaller screens */
+    }
+}
+
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #333;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.bottom-nav a {
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
+
+.bottom-nav img {
+    /* width: 24px; */
+    /* height: 24px; */
+}
+
+
+
+
+.search-box {
+    margin-top: 15px;
+    text-align: center;
+}
+
+
+.tag-red    { background:#e74c3c; color:white; }
+.tag-blue   { background:#3498db; color:white; }
+.tag-green  { background:#27ae60; color:white; }
+.tag-orange { background:#f39c12; color:white; }
+.tag-purple { background:#9b59b6; color:white; }
+
+
+.svg-container {
+    width: 100%;
+    overflow: auto;
+}
+
+.svg-container svg {
+    width: 100%;
+    height: auto;
+}
+
+
+.button-success,
+        .button-error,
+        .button-warning,
+        .button-secondary {
+            color: white;
+            border-radius: 4px;
+            text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+        }
+
+        .button-success {
+            background: rgb(21, 135, 48);
+            /* this is a green */
+        }
+
+        .button-error {
+            background: rgb(202, 60, 60);
+            /* this is a maroon */
+        }
+
+        .button-warning {
+            background: rgb(180, 94, 16);
+            /* this is an orange */
+        }
+
+        .button-secondary {
+            background: rgb(28, 126, 157);
+            /* this is a blue */
+        }

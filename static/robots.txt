@@ -1,0 +1,20 @@
+# -----------------------------
+# robots.txt for Netlify Site
+# Optimized for social media previews (WhatsApp, Facebook, LinkedIn)
+# -----------------------------
+
+# Allow all bots (including WhatsApp and Facebook) to crawl public pages
+User-agent: *
+Disallow: /admin/        # block private/admin pages
+Disallow: /drafts/       # block draft content if any
+Allow: /
+
+# Ensure OG images and assets are accessible
+Allow: /images/
+Allow: /images/og/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+
+# Optional: Sitemap location (helps bots discover pages)
+Sitemap: https://pitchaimuthume.netlify.app/sitemap.xml

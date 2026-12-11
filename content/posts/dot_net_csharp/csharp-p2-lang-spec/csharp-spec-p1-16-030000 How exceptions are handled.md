@@ -1,0 +1,22 @@
+---
+url: "csharp-spec-p1-16-030000"
+title: "CSharp Specification"
+subtitle: "16-030000 How exceptions are handled"
+date: "2026-12-07 00:37:06"
+description: ""
+chapters:
+  - "CSharp Specification"
+categories:
+  - "Dot Net"
+tags:
+  - "reference"
+  - "value"
+---
+
+- Exceptions are handled by a try statement 
+- When an exception occurs, the system searches for the nearest catch clause that can handle the exception, as determined by the run-time type of the exception
+
+If no matching catch clause is found, one of two things occurs:
+
+1. If the search for a matching catch clause reaches a static constructor (§10.12) or static field initializer, then a System.TypeInitializationException is thrown at the point that triggered the invocation of the static constructor. The inner exception of the System.TypeInitializationException contains the exception that was originally thrown.
+2. If the search for matching catch clauses reaches the code that initially started the thread, then execution of the thread is terminated. The impact of such termination is implementation-defined.

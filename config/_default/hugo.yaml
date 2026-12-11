@@ -1,0 +1,14 @@
+baseURL: "https://pitchaimuthume.netlify.app/"
+languageCode: "ta_IN"
+theme:
+  #- Elfaseo
+  - hugo-theme-pmistech
+
+title: "PM TECH"
+subtitle: "கற்க கசடற"
+description: "எண்ணுவது உயர்வுள்ளல் அறிவியல் ஊக்கம் சிந்தனை கணினி புதினம் இயற்கை"
+
+pagination:
+  pagerSize: 500
+
+nocomment: false

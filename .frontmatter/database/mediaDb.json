@@ -1,0 +1,56 @@
+{
+  "content": {
+    "posts": {
+      "notepadpp": {},
+      "pm-is-tech": {
+        "api": {}
+      },
+      "think-big": {
+        "பகுதி 5 - உச்ச வளர்ச்சி": {}
+      }
+    }
+  },
+  "static": {
+    "img": {
+      "dot_net_asp": {
+        "asp.netcore-respository-pattern.png": {
+          "alt": "asp.netcore-respository-pattern",
+          "caption": "asp.netcore-respository-pattern",
+          "title": "asp.netcore-respository-pattern"
+        },
+        "dot_net_asp_intro.png": {
+          "alt": "",
+          "caption": "",
+          "title": ""
+        },
+        "iqs-p2-azure.png": {
+          "alt": "",
+          "caption": "",
+          "title": ""
+        }
+      },
+      "hms": {
+        "hms-index.png": {
+          "alt": "",
+          "caption": "",
+          "title": ""
+        },
+        "image-1.png": {
+          "alt": "",
+          "caption": "",
+          "title": ""
+        },
+        "image.png": {
+          "alt": "",
+          "caption": "",
+          "title": ""
+        },
+        "ngerek.png": {
+          "alt": "",
+          "caption": "",
+          "title": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,190 @@
+---
+url: "csharp_dot_net-p1-0009"
+title: "Dot Net CSharp"
+subtitle: "Anonymous Method in C#"
+date: "2011-12-12 13:45:10"
+description: ""
+chapters:
+  - "CSharp.Net"
+categories:
+  - "Dot Net"
+tags:
+  - "c"
+  - "net"
+  - "excel"
+---
+
+
+
+**Anonymous Method in C#**
+
+An **anonymous
+method** is a method **without a name**. It is used when you need a small
+piece of code only once, typically when passing a method as a delegate
+argument.
+
+**Syntax**
+
+C#
+
+delegate(parameters)
+
+{
+
+// code
+
+};
+
+**Example**
+
+Without
+anonymous method:
+
+C#
+
+delegate
+void Display();
+
+class
+Program
+
+{
+
+static void
+Show()
+
+{
+
+Console.WriteLine("Hello");
+
+}
+
+static void
+Main()
+
+{
+
+Display d =
+Show;
+
+d();
+
+}
+
+}
+
+With
+anonymous method:
+
+C#
+
+delegate
+void Display();
+
+class
+Program
+
+{
+
+static void
+Main()
+
+{
+
+Display d =
+delegate ()
+
+{
+
+Console.WriteLine("Hello");
+
+};
+
+d();
+
+}
+
+}
+
+**With Parameters**
+
+C#
+
+delegate
+void Add(int a, int b);
+
+Add add =
+delegate (int x, int y)
+
+{
+
+Console.WriteLine(x
+
++ y);
+
+};
+
+add(10, 20);
+
+**Anonymous Method vs Lambda Expression**
+
+Anonymous
+Method:
+
+C#
+
+Func<int,
+int> square = delegate (int x)
+
+{
+
+return x *
+x;
+
+};
+
+Equivalent
+Lambda:
+
+C#
+
+Func<int,
+int> square = x => x * x;
+
+**Why use Lambda instead nowadays?**
+
+Lambda
+expressions are:
+
+- Shorter
+- Easier to read
+- More commonly used in LINQ
+
+Example:
+
+C#
+
+var
+evenNumbers = numbers.Where(x => x % 2 == 0);
+
+instead of:
+
+C#
+
+var
+evenNumbers = numbers.Where(delegate(int x)
+
+{
+
+return x % 2
+== 0;
+
+});
+
+**Simple Interview Answer**
+
+An anonymous
+method is a method without a name that can be assigned to a delegate. It was
+introduced to avoid creating separate methods for small delegate
+implementations. Today, lambda expressions are generally preferred because they
+are more concise and readable.

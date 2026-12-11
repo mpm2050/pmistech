@@ -1,0 +1,24 @@
+---
+url: "sql-p1-0021"
+title: "SQL BASICS"
+subtitle: "0021  HAVING"
+date: "2012-08-13 11:19:10"
+description: ""
+chapters:
+  - "SQL BASICS"
+categories:
+  - "SQL"
+tags:
+  - "group"
+  - "by"
+  - "having"
+  - "sql"
+  - "basics"
+  - "where"
+  - "clause"
+---
+## Definition (வரையறை):
+   group by உபயோகம் செய்யும் பொழுது where CLAUSE உபயோகம் செய்ய முடியாது. அதற்குப் பதிலாக HAVING என்னும் செயலி உபயோகம் செய்யப்படுகிறது.  
+## Syntax (வரைவுவரி):
+   SELECT col_name,aggregate_functions    FROM tab_name    HAVING aggregate_function condition value  
+## Example (உதாரணம்):  SELECT first_name,SUM(salary)   FROM employees GROUP BY first_name     HAVING sum(salary) < 3000;

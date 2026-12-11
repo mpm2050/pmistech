@@ -1,0 +1,25 @@
+---
+
+url: "sql-p1-0037"
+title: "SQL BASICS"
+subtitle: "0037 Server 2005 Start and Stop database engine"
+date: "2011-08-21 07:32:46"
+description: ""
+chapters:
+  - "SQL BASICS"
+categories:
+  - "SQL"
+tags:
+  - "sql server 2005"
+
+---
+
+## How to start and stop database engine in SQL 2005?  
+
+- நாம் sql server configuration manager மூலமாக ஒரு தரவுத்தளத்தை ஆரம்பிக்கவும், நிறுத்தவும் முடியும்.  
+- இதனை start/All Programs/Microsoft SQL Server2005/Configuration Tools/SQL Server Configuration Manager என்ற முறையான கட்டளைபிறப்பிகளின் மூலமாகவும் 
+
+அல்லது 
+
+- விண்டோஸ் 7 ல் start > SQL Server Configuration Manager என தேடினாலும் கிடைக்கும்       
+- இதில் உங்களுக்குத் தேவையான சர்வீஸ் பெயரைத் தேர்ந்தெடுத்து right click செய்து Start, Stop போன்ற கட்டளைகளை பிறப்பிக்க முடியும்.  

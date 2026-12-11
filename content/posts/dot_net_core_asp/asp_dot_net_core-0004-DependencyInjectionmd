@@ -1,0 +1,112 @@
+---
+url: "asp_dot_net_core-0004"
+title: "Dot Net ASP.Net Core"
+
+subtitle: "Dependency Injection"
+description: ""
+
+chapters: 
+    - "ASP.Net Core"
+categories:
+    - "ASP.Net Core"
+tags:
+    - "ASP.Net Core"
+date: "2026-06-30 23:00:00"
+bannerinline: ""
+fmContentType: "ThingBig_Content_TypeV2"
+---
+Great question — understanding **how Dependency Injection (DI)** works *internally* in **ASP.NET Core** will help you write more testable, scalable, and clean architecture code.
+
+---
+
+## 🧠 **What Is Dependency Injection?**
+It’s a design pattern that:
+- Removes hard-coded dependencies from classes
+- Injects them instead from a central configuration (the **DI container**)---
+## 🔍 **How It Works Internally in .NET Core**
+ASP.NET Core uses a **built-in IoC (Inversion of Control) container** — part of the **Microsoft.Extensions.DependencyInjection** namespace.
+Here’s a step-by-step breakdown of what happens internally:---
+### 🔧 1. **Service Registration**
+In `Program.cs` or `Startup.cs`, services are registered:
+```csharp
+builder.Services.AddScoped<IProductService, ProductService>();
+```
+- This registers the **interface and its implementation**
+- `.AddScoped()`, `.AddSingleton()`, and `.AddTransient()` define the **lifetime**
+- These registrations are stored in a **ServiceCollection** (a list of `ServiceDescriptor` objects)
+```csharp
+public class ServiceDescriptor
+{
+    public Type ServiceType { get; }
+    public Type ImplementationType { get; }
+    public object ImplementationInstance { get; }
+    public Func<IServiceProvider, object> ImplementationFactory { get; }
+    public ServiceLifetime Lifetime { get; }
+}
+```
+---
+### 🧱 2. **Build the Container**
+```csharp
+var app = builder.Build();
+```
+Internally calls:
+```csharp
+builder.Services.BuildServiceProvider();
+```
+This returns an instance of `IServiceProvider`, which:
+- Stores all registered services
+- Knows how to **resolve** and **inject dependencies**---
+### 📦 3. **Dependency Resolution (at runtime)**
+When a controller or service is created (e.g., via routing or middleware), the framework:
+- Looks at the constructor
+- Finds parameters (`IProductService`, etc.)
+- Asks the `IServiceProvider` to resolve each one
+```csharp
+public class ProductController : Controller
+{
+    private readonly IProductService _productService;
+    public ProductController(IProductService productService)
+    {
+        _productService = productService; // Injected from container
+    }
+}
+```
+The container:
+- Resolves dependencies **recursively**
+- Uses constructor injection (default)
+- Manages object **lifetimes** based on scope---
+### 🔁 4. **Lifetime Management**
+| Lifetime  | Scope                                  |
+| --------- | -------------------------------------- |
+| Singleton | One instance for entire app            |
+| Scoped    | One per HTTP request                   |
+| Transient | New instance every time it's requested |
+The container **tracks** object creation and disposal:
+- `Scoped` services are disposed at the end of the request
+- `Singleton` instances live for the whole app lifetime---
+## 🧪 Internals (Advanced)
+- ASP.NET Core injects `IServiceProvider` into middleware and MVC internals
+- The default DI container is **simple** (no property injection, no named services)
+- You can replace it with more advanced containers like **Autofac**, **Castle Windsor**, etc.
+
+---
+
+## 🧩 Simplified Diagram
+```
+Program.cs
+ └── ServiceCollection (Register services)
+       └── BuildServiceProvider() → IServiceProvider
+             └── Used by MVC, Middleware, Controllers
+                      └── Constructor Injection
+```
+---
+## ✅ Summary
+| Step | What Happens                                  |
+| ---- | --------------------------------------------- |
+| 1    | Register services in `IServiceCollection`     |
+| 2    | Build `IServiceProvider` (DI container)       |
+| 3    | Resolve and inject dependencies automatically |
+| 4    | Manage object lifetimes and disposal          |---
+Would you like:
+- A **real code example** with scoped vs transient behavior?
+- Or how to **write a custom service provider** or use **Autofac** for advanced scenarios?

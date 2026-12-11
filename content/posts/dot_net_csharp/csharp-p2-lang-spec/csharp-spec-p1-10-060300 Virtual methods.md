@@ -1,0 +1,14 @@
+---
+url: "csharp-spec-p1-10-060300"
+title: "CSharp Specification"
+subtitle: "10-060300 Virtual methods"
+date: "2026-12-07 01:05:39"
+description: ""
+chapters:
+  - "CSharp Specification"
+categories:
+  - "Dot Net"
+tags:
+  - "reference"
+  - "value"
+---

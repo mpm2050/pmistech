@@ -1,0 +1,245 @@
+{
+  "$schema": "https://frontmatter.codes/frontmatter.schema.json",
+  "frontMatter.framework.id": "hugo",
+  "frontMatter.content.publicFolder": "static",
+  "frontMatter.preview.host": "http://localhost:1313",
+  {
+  "frontMatter.content.fileName": "${slug}"
+},
+  "frontMatter.content.pageFolders": [
+    {
+      "title": "ai",
+      "path": "[[workspace]]/content/posts/ai"
+    },
+    {
+      "title": "api",
+      "path": "[[workspace]]/content/posts/api"
+    },
+    {
+      "title": "astro",
+      "path": "[[workspace]]/content/posts/astro"
+    },
+    {
+      "title": "azure",
+      "path": "[[workspace]]/content/posts/azure"
+    },
+    {
+      "title": "coding_test",
+      "path": "[[workspace]]/content/posts/coding_test"
+    },
+    {
+      "title": "companies",
+      "path": "[[workspace]]/content/posts/companies"
+    },
+    {
+      "title": "designPatterns",
+      "path": "[[workspace]]/content/posts/designPatterns"
+    },
+    {
+      "title": "developer",
+      "path": "[[workspace]]/content/posts/developer"
+    },
+    {
+      "title": "docker",
+      "path": "[[workspace]]/content/posts/docker"
+    },
+    {
+      "title": "dot_net_ado",
+      "path": "[[workspace]]/content/posts/dot_net_ado"
+    },
+    {
+      "title": "dot_net_asp",
+      "path": "[[workspace]]/content/posts/dot_net_asp"
+    },
+    {
+      "title": "dot_net_basic",
+      "path": "[[workspace]]/content/posts/dot_net_basic"
+    },
+    {
+      "title": "dot_net_core",
+      "path": "[[workspace]]/content/posts/dot_net_core"
+    },
+    {
+      "title": "dot_net_core_asp",
+      "path": "[[workspace]]/content/posts/dot_net_core_asp"
+    },
+    {
+      "title": "entity_framework",
+      "path": "[[workspace]]/content/posts/entity_framework"
+    },
+    {
+      "title": "html",
+      "path": "[[workspace]]/content/posts/html"
+    },
+    {
+      "title": "iis",
+      "path": "[[workspace]]/content/posts/iis"
+    },
+    {
+      "title": "IQs",
+      "path": "[[workspace]]/content/posts/IQs"
+    },
+    {
+      "title": "iqs-100",
+      "path": "[[workspace]]/content/posts/iqs-100"
+    },
+    {
+      "title": "IQs-technology",
+      "path": "[[workspace]]/content/posts/IQs-technology"
+    },
+    {
+      "title": "kubernetes",
+      "path": "[[workspace]]/content/posts/kubernetes"
+    },
+    {
+      "title": "microservice",
+      "path": "[[workspace]]/content/posts/microservice"
+    },
+    {
+      "title": "myself",
+      "path": "[[workspace]]/content/posts/myself"
+    },
+    {
+      "title": "NotepadPP",
+      "path": "[[workspace]]/content/posts/NotepadPP"
+    },
+    {
+      "title": "oops",
+      "path": "[[workspace]]/content/posts/oops"
+    },
+    {
+      "title": "projectmanagement",
+      "path": "[[workspace]]/content/posts/projectmanagement"
+    },
+    {
+      "title": "projects",
+      "path": "[[workspace]]/content/posts/projects"
+    },
+    {
+      "title": "sdlc",
+      "path": "[[workspace]]/content/posts/sdlc"
+    },
+    {
+      "title": "software-architecture",
+      "path": "[[workspace]]/content/posts/software-architecture"
+    },
+    {
+      "title": "software-design",
+      "path": "[[workspace]]/content/posts/software-design"
+    },
+    {
+      "title": "software-security",
+      "path": "[[workspace]]/content/posts/software-security"
+    },
+    {
+      "title": "sql",
+      "path": "[[workspace]]/content/posts/sql"
+    },
+    {
+      "title": "system-design",
+      "path": "[[workspace]]/content/posts/system-design"
+    },
+    {
+      "title": "top10",
+      "path": "[[workspace]]/content/posts/top10"
+    },
+    {
+      "title": "ttak",
+      "path": "[[workspace]]/content/posts/ttak"
+    },
+    {
+      "title": "uds",
+      "path": "[[workspace]]/content/posts/uds"
+    },
+    {
+      "title": "work-culture",
+      "path": "[[workspace]]/content/posts/work-culture"
+    },
+    {
+      "title": "angular",
+      "path": "[[workspace]]/content/posts/angular"
+    }
+  ],
+
+"frontMatter.dashboard.content.card.fields.title": "subtitle", // string or null (null to hide the title)
+"frontMatter.dashboard.content.card.fields.description": "altDescription", // string or null (null to hide the description)
+"frontMatter.dashboard.content.card.fields.state": true, // Show/hide the state/draft status. Set to false to hide it.
+"frontMatter.dashboard.content.card.fields.date": false, //  Set to false to hide the date.
+  
+  "frontMatter.taxonomy.contentTypes": [
+    {
+      "name": "default",
+      "pageBundle": false,
+      "previewPath": null,
+      "fields": [
+        {
+          "title": "Title",
+          "name": "title",
+          "type": "string"
+        },
+        {
+          "title": "Description",
+          "name": "description",
+          "type": "string"
+        },
+        {
+          "title": "Publishing date",
+          "name": "date",
+          "type": "datetime",
+          "default": "{{now}}",
+          "isPublishDate": true
+        },
+        {
+          "title": "Content preview",
+          "name": "preview",
+          "type": "image"
+        },
+        {
+          "title": "Is in draft",
+          "name": "draft",
+          "type": "draft"
+        },
+        {
+          "title": "Tags",
+          "name": "tags",
+          "type": "tags"
+        },
+        {
+          "title": "Categories",
+          "name": "categories",
+          "type": "categories"
+        },
+        {
+          "title": "url",
+          "name": "url",
+          "type": "string"
+        },
+        {
+          "title": "subtitle",
+          "name": "subtitle",
+          "type": "string"
+        },
+        {
+          "title": "companies",
+          "name": "companies",
+          "type": "choice"          
+        },
+        {
+          "title": "bannerinline",
+          "name": "bannerinline",
+          "type": "string"
+        },
+        {
+          "title": "fmContentType",
+          "name": "fmContentType",
+          "type": "string"
+        }
+      ]
+    }
+  ],
+  "frontMatter.media.defaultSorting": "LastModifiedDesc",
+  "frontMatter.taxonomy.commaSeparatedFields": [],
+  "frontMatter.taxonomy.dateFormat": "YYYY-MM-DD HH:mm:ss",
+  "frontMatter.taxonomy.quoteStringValues": true
+   
+}

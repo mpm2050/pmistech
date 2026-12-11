@@ -1,0 +1,21 @@
+---
+url: "sql-p1-0020"
+title: "SQL BASICS"
+subtitle: "0020  Group By"
+date: "2012-08-13 10:51:18"
+description: ""
+chapters:
+  - "SQL BASICS"
+categories:
+  - "SQL"
+tags:
+  - "group"
+  - "by"
+  - "sql"
+  - "basics"
+---
+## Definition (வரையறை):
+   Group By – என்பது விளைவுக் கணத்தை குறிபிட்ட தரவுநிரல் (data column) அடிப்படையில் குழுக்களாக மாற்ற உதவுகிறது. இதில் கண்டிப்பாக ஒரு AGGREGATED Function உபயோகம் செய்யப்பட வேண்டும்.  
+## Syntax (வரைவுவரி):
+  SELECT col_name_tobeaggregate,aggrigate_functions   FROM table_name GROUP BY col_name;  
+## Example (உதாரணம்):  SELECT first_name,SUM(salary)   FROM employees GROUP BY first_name;

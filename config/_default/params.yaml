@@ -1,0 +1,27 @@
+params:
+  sidebartitle: "PMTECH"
+  sidebartagline: "Learning is a lifelong journey"
+  sidebarphoto: "images/icons/icon-128x128.png"
+
+  description: "எண்ணுவது உயர்வுள்ளல் அறிவியல் ஊக்கம் சிந்தனை கணினி புதினம் இயற்கை"
+
+  socialsharing: true
+
+  gaid: "G-FK53Q70E2W"
+
+  defaultImage: "https://pitchaimuthume.netlify.app/og/pmme-og-v2-1200x630.jpg"
+
+  shareButtons:
+    networks:
+      - whatsapp
+      - linkedin
+      - twitter
+      - email
+      - reddit
+      - facebook
+    size: small
+    icon: solid
+    buttonMargin: "0.2em"
+  goatcounter_credential:
+      - domain: "pitchaimuthume"
+        auth_key: "e0969rr1awcg19wd32w7ij4ui3ydakvdsvii118g59xeekj8gy"
