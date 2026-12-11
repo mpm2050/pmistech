@@ -1,0 +1,6 @@
+[submodule "themes/hugo-theme-pmistech"]
+	path = themes/hugo-theme-pmistech
+	url = https://github.com/mpm2050/hugo-theme-pmistech.git
+[submodule "samplecodes"]
+	path = samplecodes
+	url = https://github.com/mpm2050/pmistech-samplecodes.git
