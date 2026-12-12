@@ -19,6 +19,8 @@ fmContentType: "ThingBig_Content_TypeV2"
 
 * We may have existing Apps running for around 10+ years, But how we can extend existing application to 
 AI architecture.
+
+
 ```mermaid
 graph LR
     A[ExApp]-->|Traditional \nResports| B(MCP Server)
