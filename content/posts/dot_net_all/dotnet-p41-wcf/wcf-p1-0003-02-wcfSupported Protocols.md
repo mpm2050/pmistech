@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0003-02
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle:  0003-02 Supported Protocols
 date: 2012-03-28 03:11:55
 description: ""

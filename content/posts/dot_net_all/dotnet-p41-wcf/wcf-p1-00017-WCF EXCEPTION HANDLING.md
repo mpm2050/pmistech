@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0017
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: 17. WCF EXCEPTION HANDLING
 date: 2012-04-11 01:15:20
 description: ""

@@ -2,7 +2,7 @@
 ---
 
 url: "wpf-p1-0003"
-title: "Dot Net WPF"
+title: "Dot NET"
 subtitle: "0003. WPF Architecture"
 date: "2012-10-26 01:26:48"
 description: ""

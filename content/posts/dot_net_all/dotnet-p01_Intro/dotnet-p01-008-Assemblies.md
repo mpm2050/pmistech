@@ -2,12 +2,12 @@
 ---
 
 url: "dotnet-p01-008"
-title: "Dot Net Introducing Dot NET"
+title: "Dot NET"
 subtitle: "008: Assemblies"
 date: "2018-12-18 11:19:36"
 description: ""
 chapters:
-  - "Dot Net Introducing Dot NET"
+  - "Introducing Dot NET"
 categories:
   - "Dot Net"
 tags:

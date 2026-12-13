@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0002
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: WCF vs Web Services
 date: 2012-02-02 20:01:00
 description: ""

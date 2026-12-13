@@ -2,7 +2,7 @@
 ---
 
 url: wpf-p1-0013
-title: WPF
+title: "Dot NET"
 subtitle: "0013. WPF Control Templates"
 date: 2026-12-04 18:10:36
 description: ""

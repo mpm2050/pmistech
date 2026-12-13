@@ -2,7 +2,7 @@
 ---
 
 url: wpf-p1-0012
-title: WPF
+title: "Dot NET"
 subtitle: "0012. WPF Styles"
 date: 2026-12-04 18:10:36
 description: ""

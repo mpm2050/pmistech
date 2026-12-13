@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0000
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: What is WCF
 date: 2012-04-11 01:15:20
 description: ""

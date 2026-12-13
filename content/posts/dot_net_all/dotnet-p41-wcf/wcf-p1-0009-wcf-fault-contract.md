@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0009
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: WCF Fault Contract நிரல் பிழை ஒப்பந்தி
 date: 2019-05-26 03:29:00
 description: ""

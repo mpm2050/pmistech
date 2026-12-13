@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0004-04
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: 0004-04 WCF ARCHITECTURE ActivationHosting
 date: 2012-04-05 03:20:51
 description: ""

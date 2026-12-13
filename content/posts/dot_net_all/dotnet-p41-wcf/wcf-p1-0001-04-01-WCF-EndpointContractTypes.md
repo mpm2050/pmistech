@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0004-01
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: 0004-01 Fundamental - EndPoint Contract Types
 date: 2012-04-11 01:15:20
 description: ""

@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0007
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: 0007 WCF Hosting
 date: 2012-04-12 07:30:49
 description: ""

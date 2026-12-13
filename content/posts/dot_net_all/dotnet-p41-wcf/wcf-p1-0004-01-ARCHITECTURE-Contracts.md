@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0004-01
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: 0004-01 WCF ARCHITECTURE Contracts
 date: 2012-04-05 03:20:51
 description: ""

@@ -2,7 +2,7 @@
 ---
 
 url: "wpf-p1-0005"
-title: "Dot Net WPF"
+title: "Dot NET"
 subtitle: "0005. WPF Layouts"
 date: "2012-10-26 01:25:27"
 description: ""

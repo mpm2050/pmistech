@@ -2,7 +2,7 @@
 ---
 
 url: "wpf-p1-0011"
-title: "Dot Net WPF"
+title: "Dot NET"
 subtitle: "0011. WPF Resources"
 date: "2026-12-04 18:08:33"
 description: ""

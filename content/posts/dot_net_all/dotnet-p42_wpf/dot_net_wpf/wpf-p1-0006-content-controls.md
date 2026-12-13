@@ -2,7 +2,7 @@
 ---
 
 url: "wpf-p1-0004"
-title: "Dot Net WPF"
+title: "Dot NET"
 subtitle: "0004. WPF Content & Controls"
 date: "2012-10-26 01:29:21"
 description: ""

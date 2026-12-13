@@ -1,11 +1,11 @@
 ---
 url: "dotnet-p21-462"
-title: "Dot Net Graphics"
+title: "Dot NET"
 subtitle: "462: Writing Binary Data with BinaryWriter"
 date: "2026-12-11 14:31:42"
 description: ""
 chapters:
-  - "Dot Net Graphics"
+  - "Graphics"
 categories:
   - "Dot Net"
 tags:

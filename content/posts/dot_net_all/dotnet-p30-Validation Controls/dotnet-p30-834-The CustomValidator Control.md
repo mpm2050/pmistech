@@ -2,12 +2,12 @@
 ---
 
 url: "dotnet-p30-834"
-title: "Dot Net Validation Controls in ASP Dot Net 2 0"
+title: "Dot NET"
 subtitle: "834: The CustomValidator Control"
 date: "2018-12-18 11:19:39"
 description: ""
 chapters:
-  - "Dot Net Validation Controls in ASP Dot Net 2 0"
+  - "Validation Controls in ASP Dot Net 2 0"
 categories:
   - "Dot Net"
 tags:

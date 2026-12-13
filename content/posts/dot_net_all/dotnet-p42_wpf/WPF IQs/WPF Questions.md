@@ -2,7 +2,7 @@
 ---
 
 url: "wpf-iqs-p1-0001"
-title:  "WPF IQs"
+title: "Dot NET"
 subtitle: "XAML"
 description: " "
 chapters: 

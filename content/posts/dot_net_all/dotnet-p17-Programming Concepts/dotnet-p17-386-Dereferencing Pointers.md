@@ -2,12 +2,12 @@
 ---
 
 url: "dotnet-p17-386"
-title: "Dot Net Understanding Programming Concepts"
+title: "Dot NET"
 subtitle: "386: Dereferencing Pointers"
 date: "2018-12-18 11:19:38"
 description: ""
 chapters:
-  - "Dot Net Understanding Programming Concepts"
+  - "Understanding Programming Concepts"
 categories:
   - "Dot Net"
 tags:

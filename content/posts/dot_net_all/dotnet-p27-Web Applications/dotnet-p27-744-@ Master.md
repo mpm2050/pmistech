@@ -2,12 +2,12 @@
 ---
 
 url: "dotnet-p27-744"
-title: "Dot Net Web Applications in ASP Dot Net"
+title: "Dot NET"
 subtitle: "744: @ Master"
 date: "2018-12-18 11:19:39"
 description: ""
 chapters:
-  - "Dot Net Web Applications in ASP Dot Net"
+  - "Web Applications in ASP Dot Net"
 categories:
   - "Dot Net"
 tags:

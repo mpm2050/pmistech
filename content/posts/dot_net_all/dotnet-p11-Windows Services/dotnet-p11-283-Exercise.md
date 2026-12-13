@@ -1,11 +1,11 @@
 ---
 url: "dotnet-p11-283"
-title: "Dot Net Writing Windows Services"
+title: "Dot NET"
 subtitle: "283: Exercise"
 date: "2018-12-18 11:19:37"
 description: ""
 chapters:
-  - "Dot Net Writing Windows Services"
+  - "Writing Windows Services"
 categories:
   - "Dot Net"
 tags:

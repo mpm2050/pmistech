@@ -2,7 +2,7 @@
 ---
 
 url: "wpf-p1-0008"
-title: "Dot Net WPF"
+title: "Dot NET"
 subtitle: "0008. WPF Data Binding"
 date: "2026-12-04 17:59:17"
 description: ""

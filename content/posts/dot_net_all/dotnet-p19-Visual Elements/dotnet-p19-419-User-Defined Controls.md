@@ -1,11 +1,11 @@
 ---
 url: "dotnet-p19-419"
-title: "Dot Net Visual Elements"
+title: "Dot NET"
 subtitle: "419: User-Defined Controls"
 date: "2018-12-18 11:19:38"
 description: ""
 chapters:
-  - "Dot Net Visual Elements"
+  - "Visual Elements"
 categories:
   - "Dot Net"
 tags:

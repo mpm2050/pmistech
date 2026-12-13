@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0010
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: Endponts
 date: 2012-03-19 19:13:51
 description: ""

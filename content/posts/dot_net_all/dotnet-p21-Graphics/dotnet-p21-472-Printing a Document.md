@@ -1,11 +1,11 @@
 ---
 url: "dotnet-p21-472"
-title: "Dot Net Graphics"
+title: "Dot NET"
 subtitle: "472: Printing a Document"
 date: "2026-12-11 14:31:42"
 description: ""
 chapters:
-  - "Dot Net Graphics"
+  - "Graphics"
 categories:
   - "Dot Net"
 tags:

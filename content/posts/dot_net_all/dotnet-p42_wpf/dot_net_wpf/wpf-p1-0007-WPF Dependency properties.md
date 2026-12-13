@@ -2,7 +2,7 @@
 ---
 
 url: "wpf-p1-0007"
-title: "Dot Net WPF"
+title: "Dot NET"
 subtitle: "0007 WPF Dependency properties"
 date: "2012-10-26 01:29:21"
 description: ""

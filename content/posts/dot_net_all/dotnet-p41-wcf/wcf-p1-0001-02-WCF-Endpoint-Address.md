@@ -2,7 +2,7 @@
 ---
 
 url: wcf-p1-0001-02
-title: "Dot Net WCF"
+title: "Dot NET"
 subtitle: 0001-02 Fundamental - EndPoint Address
 date: 2012-04-11 01:15:20
 description: ""

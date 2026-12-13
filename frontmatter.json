@@ -86,11 +86,7 @@
         {
           "title": "title",
           "name": "title",
-          "type": "choice",
-          "multiple": true,
-          "choices": [
-            "Coding Test 01"
-          ]
+          "type": "string"
         },
         {
           "title": "subtitle",
