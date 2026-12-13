@@ -3,9 +3,145 @@
   "frontMatter.framework.id": "hugo",
   "frontMatter.content.publicFolder": "static",
   "frontMatter.preview.host": "http://localhost:1313",
-  {
-  "frontMatter.content.fileName": "${slug}"
-},
+
+  "frontMatter.taxonomy.contentTypes": [
+    {
+      "name": "default",
+      "pageBundle": false,
+      "previewPath": null,
+      "fields": [
+        {
+          "title": "Title",
+          "name": "title",
+          "type": "string"
+        },
+        {
+          "title": "Description",
+          "name": "description",
+          "type": "string"
+        },
+        {
+          "title": "Publishing date",
+          "name": "date",
+          "type": "datetime",
+          "default": "{{now}}",
+          "isPublishDate": true
+        },
+        {
+          "title": "Content preview",
+          "name": "preview",
+          "type": "image"
+        },
+        {
+          "title": "Is in draft",
+          "name": "draft",
+          "type": "draft"
+        },
+        {
+          "title": "Tags",
+          "name": "tags",
+          "type": "tags"
+        },
+        {
+          "title": "Categories",
+          "name": "categories",
+          "type": "categories"
+        },
+        {
+          "title": "url",
+          "name": "url",
+          "type": "string"
+        },
+        {
+          "title": "subtitle",
+          "name": "subtitle",
+          "type": "string"
+        },
+        {
+          "title": "companies",
+          "name": "companies",
+          "type": "choice"          
+        },
+        {
+          "title": "bannerinline",
+          "name": "bannerinline",
+          "type": "string"
+        },
+        {
+          "title": "fmContentType",
+          "name": "fmContentType",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "ThingBig_Content_TypeV2",
+      "pageBundle": false,
+      "fields": [
+        {
+          "title": "url",
+          "name": "url",
+          "type": "string"
+        },
+        {
+          "title": "title",
+          "name": "title",
+          "type": "choice",
+          "multiple": true,
+          "choices": [
+            "Coding Test 01"
+          ]
+        },
+        {
+          "title": "subtitle",
+          "name": "subtitle",
+          "type": "string"
+        },
+        {
+          "title": "description",
+          "name": "description",
+          "type": "string"
+        },
+        {
+          "title": "chapters",
+          "name": "chapters",
+          "type": "choice",
+          "multiple": true,
+          "choices": [
+            "Coding Test 01"
+          ]
+        },
+        {
+          "title": "categories",
+          "name": "categories",
+          "type": "categories"
+        },
+        {
+          "title": "tags",
+          "name": "tags",
+          "type": "tags"
+        },
+        {
+          "title": "date",
+          "name": "date",
+          "type": "datetime"
+        },
+        {
+          "title": "bannerinline",
+          "name": "bannerinline",
+          "type": "string"
+        },
+        {
+          "title": "fmContentType",
+          "name": "fmContentType",
+          "type": "string"
+        }
+      ]
+    }
+  ],
+ 
+  "frontMatter.content.fileName": "${slug}",
+
   "frontMatter.content.pageFolders": [
     {
       "title": "ai",
@@ -14,10 +150,6 @@
     {
       "title": "api",
       "path": "[[workspace]]/content/posts/api"
-    },
-    {
-      "title": "astro",
-      "path": "[[workspace]]/content/posts/astro"
     },
     {
       "title": "azure",
@@ -30,10 +162,6 @@
     {
       "title": "companies",
       "path": "[[workspace]]/content/posts/companies"
-    },
-    {
-      "title": "designPatterns",
-      "path": "[[workspace]]/content/posts/designPatterns"
     },
     {
       "title": "developer",
@@ -166,77 +294,7 @@
 "frontMatter.dashboard.content.card.fields.state": true, // Show/hide the state/draft status. Set to false to hide it.
 "frontMatter.dashboard.content.card.fields.date": false, //  Set to false to hide the date.
   
-  "frontMatter.taxonomy.contentTypes": [
-    {
-      "name": "default",
-      "pageBundle": false,
-      "previewPath": null,
-      "fields": [
-        {
-          "title": "Title",
-          "name": "title",
-          "type": "string"
-        },
-        {
-          "title": "Description",
-          "name": "description",
-          "type": "string"
-        },
-        {
-          "title": "Publishing date",
-          "name": "date",
-          "type": "datetime",
-          "default": "{{now}}",
-          "isPublishDate": true
-        },
-        {
-          "title": "Content preview",
-          "name": "preview",
-          "type": "image"
-        },
-        {
-          "title": "Is in draft",
-          "name": "draft",
-          "type": "draft"
-        },
-        {
-          "title": "Tags",
-          "name": "tags",
-          "type": "tags"
-        },
-        {
-          "title": "Categories",
-          "name": "categories",
-          "type": "categories"
-        },
-        {
-          "title": "url",
-          "name": "url",
-          "type": "string"
-        },
-        {
-          "title": "subtitle",
-          "name": "subtitle",
-          "type": "string"
-        },
-        {
-          "title": "companies",
-          "name": "companies",
-          "type": "choice"          
-        },
-        {
-          "title": "bannerinline",
-          "name": "bannerinline",
-          "type": "string"
-        },
-        {
-          "title": "fmContentType",
-          "name": "fmContentType",
-          "type": "string"
-        }
-      ]
-    }
-  ],
+ 
   "frontMatter.media.defaultSorting": "LastModifiedDesc",
   "frontMatter.taxonomy.commaSeparatedFields": [],
   "frontMatter.taxonomy.dateFormat": "YYYY-MM-DD HH:mm:ss",

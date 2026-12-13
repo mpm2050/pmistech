@@ -1,7 +1,7 @@
 ---
 url: "csharp_dot_net-p1-0005"
 title: "Dot Net CSharp"
-subtitle: "C# Delegates - ஒப்படைவி(கள்)"
+subtitle: "C# Delegates"
 date: "2013-01-13 17:04:39"
 description: ""
 chapters:
@@ -9,9 +9,9 @@ chapters:
 categories:
   - "Dot Net"
 tags:
-  - "c"
-  - "net"
+  - "cSharp net"
   - "delegates"
+  - ஒப்படைவி
 ---
 
 

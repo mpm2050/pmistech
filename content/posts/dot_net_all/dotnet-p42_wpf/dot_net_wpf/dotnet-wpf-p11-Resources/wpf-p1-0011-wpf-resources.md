@@ -12,13 +12,17 @@ categories:
   - "Dot Net WPF"
 tags:
   - "wpf"
+  - Resources
 
 ---
 
 ## 1. What are WPF Resources?
+
 WPF Resources are reusable objects that can be defined once and used multiple times throughout an application.
 Resources help avoid code duplication and maintain a consistent UI design.
+
 Examples:
+
 - Colors
 - Brushes
 - Styles
@@ -27,23 +31,31 @@ Examples:
 - Fonts
 - Data objects
 - Control configurations
+
+
 WPF provides two important resource types:
+
 1. StaticResource
 2. DynamicResource
 
 ---
 
 ## 2. Types of WPF Resources
+
 | Resource Type | Description |
 |---|---|
 | StaticResource | Resolves a resource when the XAML is loaded. |
 | DynamicResource | Resolves a resource dynamically when needed and can respond to resource changes. |
+
 ### 2.1 StaticResource
+
 - Resource is resolved during XAML loading.
 - Suitable for resources that do not change at runtime.
 - Provides efficient resource lookup.
 - Generally cannot reference resources defined later in the same resource dictionary.
+
 Example:
+
 ```xml
 <Window.Resources>
     <SolidColorBrush x:Key="PrimaryBrush"
@@ -54,12 +66,16 @@ Example:
             Background="{StaticResource PrimaryBrush}"/>
 </Grid>
 ```
+
 ### 2.2 DynamicResource
+
 - Resource is resolved dynamically.
 - Supports runtime resource changes.
 - Useful for themes and dynamically changing UI properties.
 - Can reference resources defined later in a resource dictionary.
+
 Example:
+
 ```xml
 <Window.Resources>
     <SolidColorBrush x:Key="PrimaryBrush"
@@ -82,8 +98,11 @@ WPF resources can be declared at different levels.
 | Application Resources | Entire application | Available across application windows. |
 | ResourceDictionary | Reusable resource collection | Allows sharing resources between multiple files. |
 | Theme Resources | Theme-related scope | Used for theme-specific resources and control styling. |
+
 ### 3.1 Element-Level Resources
+
 Resources are available to the element and its descendants.
+
 ```xml
 <Grid>
     <Grid.Resources>
@@ -95,7 +114,9 @@ Resources are available to the element and its descendants.
 </Grid>
 ```
 ### 3.2 Window-Level Resources
+
 Resources are available throughout the current window.
+
 ```xml
 <Window.Resources>
     <SolidColorBrush x:Key="PrimaryColor"
@@ -106,9 +127,13 @@ Resources are available throughout the current window.
             Background="{StaticResource PrimaryColor}"/>
 </Grid>
 ```
+
 ### 3.3 Application-Level Resources
+
 Resources are available throughout the application.
+
 **App.xaml**
+
 ```xml
 <Application.Resources>
     <SolidColorBrush x:Key="PrimaryColor"
@@ -126,8 +151,10 @@ Use the resource in any window:
 ## 4. ResourceDictionary
 ResourceDictionary is a collection that stores reusable WPF resources.
 It helps organize styles, brushes, templates, and other resources into separate XAML files.
+
 Example project structure:
-```text
+
+```goat
 WpfApplication
 │
 ├── App.xaml
@@ -140,6 +167,7 @@ WpfApplication
     └── Templates.xaml
 ```
 ### Colors.xaml
+
 ```xml
 <ResourceDictionary
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -151,7 +179,9 @@ WpfApplication
 </ResourceDictionary>
 ```
 ### App.xaml
+
 Merge the external resource dictionary:
+
 ```xml
 <Application.Resources>
     <ResourceDictionary>
@@ -169,13 +199,18 @@ Now these resources can be accessed throughout the application.
 ---
 
 ## 5. Merged Resource Dictionaries
+
 Merged Resource Dictionaries allow multiple resource files to be combined into one resource collection.
+
 Advantages:
+
 - Organizes resources into separate files.
 - Supports reusable application themes.
 - Simplifies resource maintenance.
 - Avoids large App.xaml files.
+
 Example:
+
 ```xml
 <ResourceDictionary.MergedDictionaries>
     <ResourceDictionary Source="Colors.xaml"/>
@@ -187,6 +222,7 @@ Example:
 ---
 
 ## 6. StaticResource vs DynamicResource
+
 This is one of the most important WPF interview questions.
 | Feature | StaticResource | DynamicResource |
 |---|---|---|
@@ -197,7 +233,9 @@ This is one of the most important WPF interview questions.
 | Resource Declaration Order | Generally must be declared before usage in the same dictionary | Can reference later declarations |
 | Memory Usage | Generally lower overhead | Has additional expression overhead |
 | Example | Fixed colors and brushes | Runtime themes |
+
 ### Example: Changing Resources at Runtime
+
 ```xml
 <Window.Resources>
     <SolidColorBrush x:Key="ThemeBrush"
@@ -207,22 +245,30 @@ This is one of the most important WPF interview questions.
 ```
 C#:
 ```csharp
+
 Resources["ThemeBrush"] =
     new SolidColorBrush(Colors.Red);
+
 ```
 The Grid background changes to red because it uses DynamicResource.
 
 ---
 
 ## 7. Accessing Resources from C#
+
 WPF resources can also be accessed programmatically.
+
 ### FindResource()
+
 Searches for a resource and throws an exception if it cannot be found.
+
 ```csharp
 var brush = (SolidColorBrush)
     FindResource("PrimaryColor");
 ```
+
 ### TryFindResource()
+
 Searches for a resource and returns null if it cannot be found.
 ```csharp
 var brush = TryFindResource("PrimaryColor");
@@ -232,8 +278,10 @@ if (brush != null)
 }
 ```
 ### Resource Lookup Scope
+
 WPF resource lookup generally follows this order:
-```text
+
+```goat
 Element Resources
        |
        v
@@ -251,6 +299,7 @@ Theme Resources
        v
 System Resources
 ```
+
 The first matching resource is used.
 
 ---
@@ -263,7 +312,9 @@ The first matching resource is used.
 | Reusability | Yes | Yes | Yes |
 | Example | SolidColorBrush | Button Style | ControlTemplate |
 | Defined Using | ResourceDictionary | Style | ControlTemplate / DataTemplate |
+
 Example combining all three:
+
 ```xml
 <Window.Resources>
     <!-- Resource -->
@@ -289,13 +340,17 @@ Example combining all three:
 ---
 
 ## 9. System Resources
+
 WPF provides system resources for accessing operating system settings.
 Examples include:
+
 - System colors.
 - System fonts.
 - System parameters.
 - System metrics.
+
 Example:
+
 ```xml
 <Button Content="Submit"
         Background="{DynamicResource {x:Static SystemColors.ControlBrushKey}}"/>
@@ -305,6 +360,7 @@ This allows an application to use system-defined colors.
 ---
 
 ## 10. Important WPF Resource Interview Questions
+
 | No. | Interview Question | Short Answer |
 |---|---|---|
 | 1 | What are WPF Resources? | Reusable objects stored in resource collections. |
@@ -329,6 +385,7 @@ This allows an application to use system-defined colors.
 ---
 
 ## 11. Quick Interview Revision
+
 | Concept | Remember |
 |---|---|
 | Resources | Reusable Objects |
@@ -342,7 +399,9 @@ This allows an application to use system-defined colors.
 | FindResource | Throws if Missing |
 | TryFindResource | Returns Null if Missing |
 | System Resources | OS-Level Resources |
+
 ### Most Important Interview Topics
+
 Focus on these seven concepts:
 1. StaticResource vs DynamicResource.
 2. ResourceDictionary.
@@ -351,5 +410,6 @@ Focus on these seven concepts:
 5. Resource Lookup Order.
 6. FindResource vs TryFindResource.
 7. Resources vs Styles vs Templates.
+
 **Interview Tip:** A common practical interview question is: *How would you implement Light Mode and Dark Mode in a WPF application?*
 The expected answer is to use ResourceDictionary files for different themes and DynamicResource for properties that must update when the theme changes.
