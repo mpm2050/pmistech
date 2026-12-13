@@ -7,7 +7,7 @@ subtitle: "006: Common Type System"
 date: "2018-12-18 11:19:36"
 description: ""
 chapters:
-  - "Introducing Dot NET"
+  - "01 Introducing Dot NET"
 categories:
   - "Dot Net"
 tags:
