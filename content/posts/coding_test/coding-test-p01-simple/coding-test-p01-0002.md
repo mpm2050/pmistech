@@ -1,9 +1,8 @@
 ---
 url: "coding-test-p01-0002"
-title:
-    - "Coding Test 01"
-subtitle: "0001 Write a program to swap (intechange) two numbers using 2 variables"
-description: "Swapping 2 numbers using 2 vars"
+title: "Coding Test 01"
+subtitle: "0002 Swapping 2 numbers using 2 vars "
+description: "Write a program to swap (intechange) two numbers using 2 variables"
 chapters:
     - "Coding Test 01"
 categories:
