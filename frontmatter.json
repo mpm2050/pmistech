@@ -192,10 +192,6 @@
       "path": "[[workspace]]/content/posts/IQs"
     },
     {
-      "title": "iqs-100",
-      "path": "[[workspace]]/content/posts/iqs-100"
-    },
-    {
       "title": "IQs-technology",
       "path": "[[workspace]]/content/posts/IQs-technology"
     },
@@ -206,10 +202,6 @@
     {
       "title": "microservice",
       "path": "[[workspace]]/content/posts/microservice"
-    },
-    {
-      "title": "myself",
-      "path": "[[workspace]]/content/posts/myself"
     },
     {
       "title": "NotepadPP",
@@ -250,10 +242,6 @@
     {
       "title": "system-design",
       "path": "[[workspace]]/content/posts/system-design"
-    },
-    {
-      "title": "top10",
-      "path": "[[workspace]]/content/posts/top10"
     },
     {
       "title": "ttak",
