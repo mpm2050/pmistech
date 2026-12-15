@@ -5,7 +5,7 @@ subtitle: "397: Covariance and Contravariance"
 date: "2018-12-18 11:19:38"
 description: ""
 chapters:
-  - "Delegates and Events"
+  - "18 Delegates and Events"
 categories:
   - "Dot Net"
 tags:

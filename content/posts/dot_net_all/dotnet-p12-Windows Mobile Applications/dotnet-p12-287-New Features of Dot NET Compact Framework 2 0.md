@@ -5,7 +5,7 @@ subtitle: "287: New Features of Dot NET Compact Framework 2 0"
 date: "2018-12-18 11:19:37"
 description: ""
 chapters:
-  - "Developing Windows Mobile Applications"
+  - "12 Developing Windows Mobile Applications"
 categories:
   - "Dot Net"
 tags:

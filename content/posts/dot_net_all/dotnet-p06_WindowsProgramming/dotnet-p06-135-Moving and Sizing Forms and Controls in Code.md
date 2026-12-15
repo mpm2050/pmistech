@@ -7,7 +7,7 @@ subtitle: "135: Moving and Sizing Forms and Controls in Code"
 date: "2018-12-18 11:19:36"
 description: ""
 chapters:
-  - "Windows Programming"
+  - "06 Windows Programming"
 categories:
   - "Dot Net"
 tags:

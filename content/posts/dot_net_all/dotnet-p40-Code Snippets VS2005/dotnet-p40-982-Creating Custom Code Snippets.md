@@ -5,7 +5,7 @@ subtitle: "982: Creating Custom Code Snippets"
 date: "2018-12-18 11:19:40"
 description: ""
 chapters:
-  - "Code Snippets in Visual Studio 2005"
+  - "40 Code Snippets in Visual Studio 2005"
 categories:
   - "Dot Net"
 tags:

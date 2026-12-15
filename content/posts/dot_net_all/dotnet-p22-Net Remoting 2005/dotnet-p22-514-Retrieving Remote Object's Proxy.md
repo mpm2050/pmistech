@@ -5,7 +5,7 @@ subtitle: "514: Retrieving Remote Object's Proxy"
 date: "2026-12-11 14:24:27"
 description: ""
 chapters:
-  - "Remoting 2005"
+  - "22 Remoting 2005"
 categories:
   - "Dot Net"
 tags:

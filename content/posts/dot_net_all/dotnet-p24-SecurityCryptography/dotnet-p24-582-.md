@@ -5,7 +5,7 @@ subtitle: "582: "
 date: "2026-12-11 14:24:28"
 description: ""
 chapters:
-  - "Security and Cryptography"
+  - "24 Security and Cryptography"
 categories:
   - "Dot Net"
 tags:

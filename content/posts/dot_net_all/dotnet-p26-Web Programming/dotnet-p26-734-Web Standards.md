@@ -7,7 +7,7 @@ subtitle: "734: Web Standards"
 date: "2018-12-18 11:19:39"
 description: ""
 chapters:
-  - "Web Programming"
+  - "26 Web Programming"
 categories:
   - "Dot Net"
 tags:

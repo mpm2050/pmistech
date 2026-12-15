@@ -5,7 +5,7 @@ subtitle: "918: Implementing SQL Cache Dependency - SQL Cache Notification"
 date: "2018-12-18 11:19:40"
 description: ""
 chapters:
-  - "Caching in ASP Dot Net 2 0"
+  - "36 Caching in ASP Dot Net 2 0"
 categories:
   - "Dot Net"
 tags:

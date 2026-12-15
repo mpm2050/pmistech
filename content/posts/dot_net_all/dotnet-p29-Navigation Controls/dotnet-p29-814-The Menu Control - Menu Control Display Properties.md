@@ -7,7 +7,7 @@ subtitle: "814: The Menu Control - Menu Control Display Properties"
 date: "2018-12-18 11:19:39"
 description: ""
 chapters:
-  - "Navigation Controls in ASP Dot Net 2 0"
+  - "29 Navigation Controls in ASP Dot Net 2 0"
 categories:
   - "Dot Net"
 tags:

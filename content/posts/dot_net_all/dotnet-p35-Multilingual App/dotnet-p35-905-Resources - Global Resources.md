@@ -5,7 +5,7 @@ subtitle: "905: Resources - Global Resources"
 date: "2018-12-18 11:19:40"
 description: ""
 chapters:
-  - "Developing Multilingual Applications"
+  - "35 Developing Multilingual Applications"
 categories:
   - "Dot Net"
 tags:

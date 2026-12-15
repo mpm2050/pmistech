@@ -7,7 +7,7 @@ subtitle: "116: Exception Handling - try-catch block"
 date: "2018-12-18 11:19:36"
 description: ""
 chapters:
-  - "Introduction to Visual Basic 2005"
+  - "05 Introduction to Visual Basic 2005"
 categories:
   - "Dot Net"
 tags:

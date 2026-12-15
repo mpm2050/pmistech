@@ -7,7 +7,7 @@ subtitle: "129: Adding Controls to a Form"
 date: "2018-12-18 11:19:36"
 description: ""
 chapters:
-  - "Windows Programming"
+  - "06 Windows Programming"
 categories:
   - "Dot Net"
 tags:

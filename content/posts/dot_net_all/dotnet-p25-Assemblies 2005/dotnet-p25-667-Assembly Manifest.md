@@ -5,7 +5,7 @@ subtitle: "667: Assembly Manifest"
 date: "2026-12-11 14:31:43"
 description: ""
 chapters:
-  - "Dot NET Assemblies 2005"
+  - "25 Dot NET Assemblies 2005"
 categories:
   - "Dot Net"
 tags:

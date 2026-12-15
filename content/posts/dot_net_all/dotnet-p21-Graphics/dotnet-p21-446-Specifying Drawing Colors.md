@@ -5,7 +5,7 @@ subtitle: "446: Specifying Drawing Colors"
 date: "2026-12-11 14:31:42"
 description: ""
 chapters:
-  - "Graphics"
+  - "21 Graphics"
 categories:
   - "Dot Net"
 tags:

@@ -5,7 +5,7 @@ subtitle: "568: Enqueuing Items"
 date: "2026-12-11 14:24:27"
 description: ""
 chapters:
-  - "Collections and Generics 2005"
+  - "23 Collections and Generics 2005"
 categories:
   - "Dot Net"
 tags:

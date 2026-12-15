@@ -7,7 +7,7 @@ subtitle: "200: Adding Checkmarks to Menu Items"
 date: "2018-12-18 11:19:37"
 description: ""
 chapters:
-  - "Windows Forms - Standard Controls Part III"
+  - "09 Windows Forms - Standard Controls Part III"
 categories:
   - "Dot Net"
 tags:

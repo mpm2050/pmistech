@@ -7,7 +7,7 @@ subtitle: "387: Using Pointers to Structures"
 date: "2018-12-18 11:19:38"
 description: ""
 chapters:
-  - "Understanding Programming Concepts"
+  - "17 Understanding Programming Concepts"
 categories:
   - "Dot Net"
 tags:

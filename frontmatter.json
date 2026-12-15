@@ -176,24 +176,12 @@
       "path": "[[workspace]]/content/posts/dot_net_asp"
     },
     {
-      "title": "dot_net_basic",
-      "path": "[[workspace]]/content/posts/dot_net_basic"
-    },
-    {
-      "title": "dot_net_core",
-      "path": "[[workspace]]/content/posts/dot_net_core"
-    },
-    {
       "title": "dot_net_core_asp",
       "path": "[[workspace]]/content/posts/dot_net_core_asp"
     },
     {
       "title": "entity_framework",
       "path": "[[workspace]]/content/posts/entity_framework"
-    },
-    {
-      "title": "html",
-      "path": "[[workspace]]/content/posts/html"
     },
     {
       "title": "iis",

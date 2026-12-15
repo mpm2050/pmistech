@@ -5,7 +5,7 @@ subtitle: "935: Application Tracing in ASP Dot Net - Using Methods of TraceConte
 date: "2018-12-18 11:19:40"
 description: ""
 chapters:
-  - "Web Application Tracking and Management"
+  - "38 Web Application Tracking and Management"
 categories:
   - "Dot Net"
 tags:

@@ -7,7 +7,7 @@ subtitle: "779: The Label Control"
 date: "2018-12-18 11:19:39"
 description: ""
 chapters:
-  - "Standard and HTML Controls"
+  - "28 Standard and HTML Controls"
 categories:
   - "Dot Net"
 tags:
