@@ -12,3 +12,6 @@ tags:
   - "reference"
   - "value"
 ---
+
+* Finally, consumer has one main responsibility which is receiving messages or listening to messages in messaging terms. 
+* Consumers await the upcoming messages, then process the message into the meaningful format and use it.

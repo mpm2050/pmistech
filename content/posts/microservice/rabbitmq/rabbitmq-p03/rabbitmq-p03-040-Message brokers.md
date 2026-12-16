@@ -12,3 +12,11 @@ tags:
   - "reference"
   - "value"
 ---
+
+Message Oriented Middleware == Message brokers
+
+* Ensuring the message sending to the right receiver
+* Routing the message to the right queue and right receiver
+* Supporting the different routing algorithms such as Pub-Sub, Direct, Topic based, and so on
+* Scaling and the Queues
+* Providing the temporary and permanent storage to the messages

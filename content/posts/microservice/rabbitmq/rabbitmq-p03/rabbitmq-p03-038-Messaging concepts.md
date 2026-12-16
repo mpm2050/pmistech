@@ -12,3 +12,28 @@ tags:
   - "reference"
   - "value"
 ---
+
+Now, we are ready to dive into the concepts of the messaging.
+The following screenshot describes the overall picture of messaging concepts. We
+have 
+
+1. Producers, who are responsible for creation of messages; 
+2. Message Brokers, who are responsible for ensuring the message sending from Producer to Consumer;
+3. Consumers, who are responsible for receiving the messages; and messages, who are the entity that will be sent and received.
+
+```mermaid
+flowchart   
+    subgraph wcf["Producer, Message Broker and Consumer"]
+    
+    
+        
+            P[Producer]
+            MB[Message Broker] 
+            C[Consumer] 
+        
+    direction LR
+        P <--> MB <--> C
+
+        
+    end
+```

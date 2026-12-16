@@ -12,3 +12,10 @@ tags:
   - "reference"
   - "value"
 ---
+
+- Messaging is simply defined as communication between the message producer and the consumer of the message.
+- Message broker is defined as a module that controls messaging flow. Controlling action isn't that simple, so message brokers needs lots of skills to accomplish this messaging functionality
+
+The problems change with respect to the
+domain of the software system; however, most of the problems are the same within
+the different types of messaging functionalities of the software systems
