@@ -12,3 +12,10 @@ tags:
   - "reference"
   - "value"
 ---
+
+- which introduces messaging concepts
+- Message Queues and Message Brokers
+- protocol called AMQP
+- defines the functionalities of a Message Queue
+- providing information about its installation on different types of operating systems
+- how we can run the RabbitMQ server

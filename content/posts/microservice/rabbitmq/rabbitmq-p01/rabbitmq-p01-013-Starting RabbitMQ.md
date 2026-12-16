@@ -9,6 +9,16 @@ chapters:
 categories:
   - "Dot Net"
 tags:
-  - "reference"
-  - "value"
+  - "rabbitmqctl"
+  - "docker"
+  - "status"
 ---
+
+
+Checking status of rabbitMQ
+
+```plain
+docker exec 
+-it rabbitmq 
+rabbitmqctl status
+```

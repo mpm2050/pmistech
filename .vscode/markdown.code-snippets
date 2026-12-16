@@ -1,0 +1,60 @@
+{
+	// Place your pmistech workspace snippets here. Each snippet is defined under a snippet name and has a scope, prefix, body and 
+	// description. Add comma separated ids of the languages where the snippet is applicable in the scope field. If scope 
+	// is left empty or omitted, the snippet gets applied to all languages. The prefix is what is 
+	// used to trigger the snippet and the body will be expanded and inserted. Possible variables are: 
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. 
+	// Placeholders with the same ids are connected.
+	// Example:
+	// "Print to console": {
+	// 	"scope": "javascript,typescript",
+	// 	"prefix": "log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": "Log output to console"
+	// }
+	//
+	
+  "Hugo Figure Shortcode": {
+    "prefix": "hugofigure",
+    "body": [
+"{{<figure"
+,"src=\"$1\""
+,"alt=\"$2\""
+,"title=\"XXXcaptionXXX\""
+,"caption=\"XXXcaptionXXX\" >}}"
+    ],
+    "description": "Insert Hugo figure shortcode"
+  }
+   ,"hugogithub": {
+    "prefix": "hugogithub",
+    "body": [
+"{{<github-code"
+,"    repo=\"mpm2050/pmistech-samplecodes\""
+,"    branch=\"main\""
+,"    file=\"DotNetCSharp/$1/Program.cs\""
+,"    lang=\"csharp\""
+,">}}"
+    ],
+    "description": "Insert Hugo GitHub File shortcode"
+  }
+  ,"hugoyoutube": {
+    "prefix": "hugoyoutube",
+    "body": [
+"{{< youtube $1 >}}"
+    ],
+    "description": "Insert Hugo youtube shortcode"
+  }
+
+	// You can also restrict snippets to specific files using include/exclude patterns:
+	// "Test snippet": {
+	// 	"scope": "javascript,typescript",
+	// 	"prefix": "test",
+	// 	"body": "test('$1', () => {\n\t$0\n});",
+	// 	"include": ["**/*.test.ts", "*.spec.ts"],
+	// 	"exclude": ["**/temp/*.ts"],
+	// 	"description": "Insert test block"
+	// }
+}

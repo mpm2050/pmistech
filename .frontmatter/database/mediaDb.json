@@ -50,6 +50,23 @@
           "caption": "",
           "title": ""
         }
+      },
+      "rabbitmq": {
+        "docker-config-file.png": {
+          "alt": "Docker Config File Place",
+          "caption": "Docker Config File Place",
+          "title": "Docker Config File Place"
+        },
+        "rabbitmq-logo.png": {
+          "alt": "",
+          "caption": "",
+          "title": ""
+        },
+        "run-on-browser-rabbitmq.png": {
+          "alt": "Browser view of RabbitMQ",
+          "caption": "Browser view of RabbitMQ",
+          "title": "Browser view of RabbitMQ"
+        }
       }
     }
   }

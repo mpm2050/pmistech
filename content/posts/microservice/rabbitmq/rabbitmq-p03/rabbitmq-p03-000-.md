@@ -12,3 +12,12 @@ tags:
   - "reference"
   - "value"
 ---
+
+
+The following list shows the structure of this chapter:
+
+* Messaging and use cases of messaging
+* Enterprise messaging
+* Messaging related software architectures
+* Messaging concepts
+* Advanced message queuing protocol (AMQP)

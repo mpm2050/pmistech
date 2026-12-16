@@ -19,6 +19,7 @@ params:
       - email
       - reddit
       - facebook
+      - copy
     size: small
     icon: solid
     buttonMargin: "0.2em"

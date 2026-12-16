@@ -12,3 +12,13 @@ tags:
   - "reference"
   - "value"
 ---
+
+Advanced Message Queuing Protocol (AMQP) that determines the policies of the Message Queues.
+
+According to the AMQP website (http://www.amqp.org), AMQP has lots of
+capabilities to accomplish goals:
+- Security
+- Reliability
+- Interoperability
+- Standard
+- Open standard
