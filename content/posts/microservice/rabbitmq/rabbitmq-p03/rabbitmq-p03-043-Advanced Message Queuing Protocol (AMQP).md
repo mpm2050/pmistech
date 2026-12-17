@@ -18,9 +18,22 @@ fmContentType: ThingBig_Content_TypeV2
 
 AMQ stands for Advanced Message Queuing,
 
-## AMQ four model elements:
 
-1.  Message Flow: It explains the message life cycle
-2.  Exchanges: It accepts messages from publisher, and then routes to the Message Queues
-3.  Message Queues: It stores messages in memory or disk and delivers messages to the consumers
-4. Bindings: It specifies the relationship between an exchange and a message queue that tells how to route messages to the right Message Queues
+## AMQP Specification Document:
+
+* A defined set of messaging capabilities
+* A network wire-level protocol
+
+## Requirements of the Advanced Message Queuing Model
+
+* To guarantee interoperability
+* To provide explicit control
+* To allow complete configuration
+
+## Requirements of the AMQP transport layer as follows
+
+* To use binary encoding
+* To handle messages
+* To be long-lived
+* To allow asynchronous system
+* To be easily extended

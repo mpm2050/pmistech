@@ -15,3 +15,23 @@ date: 2026-12-12 00:59:09
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
+
+- Exchanges generally take message
+- Route messsage to zero or more message queues
+
+
+```mermaid
+classDiagram
+
+      class Exchanges{
+          Name
+          Durable
+          Auto-delete
+      }
+```
+
+Exchanges are declared with following important properties:
+
+* Name: Usually, server gives its name automatically
+* Durable: Message Queue remains present or not, depending on whether durable is set or transient is set
+* Auto-delete: When all queues finish, exchanges are deleted automatically

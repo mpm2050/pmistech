@@ -47,24 +47,77 @@
     ],
     "description": "Insert Hugo youtube shortcode"
   }
-  ,"hugoyaml": {
-    "prefix": "hugoyaml",
+  ,"hugoArch": {
+    "prefix": "hugoArch",
     "body": [
-"---"
-,"url: \"url-pn-000n\""
-,"title: \"XXXtitleXXX\""
-,"subtitle: \"XXXsubtitleXXX\""
-,"description: \"\""
-,"categories:"
-,"    - \"Cat1\""
-,"tags:"
-,"    - \"tag1\""
-,"date: \"2026-06-30 23:00:00\""
-,"bannerinline: \"\""
-,"fmContentType: \"ThingBig_Content_TypeV2\""
-,"---"
+"```mermaid"
+,"flowchart LR"
+,"    subgraph wcf["Message Queue"]"
+,""
+,"    subgraph applayer["Application Layer"]"
+,"        APP1[Application 1]"
+,"        APP2[Application 2]"
+,"        APPn[Application n]"
+,"    end"
+,""
+,"    subgraph systemLayer["Message Queue System"]"
+,"        AQ1[Queue1]"
+,"        AQ2[Queue2]"
+,"        AQn[Queuen]"
+,"    end"
+,""
+,"    subgraph systemLayer2["Queue System"]"
+,"        CA1[Consumer Application 1]"
+,"        CA2[Consumer Application 2]"
+,"        CAn[Consumer Application n]"
+,"    end"
+,""
+,"    APP1 --> systemLayer"
+,"    APP2 --> systemLayer"
+,"    APPn --> systemLayer"
+,"    AQ1 --> AQ2"
+,"    AQ2 --> AQn"
+,""
+,"    systemLayer --> CA1"
+,"    systemLayer --> CA2"
+,"    systemLayer --> CAn"
+,""
+,"end"
+,"```"
+
     ],
-    "description": "Insert Hugo youtube shortcode"
+    "description": "Insert Hugo mermaid Architecture shortcode"
+  }
+
+  ,"hugoClass": {
+    "prefix": "hugoClass",
+    "body": [
+"```mermaid"
+,"classDiagram"
+,"      Animal <|-- Duck"
+,"      Animal <|-- Fish"
+,"      Animal <|-- Zebra"
+,"      Animal : +int age"
+,"      Animal : +String gender"
+,"      Animal: +isMammal()"
+,"      Animal: +mate()"
+,"      class Duck{"
+,"          +String beakColor"
+,"          +swim()"
+,"          +quack()"
+,"      }"
+,"      class Fish{"
+,"          -int sizeInFeet"
+,"          -canEat()"
+,"      }"
+,"      class Zebra{"
+,"          +bool is_wild"
+,"          +run()"
+,"      }"
+,"```"
+
+    ],
+    "description": "Insert Hugo mermaid Class shortcode"
   }
 
 	// You can also restrict snippets to specific files using include/exclude patterns:

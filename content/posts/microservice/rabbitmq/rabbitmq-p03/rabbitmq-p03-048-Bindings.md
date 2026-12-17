@@ -15,3 +15,12 @@ date: 2026-12-12 00:59:09
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
+
+Bindings are rules that Exchanges use to route messages between message queues.
+Thus, bindings clarify in which message queue the message will be sent. The binding
+is determined with routing key.
+
+
+As an example of the Bindings in real life, for instance, you have three different
+ways to go to your favorite restaurant, and you have to decide one of the ways. The
+decision is determined with the help of Bindings.

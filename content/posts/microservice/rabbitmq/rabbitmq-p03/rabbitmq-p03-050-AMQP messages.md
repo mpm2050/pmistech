@@ -15,3 +15,19 @@ date: 2026-12-12 00:59:09
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
+
+
+A Message consists of these following attributes:
+* Content that is a binary data
+* Header
+* Properties
+
+```mermaid
+classDiagram
+     
+      class Duck{
+          Header
+          Properties
+          byte[]:Content
+      }
+```
