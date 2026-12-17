@@ -1,18 +1,17 @@
-
 ---
-
 url: wcf-p1-0004-03
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: 0004-03 WCF ARCHITECTURE Messaging
-date: 2012-04-05 03:20:51
-description: ""
-chapters: 
-    - WCF
+description: இங்கு நாம் 0004-03 WCF ARCHITECTURE Messaging பற்றி அறிவோம்
 categories:
- - WCF
+  - WCF
 tags:
- - wcf
-
+  - wcf
+date: 2012-04-05 03:20:51
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ```mermaid

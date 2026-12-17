@@ -1,19 +1,21 @@
 ---
-url: "csharp_dot_net-p1-0016"
-title: "CSharp"
-subtitle: "yield (C# Reference)"
-date: "2013-01-07 02:44:28"
-description: ""
+url: csharp_dot_net-p1-0016
+title: CSharp
 chapters:
-  - "CSharp"
+  - CSharp
+subtitle: yield (C# Reference)
+description: இங்கு நாம் yield (C# Reference) பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "c"
-  - "net"
-  - "ienumerable"
-  - "keyword"
-  - "yield"
+  - c
+  - net
+  - ienumerable
+  - keyword
+  - yield
+date: 2013-01-07 02:44:28
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 முன்னுரை:

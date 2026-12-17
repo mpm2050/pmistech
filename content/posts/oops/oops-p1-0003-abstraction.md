@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0003"
-title:  "OOPS"
-
+url: oops-p1-0003
+title: OOPS
+chapters:
+  - OOPS
 subtitle: 0003. Abstraction
-description: ""
-
-chapters: 
-    - "OOPS"
+description: இங்கு நாம் 0003. Abstraction பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "OOP"
-date: "2026-10-26 10:53:34"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - OOP
+date: 2026-10-26 10:53:34
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Abstraction hides implementation details and exposes only relevant functionalities, reducing complexity.
 ```csharp

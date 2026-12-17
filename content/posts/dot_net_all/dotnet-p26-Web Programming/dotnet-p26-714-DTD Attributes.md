@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p26-714"
-title: "Dot NET"
-subtitle: "714: DTD Attributes"
-date: "2018-12-18 11:19:39"
-description: ""
+url: dotnet-p26-714
+title: Dot NET
 chapters:
-  - "26 Web Programming"
+  - 26 Web Programming
+subtitle: '714: DTD Attributes'
+description: 'இங்கு நாம் 714: DTD Attributes பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

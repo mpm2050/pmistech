@@ -1,19 +1,19 @@
 ---
 url: dot_net_asp-p1-0078
-title:  "Dot Net ASP.Net"
-
-subtitle:   Page Directives - இணையப்பக்க வழிகாட்டிகள்
-date: 2012-06-03 05:26:26
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Page Directives - இணையப்பக்க வழிகாட்டிகள்
+description: இங்கு நாம் Page Directives - இணையப்பக்க வழிகாட்டிகள் பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net 
- - page
- - directives
+  - asp
+  - net
+  - page
+  - directives
+date: 2012-06-03 05:26:26
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
   ஒவ்வொரு ASP.NET ல் உருவாக்கப்பட்ட இணையப் பக்கமும் (Web pages) ஒரு குறிப்பிட்ட நோக்கத்திற்காக உருவாக்கம் செய்யப்படுகிறது. இணையப்பக்க வழிகாட்டிகள் அல்லது Page Directives என்பது ஒரு குறிப்பிட்ட பக்கத்திற்கு அதிகப்படியான செயலாக்கப் பண்புகளை கொடுக்க இவைகள் பயன்படுகின்றன.  ஒரு பக்கத்தின் page directives அந்தப் பக்கத்தின் ஆரம்ப வரியில் இடப்படுகிறது.  Syntax for Page Directives, Page Directives வரைவுவரி:  &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; &#160;  <% @directiveName {attributes-with-values} %>  ASP.NET எந்த ஒரு பக்கத்தினுள்ளும் அந்தப் பக்கத்தின் வகைக்கு மாறாக எந்த ஒரு page directives இருக்காது என ஒரு பக்கத்தை கையாளுகிறது. உதாரணமாக @ page directive ஒரு இணையப் பக்கத்திற்கும், @ Control directive ஒரு user control பக்கத்திற்கும் உபயோகம் செய்யப் பட வேண்டும்.  ASP.NET பின்வரும் பக்க வழிகாட்டிகளைக் கொண்டு உள்ளது. அவைகள்,     Assembly     Control     Implements     Import     Master     MasterType     OutputCache     Page     PreviousPageType     Register     Reference    இவற்றின் பயன் மற்றும் வரைவுவரி (Sysntax) பின்வருமாறு காண்போம்  &#160;     @ Assembly               Purpose: இது ஒரு assemblyயை ஒரு பக்கத்துடன் இணைக்கப் பயன்படுகிறது    Used Pages: Web Page, User Control, Master page, Global.asax    Syntax:     <%@ Assembly Name=&quot;NameOfAssembly&quot; Src=&quot;~/Default.aspx.cs&quot; %>                             @ Control               Purpose: Control-Specific attributes போன்றவற்றை compilerக்குக் கூறப் பயன்படுகிறது.    Used Pages: .ascx files (User Control Pages)    Syntax:    <%@ Control Language=&quot;C#&quot; AutoEventWireup=&quot;true&quot;        CodeFile=&quot;WebUserControl.ascx.cs&quot; Inherits=&quot;WebUserControl&quot; %>                               @ Implements                Purpose: ஒரு குறிப்பிட்ட .NET Framework interfaceயை ஒரு பக்கத்துடன் இணைத்து implement செய்யப்பயன்படுகிறது.    Used Pages: Webpage, User Control, master Page    Syntax:     <%@ Implements Interface=&quot;InterFacename&quot; %>                               @ Import                Purpose: இது குறிப்பிட்ட பெயர்வெளி (NameSpace) உள்ள பிரிவிகளை&#160; (Classes) ஒரு குறிபிட்ட பக்கத்தினுள் உபயோகம் செய்யப் பயன்படுகிறது.    Used Pages: Web Page, User Control, Master Pages, Global.asax    Syntax:    <%@ Import Namespace=&quot;NameSpaceOfClasses&quot; %>                             @ Master    &#160;    Purpose: இது master பக்கத்தின் குனகங்களை குறிப்பிட பயன்படுகிறது.    Used Pages: .master    Syntax:    <%@ Master Language=&quot;C#&quot;        AutoEventWireup=&quot;true&quot;        CodeFile=&quot;MasterPage.master.cs&quot;        Inherits=&quot;MasterPage&quot; %>       &#160;         @ MasterType        Purpose: இது strongly typed master pages உருவாக்கப் பயன் படுகிறது.    Used Pages: .master pages    Syntax:     <%@ MasterType TypeName=&quot;MatertypePage&quot;        VirtualPath=&quot;~/MasterPage.master&quot;%>       &#160;         @ OutputCache               Purpose: இது ஒரு பக்கத்தை நகலாக்கம் (caching) செய்யப்பயன்படுகிறது.    Used Pages: web pages மற்றும் user controls    Syntax:     <%@ OutputCache Duration=&quot;30&quot; VaryByParam =&quot;None&quot;%>       &#160;         @ Page               Purpose: இது ஒரு இணையப்பக்கத்தின் பண்புகளை குறிப்பிட உதவுகிறது.    Used Pages: web pages (.aspx)    Syntax:     <%@ Page Language=&quot;C#&quot;        AutoEventWireup=&quot;true&quot;        CodeFile=&quot;Default.aspx.cs&quot;        Inherits=&quot;_Default&quot; %>       &#160;         @ PreviousPageType               Purpose: இது முந்தைய பக்கத்தின் typeயைப் பெற உதவுகிறது.    Used Pages:     Syntax:    <%@ PreviousPageType TypeName=&quot;NameOfType&quot; VirtualPath=&quot;~/Default.aspx&quot; %>       &#160;         @ Register                Purpose: இது Custom controls மற்றும் tag prefix இடையே ஒரு சேர்ப்பை உருவாக்குகிறது. இதன் மூலம் ஒரு நிரலாளர் கவனத்துடன் controls களை கையாள முடிகிறது.    Used Pages:     Syntax:    <%@ Register TagPrefix=&quot;FragmentCaching&quot;        TagName =&quot;CachedControl&quot;        Src =&quot;~/WebUserControl.ascx&quot; %>               and usage as below                       <div>                The Main Page Cached/Generated Time is                             <asp:Label ID=&quot;Label1&quot; runat=&quot;server&quot; Text=&quot;Label&quot;></asp:Label>                <br />                                <FragmentCaching:CachedControl ID = &quot;CachedFragControl&quot; runat =&quot;server&quot;>                </FragmentCaching:CachedControl >                </div>               @ Reference                                           Purpose: ஒரு குறிப்பிட்ட பக்கத்தை அல்லது user controlளை dynamic வழிகளில் ஒரு குறிப்பிட்ட பக்கத்துடன் இணைக்கப் பயன்படுகிறது.              Used Pages:              Syntax:              <%@ Reference Control=&quot;Path to ascx file&quot;                  Page=&quot;path to aspx file&quot;                  VirtualPath=&quot;path to the file&quot;%>                                                 

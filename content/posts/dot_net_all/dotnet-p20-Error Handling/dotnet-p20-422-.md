@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p20-422"
-title: "Dot NET"
-subtitle: "422: "
-date: "2018-12-18 11:19:38"
-description: ""
+url: dotnet-p20-422
+title: Dot NET
 chapters:
-  - "20 Error Handling"
+  - 20 Error Handling
+subtitle: '422: '
+description: 'இங்கு நாம் 422:  பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:38
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

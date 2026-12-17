@@ -1,23 +1,21 @@
 ---
-url: "oops-p1-0000"
-title:  "OOPS"
-
-subtitle: "OOPs Concepts in C#"
-description: "The four pillars of Object-Oriented Programming"
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0000
+title: OOPS
+chapters:
+  - OOPS
+subtitle: OOPs Concepts in C#
+description: The four pillars of Object-Oriented Programming
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "Abstraction"
-    - "Encapsulation"
-    - "Inheritance"
-    - "OOP"
-    - "Polymorphism"
-date: "2026-09-27 02:19:05"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Abstraction
+  - Encapsulation
+  - Inheritance
+  - OOP
+  - Polymorphism
+date: 2026-09-27 02:19:05
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 The four pillars of Object-Oriented Programming are Encapsulation, Abstraction, Inheritance, and Polymorphism
 

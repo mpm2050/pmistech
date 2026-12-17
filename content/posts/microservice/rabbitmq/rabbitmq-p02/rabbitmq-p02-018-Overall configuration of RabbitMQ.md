@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p02-018"
-title: "RabbitMQ"
-subtitle: "018: Overall configuration of RabbitMQ"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p02-018
+title: RabbitMQ
 chapters:
-  - "02 Configuring RabbitMQ"
+  - 02 Configuring RabbitMQ
+subtitle: '018: Overall configuration of RabbitMQ'
+description: 'இங்கு நாம் 018: Overall configuration of RabbitMQ பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 * Environment variables: These are specified in the networking parameters and file locations

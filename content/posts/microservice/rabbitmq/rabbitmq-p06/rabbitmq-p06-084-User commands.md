@@ -1,14 +1,17 @@
 ---
-url: "rabbitmq-p06-084"
-title: "RabbitMQ"
-subtitle: "084: User commands"
-date: "2026-12-12 00:59:09"
-description: ""
+url: rabbitmq-p06-084
+title: RabbitMQ
 chapters:
-  - "Managing Your RabbitMQ Server"
+  - Managing Your RabbitMQ Server
+subtitle: '084: User commands'
+description: 'இங்கு நாம் 084: User commands பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:09
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

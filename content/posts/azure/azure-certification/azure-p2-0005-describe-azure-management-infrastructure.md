@@ -1,19 +1,17 @@
 ---
-url: "azure-p2-0005"
-title:  "Azure 2"
-
-subtitle: "Azure management infrastructure"
-description: ""
-
-chapters: 
-    - "Azure 2"
+url: azure-p2-0005
+title: Azure 2
+chapters:
+  - Azure 2
+subtitle: Azure management infrastructure
+description: இங்கு நாம் Azure management infrastructure பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "Azure regions"
-date: "2026-11-09 09:10:21"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Azure regions
+date: 2026-11-09 09:10:21
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 # Describe Azure management infrastructure
 Completed100 XP

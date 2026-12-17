@@ -1,19 +1,17 @@
 ---
-url: "ef-p1-0005"
-title:  "Entity Framework"
-
-subtitle: "Normalization"
-description: ""
-
-chapters: 
-    - "Entity Framework"
+url: ef-p1-0005
+title: Entity Framework
+chapters:
+  - Entity Framework
+subtitle: Normalization
+description: இங்கு நாம் Normalization பற்றி அறிவோம்
 categories:
-    - "Entity Framework"
+  - Entity Framework
 tags:
-    - "Entity Framework"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Entity Framework
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **Entity Framework Core (EF Core)** is a lightweight, cross-platform, open-source **Object-Relational Mapper (ORM)** for .NET Core (and .NET 5/6/7/8+). It allows .NET developers to work with databases using .NET objects, eliminating the need for most data-access code.
 

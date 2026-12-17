@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p39-955"
-title: "Dot NET"
-subtitle: "955: UpdatePanel Control"
-date: "2018-12-18 11:19:40"
-description: ""
+url: dotnet-p39-955
+title: Dot NET
 chapters:
-  - "39 Building AJAX Applications in ASP Dot Net 2 0"
+  - 39 Building AJAX Applications in ASP Dot Net 2 0
+subtitle: '955: UpdatePanel Control'
+description: 'இங்கு நாம் 955: UpdatePanel Control பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:40
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

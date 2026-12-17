@@ -1,16 +1,18 @@
 ---
-url: "csharp-spec-p1-17-010000"
-title: "CSharp Specification"
-subtitle: "17-010000 Attribute classes"
-date: "2026-12-07 01:05:40"
-description: ""
+url: csharp-spec-p1-17-010000
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 17-010000 Attribute classes
+description: இங்கு நாம் 17-010000 Attribute classes பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:40
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 A class that derives from the abstract class System.Attribute, whether directly or indirectly, is an attribute class. The declaration of an attribute class defines a new kind of attribute that can be placed on a declaration. By convention, attribute classes are named with a suffix of Attribute. 

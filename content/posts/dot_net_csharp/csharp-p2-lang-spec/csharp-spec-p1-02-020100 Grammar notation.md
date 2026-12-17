@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-02-020100"
-title: "CSharp Specification"
-subtitle: "02-020100 Grammar notation"
-date: "2026-12-07 01:05:33"
-description: ""
+url: csharp-spec-p1-02-020100
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 02-020100 Grammar notation
+description: இங்கு நாம் 02-020100 Grammar notation பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:33
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

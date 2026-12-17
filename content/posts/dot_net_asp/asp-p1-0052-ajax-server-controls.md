@@ -1,21 +1,21 @@
 ---
 url: dot_net_asp-p1-0052
-title:  "Dot Net ASP.Net"
-
-subtitle:   AJAX server controls
-date: 2012-07-06 07:29:19
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: AJAX server controls
+description: இங்கு நாம் AJAX server controls பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - ajax
- - server
- - controls 
- - asp
- - net
+  - ajax
+  - server
+  - controls
+  - asp
+  - net
+date: 2012-07-06 07:29:19
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 AJAX server controls என்பது தன்னகத்தே client code மற்றும் server code களைக் கொண்டு இருக்கும் asp.net controls ஆகும். ஒரு AJAX control’யை ஒரு பக்கத்தில் கொண்டு இருந்தால் அது தானாகாவே அதற்குரிய javascripts’களை browser’க்கு அனுப்பும். மேலும் அதற்குரிய inter operate code server’ரில் இருக்கும். AJAX server controls’களை பின்வருமாறு காண்போம்.     ScriptManager: இது வழங்கி (server) மற்றும் பெருவி(client) இடையே உள்ள scripts தொடர்புகளை உருவாக்குகிறது. ஒரு AJAX control ஒரு பக்கத்தில் சேர்க்கப்படும் பொழுது அந்த control’க்குத் தேவையான scripts களை உலாவிக்கு (browser) அனுப்புகிறது. பின்வரும் controls வேலை செய்ய ScriptManager தேவைப்படுகிறது.     UpdatePanel: ஒரு பக்கத்தில் உள்ள குறிப்பிட்டப் பகுதியை மட்டும் Refresh செய்ய UpdatePanel உபயோகம் செய்யப் படுகிறது.     UpdateProgress: ஒரு UpdatePanel வேலை பற்றி அது என்ன செய்து கொண்டு இருக்கிறது என்ற status தகவலைத் தெரிவிக்க UpdateProgress உபயோகிக்கப்படுகிறது.     Timer: ஒரு குறிப்பிட்ட கால இடைவெளியில் ஒரு இணையப் பகுதியை Update செய்ய உதவுகிறது.    இவைகளைப் பற்றி சற்று விரிவாக பின் வரும் எடுத்துக் காட்டின் மூலம் தெரிந்து கொள்வோம். நாம் உருவாக்க வேண்டிய project பின்வருமாறு உள்ளது.  &#160;       முதலில் இருக்கும் ScribtManager என்னும் control எந்த ஒரு Ajax enabled இணையப் பக்கத்திற்க்குத் கட்டாயமாகத் தேவை. ஒரு வேலை scribtmanager ajax பக்கத்தில் இல்லை என்றால், error வரும்.     அந்த error பின்வருமாறு இருக்கின்றது. 
          body {font-family:"Verdana";font-weight:normal;font-size: .7em;color:black;} 

@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p03-033"
-title: "RabbitMQ"
-subtitle: "033: Addressing scalability"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p03-033
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '033: Addressing scalability'
+description: 'இங்கு நாம் 033: Addressing scalability பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 In dictionary definition, Scalability simply means that the software or network

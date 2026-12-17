@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p03-038"
-title: "RabbitMQ"
-subtitle: "038: Messaging concepts"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p03-038
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '038: Messaging concepts'
+description: 'இங்கு நாம் 038: Messaging concepts பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 Now, we are ready to dive into the concepts of the messaging.

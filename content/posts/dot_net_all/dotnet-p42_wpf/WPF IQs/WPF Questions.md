@@ -1,21 +1,17 @@
-
 ---
-
-url: "wpf-iqs-p1-0001"
-title: "Dot NET"
-subtitle: "XAML"
-description: " "
-chapters: 
-    - "WPF IQs"
+url: wpf-iqs-p1-0001
+title: Dot NET
+chapters:
+  - WPF IQs
+subtitle: XAML
+description: ' '
 categories:
-    - "WPF"
+  - WPF
 tags:
-    - "Questions"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
-status: " "
-
+  - Questions
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ### **Beginner-Level Questions**

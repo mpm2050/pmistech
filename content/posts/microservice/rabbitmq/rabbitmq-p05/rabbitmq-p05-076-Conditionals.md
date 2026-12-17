@@ -1,14 +1,17 @@
 ---
-url: "rabbitmq-p05-076"
-title: "RabbitMQ"
-subtitle: "076: Conditionals"
-date: "2026-12-12 00:59:09"
-description: ""
+url: rabbitmq-p05-076
+title: RabbitMQ
 chapters:
-  - "Plugins and Plugin Development"
+  - Plugins and Plugin Development
+subtitle: '076: Conditionals'
+description: 'இங்கு நாம் 076: Conditionals பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:09
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

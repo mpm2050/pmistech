@@ -1,19 +1,17 @@
 ---
-url: "sodftdsgn-p1-0002"
-title:  "Software Design"
-
-subtitle: "Design Patterns vs. Design Principles"
-description: ""
-
-chapters: 
-    - "Software Design"
+url: sodftdsgn-p1-0002
+title: Software Design
+chapters:
+  - Software Design
+subtitle: Design Patterns vs. Design Principles
+description: இங்கு நாம் Design Patterns vs. Design Principles பற்றி அறிவோம்
 categories:
-    - "Software Design"
+  - Software Design
 tags:
-    - "Software Design"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Software Design
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **Design Patterns vs. Design Principles**
 Both **Design Patterns** and **Design Principles** are essential in software development, but they serve different purposes.

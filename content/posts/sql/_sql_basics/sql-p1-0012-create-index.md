@@ -1,19 +1,21 @@
 ---
-url: "sql-p1-0012"
-title: "SQL BASICS"
-subtitle: "0012   CREATE  Index"
-date: "2012-08-13 01:57:56"
-description: ""
+url: sql-p1-0012
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0012   CREATE  Index
+description: இங்கு நாம் 0012   CREATE  Index பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "create"
-  - "index"
-  - "index"
-  - "sql"
-  - "basics"
+  - create
+  - index
+  - index
+  - sql
+  - basics
+date: 2012-08-13 01:57:56
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
   SQL சுட்டிகள் (Indexes) என்பது தரவுகளை சீக்கிரம் பெற உதவுகிறது. இதன் மூலம் ஒரு அட்டவணையை முழுவதுமாக படிக்காமலேயே (without read) தரவை மிக விரைவாகப் பெற முடியும்.  

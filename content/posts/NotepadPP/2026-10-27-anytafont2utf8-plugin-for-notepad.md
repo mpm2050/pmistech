@@ -1,19 +1,17 @@
 ---
-url: "npp-p1-0001"
-title:  "NotePad++"
-
-subtitle: "AnyTaFont2UTF8 Plugin for Notepad++"
-description: ""
-
-chapters: 
-    - "NotePad++"
+url: npp-p1-0001
+title: NotePad++
+chapters:
+  - NotePad++
+subtitle: AnyTaFont2UTF8 Plugin for Notepad++
+description: இங்கு நாம் AnyTaFont2UTF8 Plugin for Notepad++ பற்றி அறிவோம்
 categories:
-   - "NotePad++"
+  - NotePad++
 tags:
-   - "Plugins"
-date: "2026-10-27 04:38:34"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Plugins
+date: 2026-10-27 04:38:34
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 # For latest release visit @[AnyTaFont2UTF8](https://thanithamizhakarathikalanjiyam.github.io/AnyTaFont2UTF8/)
 # 1. AnyTaFont2UTF8 Plugin for [Notepad++](https://notepad-plus-plus.org/) [![AppVeyor build status](https://ci.appveyor.com/api/projects/status/github/Chocobo1/AnyTaFont2UTF8.NPP?branch=master&svg=true)](https://ci.appveyor.com/project/Chocobo1/AnyTaFont2UTF8.NPP)

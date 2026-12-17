@@ -1,17 +1,19 @@
 ---
-url: "csharp_dot_net-p1-0005"
-title: "Dot Net CSharp"
-subtitle: "C# Delegates"
-date: "2013-01-13 17:04:39"
-description: ""
+url: csharp_dot_net-p1-0005
+title: Dot Net CSharp
 chapters:
-  - "CSharp.Net"
+  - CSharp.Net
+subtitle: C# Delegates
+description: இங்கு நாம் C# Delegates பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "cSharp net"
-  - "delegates"
+  - cSharp net
+  - delegates
   - ஒப்படைவி
+date: 2013-01-13 17:04:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0004
-title:  "SQL Practical"
-
-subtitle: "SQL performance"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: SQL performance
+description: இங்கு நாம் SQL performance பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Performance"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Performance
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Improving **SQL performance** is essential to building fast, scalable applications — especially in high-traffic or data-heavy environments. Here's a practical breakdown to help you **optimize SQL queries and database design**.
 

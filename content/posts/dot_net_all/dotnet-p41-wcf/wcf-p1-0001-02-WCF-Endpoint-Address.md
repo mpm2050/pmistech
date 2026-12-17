@@ -1,18 +1,17 @@
-
 ---
-
 url: wcf-p1-0001-02
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: 0001-02 Fundamental - EndPoint Address
-date: 2012-04-11 01:15:20
-description: ""
-chapters: 
- - WCF
+description: இங்கு நாம் 0001-02 Fundamental - EndPoint Address பற்றி அறிவோம்
 categories:
- - WCF
+  - WCF
 tags:
- - wcf
-
+  - wcf
+date: 2012-04-11 01:15:20
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## What

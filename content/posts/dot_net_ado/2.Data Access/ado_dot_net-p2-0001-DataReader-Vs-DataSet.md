@@ -1,18 +1,18 @@
 ---
 url: ado_dot_net-p2-0000
-title:  ADO.NET
-
+title: ADO.NET
+chapters:
+  - ADO.NET
 subtitle: DataReader and DataSet
-date: 2013-04-04 11:35:55
 description: DataReader and DataSet
-
-chapters: 
-    - ADO.NET
 categories:
- - ADO.NET
+  - ADO.NET
 tags:
- - ado 
- - net
+  - ado
+  - net
+date: 2013-04-04 11:35:55
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Difference between DataReader and DataSet?
 DataReader → fast, forward-only, read-only.

@@ -1,14 +1,17 @@
 ---
-url: "தொகுப்புகள்-மற்றும்-பொது"
-title: "CSharp"
-subtitle: "Collections and Generics in C# 2005"
-date: "2010-12-05 18:05:25"
-description: ""
+url: தொகுப்புகள்-மற்றும்-பொது
+title: CSharp
 chapters:
-  - "CSharp"
+  - CSharp
+subtitle: Collections and Generics in C# 2005
+description: இங்கு நாம் Collections and Generics in C# 2005 பற்றி அறிவோம்
 categories:
-  - "Pictures"
-tags: null
+  - Pictures
+tags:
+  - NoTags
+date: 2010-12-05 18:05:25
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 தொகுப்புகள் பற்றிய புரிதல்: (Understanding of Collections)

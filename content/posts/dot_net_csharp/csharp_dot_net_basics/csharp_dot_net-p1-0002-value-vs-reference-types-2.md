@@ -1,16 +1,18 @@
 ---
-url: "csharp_dot_net-p1-0002"
-title: "Dot Net CSharp"
-subtitle: "C# Concepts Value vs Reference Types Part 2"
-date: "2011-06-06 09:26:00"
-description: ""
+url: csharp_dot_net-p1-0002
+title: Dot Net CSharp
 chapters:
-  - "CSharp.Net"
+  - CSharp.Net
+subtitle: C# Concepts Value vs Reference Types Part 2
+description: இங்கு நாம் C# Concepts Value vs Reference Types Part 2 பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2011-06-06 09:26:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Introduction
 Value Type:

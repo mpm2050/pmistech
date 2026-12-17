@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p01-002"
-title: "RabbitMQ"
-subtitle: "002: Message brokers and message queue"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p01-002
+title: RabbitMQ
 chapters:
-  - "01 Getting Started"
+  - 01 Getting Started
+subtitle: '002: Message brokers and message queue'
+description: 'இங்கு நாம் 002: Message brokers and message queue பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 Recently, software systems evolved dramatically. Applications have to communicate

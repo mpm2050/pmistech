@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p11-281"
-title: "Dot NET"
-subtitle: "281: Using InstallUtil exe"
-date: "2018-12-18 11:19:37"
-description: ""
+url: dotnet-p11-281
+title: Dot NET
 chapters:
-  - "11 Writing Windows Services"
+  - 11 Writing Windows Services
+subtitle: '281: Using InstallUtil exe'
+description: 'இங்கு நாம் 281: Using InstallUtil exe பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:37
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

@@ -1,19 +1,17 @@
 ---
-url: "azure-p2-0004"
-title:  "Azure 2"
-
-subtitle: "Physical infrastructure"
-description: ""
-
-chapters: 
-    - "Azure 2"
+url: azure-p2-0004
+title: Azure 2
+chapters:
+  - Azure 2
+subtitle: Physical infrastructure
+description: இங்கு நாம் Physical infrastructure பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "Azure regions"
-date: "2026-11-09 09:06:32"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Azure regions
+date: 2026-11-09 09:06:32
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 # Describe Azure physical infrastructure
 Completed100 XP

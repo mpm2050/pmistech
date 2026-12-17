@@ -1,16 +1,17 @@
 ---
 url: dot_net_asp-p1-0030
-title:  "Dot Net ASP.Net"
-
-subtitle:  
-date: 2011-05-30 14:25:18
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Dot Net ASP.Net
+description: இங்கு நாம்  பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
+  - NoTags
+date: 2011-05-30 14:25:18
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 How to start a new web site project?
 through using the following menu we can 

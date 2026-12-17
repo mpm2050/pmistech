@@ -1,22 +1,22 @@
 ---
 url: sql-p2-0018
-title:  "SQL Practical"
-
+title: SQL Practical
+chapters:
+  - SQL Practical
 subtitle: SQL Using Joins find out who don't have any orders
-date: 2013-03-25 16:41:45
-description: ""
-
-chapters: 
-    - "SQL Practical"
+description: இங்கு நாம் SQL Using Joins find out who don't have any orders பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - inner
- - join 
- - left
- - outer
- - join 
- - sql
+  - inner
+  - join
+  - left
+  - outer
+  - join
+  - sql
+date: 2013-03-25 16:41:45
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 CREATE  TABLE customers(    id int,     name varchar(20)     );     

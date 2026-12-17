@@ -1,17 +1,17 @@
 ---
-url: "sodftdsgn-p1-0006"
-title:  "Software Design"
-subtitle: "SOLID principles - I Means"
-description: "SOLID principles - I Means"
-chapters: 
-    - "Software Design"
+url: sodftdsgn-p1-0006
+title: Software Design
+chapters:
+  - Software Design
+subtitle: SOLID principles - I Means
+description: SOLID principles - I Means
 categories:
-    - "Software Design"
+  - Software Design
 tags:
-    - "SOLID"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - SOLID
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## ✅ 4. Interface Segregation Principle (ISP)

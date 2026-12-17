@@ -1,18 +1,17 @@
-
 ---
-
 url: wcf-p1-0002
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: 0002 WCF VERSUS WEB SERVICE
-date: 2012-04-11 01:15:20
-description: ""
-chapters: 
- - WCF
+description: இங்கு நாம் 0002 WCF VERSUS WEB SERVICE பற்றி அறிவோம்
 categories:
- - WCF
+  - WCF
 tags:
- - wcf
-
+  - wcf
+date: 2012-04-11 01:15:20
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## WCF vs Web Services (ASMX) – Key Differences

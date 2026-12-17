@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p07-149"
-title: "Dot NET"
-subtitle: "149: "
-date: "2018-12-18 11:19:36"
-description: ""
+url: dotnet-p07-149
+title: Dot NET
 chapters:
-  - "07 Windows Forms - Standard Controls Part I"
+  - 07 Windows Forms - Standard Controls Part I
+subtitle: '149: '
+description: 'இங்கு நாம் 149:  பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

@@ -1,17 +1,19 @@
 ---
-url: "csharp_dot_net-p1-0009"
-title: "Dot Net CSharp"
-subtitle: "Anonymous Method in C#"
-date: "2011-12-12 13:45:10"
-description: ""
+url: csharp_dot_net-p1-0009
+title: Dot Net CSharp
 chapters:
-  - "CSharp.Net"
+  - CSharp.Net
+subtitle: Anonymous Method in C#
+description: இங்கு நாம் Anonymous Method in C# பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "c"
-  - "net"
-  - "excel"
+  - c
+  - net
+  - excel
+date: 2011-12-12 13:45:10
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

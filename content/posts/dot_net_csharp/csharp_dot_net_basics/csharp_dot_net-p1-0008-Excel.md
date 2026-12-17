@@ -1,17 +1,19 @@
 ---
-url: "csharp_dot_net-p1-0008"
-title: "Dot Net CSharp"
-subtitle: "c# உபயோகித்து, எக்ஸ்செல்'லை எப்படி XML ஆக மாற்றுவது"
-date: "2011-12-12 13:45:10"
-description: ""
+url: csharp_dot_net-p1-0008
+title: Dot Net CSharp
 chapters:
-  - "CSharp.Net"
+  - CSharp.Net
+subtitle: c# உபயோகித்து, எக்ஸ்செல்'லை எப்படி XML ஆக மாற்றுவது
+description: இங்கு நாம் c# உபயோகித்து, எக்ஸ்செல்'லை எப்படி XML ஆக மாற்றுவது பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "c"
-  - "net"
-  - "excel"
+  - c
+  - net
+  - excel
+date: 2011-12-12 13:45:10
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 அதற்க்கு முன்னர் சில சொற்களைப் பற்றி அறிந்து கொள்ளுவோம்.     Application             விண்டோஸ்'ல் நிரலிறக்கம் செய்யப் பட்டு உள்ள அனைத்து பயன்பாட்டு மென்பொருள்ககளும் (Applications) என அழைக்கப்படுகிறது         சுருங்கக் கூறின எக்ஸ்செல் என்பது ஒரு application ஆகும்.                     Workbook             இது ஆவணப் புத்தகம் (Workbook) என அழைக்கலாம், எக்ஸ்செல் -> New எனக் கட்டளை பிறபித்தால், ஒரு விண்டோ வரும் அதில் ஆவணப் புத்தகம் உருவாக்கும் GUI இருப்பதைக் காண முடியும்.                 மேலும் 
 CREATE  என்னும் தத்தலை அழுத்தினால் நமக்கு புதிய ஆவணப் புத்தகம் புதிதாக உருவாக்கப்படும்.             Worksheet             ஒரு புத்தகத்தில் எப்படி பக்கங்கள் இருக்கின்றனவோ அப்படியே ஆவணப் புத்தகத்திலும் பக்கங்கள்/தாள்கள் இருக்கின்றன அவற்றை Worksheet - கோப்புத் தாள்கள் - என அழைக்கலாம்.         Sheet1,Sheet2,Sheet3 என இவை தானாகவே பெயரிடப் படுகிறது.             Range          அதாவது விரி தாள்களில் ஒரு குறிப்பிட்ட எல்லையில் இருந்து மற்றொரு எல்லை வரை உள்ள செல்'களின் (cells) தொகுப்பு Range எனப்படுகிறது.             மேல்கானும் செவ்வக பகுதியே Range எனப்படுகிறது.       பின்வரும் நிரல் செயலி (Method) ஒரு strin'யை வெளியீடாகத் தருகிறது அந்த வெளியீடு ஒரு xml கோப்பின் உட்பொருளாக (content) ஆக இருக்கும். இங்கு <help>[XMLELEMENTS]</help> என்னும் வெளியீடாகக் கிடைக்கும் எனலாம்.       இதில் உள்ள Sheet1 என்பது <help> என்னும் வேர் கிளைக்கு (Root Node) உபகிளையாகவும், இந்த உப கிளையில் உள்ள முதல் கிடைமட்ட வரிசையில் உள்ள பெயர்கள் உபகிலையின் - உப கிளையாகவும் அமைக்கப் பட்டு, இரண்டாவது கிடைமட்ட வரிசையில் இருந்து இறுதி வரிசை வரை உள்ள மதிப்புகள் அனைத்தும் உபகிளை-உபகிளையின் மதிப்புகளாகவும் வைத்து XML உருவாக்கப் படும்.       என இருப்பின் நமக்குக் கிடைக்கும் வெளியிடு       <help>       <Sheet1>        <Title>Silappathikaaram</Title>        <Author>Ilankovadikal</Author>        </Sheet1>        <Sheet1>        <Title>Athichchoodi</Title>        <Author>Awaiyaar</Author>        </Sheet1>        </help>         private string Import()     {           Microsoft.Office.Interop.Excel.Application app = new Microsoft.Office.Interop.Excel.Application();      Microsoft.Office.Interop.Excel.Workbook wbook = null;      Microsoft.Office.Interop.Excel.Worksheet wsheet = null;      Microsoft.Office.Interop.Excel.Range range = null;           app.Visible = false;           Thread.CurrentThread.CurrentCulture = new System.Globalization.CultureInfo("en-US");           string filePath = txtLoad.Text;           StringBuilder outXML = new StringBuilder();      string outFilePath = "";      try      {      if (filePath != "")      {      wbook = app.Workbooks._Open(filePath, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value, Missing.Value);      outXML.Append("<help>");      for (int i = 1; i <= wbook.Worksheets.Count; i++)      {      wsheet = (Microsoft.Office.Interop.Excel.Worksheet)wbook.Worksheets[i];//wbook.Worksheets.get_Item("Sheet1?);      range = wsheet.UsedRange;           System.Array myvalues = (System.Array)range.Cells.Value2;      if (myvalues != null)      {      int arrayRows = range.Rows.Count;      int arrayColumn = range.Columns.Count;           string[] columnHeader = new string[arrayColumn];           for (int columnCount = 1; columnCount < arrayColumn + 1; columnCount++)      {      if (myvalues.GetValue(1, columnCount) != null)      {      columnHeader[columnCount - 1] = myvalues.GetValue(1, columnCount).ToString().Replace(' ', '_');      }      }      char[] split = { '/', '\\', '.' };           string[] pathSplit = filePath.Split(split);           //outXML.Append("<" + pathSplit[pathSplit.Length - 2] + ">");           for (int rowCount = 2; rowCount <= arrayRows; rowCount++)      {      outXML.Append("<" + wsheet.Name + ">");      for (int columnCount = 0; columnCount < columnHeader.Length; columnCount++)      {      if (myvalues.GetValue(rowCount, columnCount + 1) != null)      {      outXML.Append("<" + columnHeader[columnCount] + ">");      outXML.Append(myvalues.GetValue(rowCount, columnCount + 1).ToString());      outXML.Append("</" + columnHeader[columnCount] + ">");      }      }      outXML.Append("</" + wsheet.Name + ">");      }      }      }      outXML.Append("</help>");      //outFilePath = "E:/online-taxes/Site-ASP/2011 Work Shedules Web/HelpFIles/Help_" + DateTime.Now.ToString().Replace(":", " ").Replace("/", " ").Replace(" ", "") + ".xml";           //FileStream xmlFile = new FileStream(outFilePath, FileMode.Create);      //Encoding encode = Encoding.UTF8;           //byte[] bytes = encode.GetBytes(outXML.ToString());      //xmlFile.Write(bytes, 0, bytes.Length);      //xmlFile.Close();           if (app != null)      {           app.Workbooks.Close();           app.Quit();           }           app = null;           wsheet = null;           range = null;      }      }      catch { }           return outXML.ToString();          }

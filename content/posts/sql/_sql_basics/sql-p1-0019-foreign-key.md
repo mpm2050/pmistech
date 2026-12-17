@@ -1,19 +1,19 @@
 ---
 url: sql-p1-0019
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0019FOREIGN KEY
-date: 2012-07-25 11:49:04
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0019FOREIGN KEY பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - foreign
- - key 
- - sql
+  - foreign
+  - key
+  - sql
+date: 2012-07-25 11:49:04
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 SQL foreign key என்பது ஒரு அட்டவணையில் உள்ள PRIMARY KEY ஆகும். இந்த PRIMARY KEY மதிப்பு மற்றொரு அட்டவணையின் ஒரு நிரல் மதிப்பாகக் குறிப்பிடப்படும். இவ்வாறான மதிப்பே foreign key என அழைக்கப்படுகிறது.  உதாரணமாக   select * from customers      select * from orders  cus_id      first_name                last_name                 city
  ------  ---  ---  ----------

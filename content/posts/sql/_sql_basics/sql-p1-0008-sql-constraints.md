@@ -1,18 +1,18 @@
 ---
-
 url: sql-p1-0008
-title:  SQL BASICS
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0008 Constraints
-date: 2012-07-24 04:45:13
-description: ""
-chapters: 
- - SQL BASICS
+description: இங்கு நாம் 0008 Constraints பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - contstraints 
- - sql
-
+  - contstraints
+  - sql
+date: 2012-07-24 04:45:13
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 - SQL கட்டுப்பாடுகள் (constraints) என்பது குறிப்பிட்ட நிரல் (column) எவ்வாறு அமைய வேண்டும் என்று கட்டுப்பாடுகளை விதிக்கப்பயன்படுகிறது. இதனை 

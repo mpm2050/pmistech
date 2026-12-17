@@ -1,14 +1,17 @@
 ---
-url: "rabbitmq-p01-008"
-title: "RabbitMQ"
-subtitle: "008: Windows"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p01-008
+title: RabbitMQ
 chapters:
-  - "01 Getting Started"
+  - 01 Getting Started
+subtitle: '008: Windows'
+description: 'இங்கு நாம் 008: Windows பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

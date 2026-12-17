@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0004"
-title:  "OOPS"
-
-subtitle: "0004. Inheritance"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0004
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0004. Inheritance
+description: இங்கு நாம் 0004. Inheritance பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "OOP"
-date: "2026-11-08 14:40:51"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - OOP
+date: 2026-11-08 14:40:51
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## What?

@@ -1,18 +1,17 @@
-
 ---
-
-url: "wpf-p1-0008"
-title: "Dot NET"
-subtitle: "0008. WPF Data Binding"
-date: "2026-12-04 17:59:17"
-description: ""
+url: wpf-p1-0008
+title: Dot NET
 chapters:
-  - "WPF"
+  - WPF
+subtitle: 0008. WPF Data Binding
+description: இங்கு நாம் 0008. WPF Data Binding பற்றி அறிவோம்
 categories:
-  - "Dot Net WPF"
+  - Dot Net WPF
 tags:
-  - "wpf"
-
+  - wpf
+date: 2026-12-04 17:59:17
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 - Process of Binding Visual element with data value.

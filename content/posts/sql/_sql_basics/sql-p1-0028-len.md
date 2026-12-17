@@ -1,16 +1,18 @@
 ---
-url: "sql-p1-0028"
-title: "SQL BASICS"
-subtitle: "0028   LEN()"
-date: "2012-08-13 11:28:29"
-description: ""
+url: sql-p1-0028
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0028   LEN()
+description: இங்கு நாம் 0028   LEN() பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "len"
-  - "sql"
-  - "basics"
+  - len
+  - sql
+  - basics
+date: 2012-08-13 11:28:29
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ஒரு column உள்ள மதிப்புகளின் நீளத்தைக் கண்டறிய LEN() செயலி பயன்படுகிறது.  SELECT len(last_name) AS [Length Of Last Name] from EMPLOYEES;  Length Of Last Name    --- ------   9    9    9    9    9   (5 row(s) affected) 

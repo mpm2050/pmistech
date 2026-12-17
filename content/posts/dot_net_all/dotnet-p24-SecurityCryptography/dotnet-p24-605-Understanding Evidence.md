@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p24-605"
-title: "Dot NET"
-subtitle: "605: Understanding Evidence"
-date: "2026-12-11 14:24:28"
-description: ""
+url: dotnet-p24-605
+title: Dot NET
 chapters:
-  - "24 Security and Cryptography"
+  - 24 Security and Cryptography
+subtitle: '605: Understanding Evidence'
+description: 'இங்கு நாம் 605: Understanding Evidence பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-11 14:24:28
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

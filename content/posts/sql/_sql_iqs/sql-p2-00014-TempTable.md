@@ -1,19 +1,17 @@
 ---
 url: sql-p2-00014
-title:  "SQL Practical"
-
-subtitle: "Temp Table"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Temp Table
+description: இங்கு நாம் Temp Table பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Temp Table"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Temp Table
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🧪 **SQL Temp Table (Temporary Table) — Explained**
 A **temporary table** in SQL Server (or other RDBMS) is a **short-lived table** that is stored in the **tempdb** database and used to store intermediate results for processing.

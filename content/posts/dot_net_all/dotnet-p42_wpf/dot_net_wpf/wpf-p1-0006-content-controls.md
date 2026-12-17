@@ -1,18 +1,17 @@
-
 ---
-
-url: "wpf-p1-0004"
-title: "Dot NET"
-subtitle: "0004. WPF Content & Controls"
-date: "2012-10-26 01:29:21"
-description: ""
+url: wpf-p1-0004
+title: Dot NET
 chapters:
-  - "WPF"
+  - WPF
+subtitle: 0004. WPF Content & Controls
+description: இங்கு நாம் 0004. WPF Content & Controls பற்றி அறிவோம்
 categories:
-  - "Dot Net WPF"
+  - Dot Net WPF
 tags:
-  - "WPF"
-
+  - WPF
+date: 2012-10-26 01:29:21
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 WPF (Windows Presentation Foundation) provides different controls to display information, accept user input, and organize application content.

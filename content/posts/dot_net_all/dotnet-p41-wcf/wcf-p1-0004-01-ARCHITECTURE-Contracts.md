@@ -1,18 +1,17 @@
-
 ---
-
 url: wcf-p1-0004-01
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: 0004-01 WCF ARCHITECTURE Contracts
-date: 2012-04-05 03:20:51
-description: ""
-chapters: 
-    - WCF
+description: இங்கு நாம் 0004-01 WCF ARCHITECTURE Contracts பற்றி அறிவோம்
 categories:
- - WCF
+  - WCF
 tags:
- - wcf
-
+  - wcf
+date: 2012-04-05 03:20:51
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ```mermaid

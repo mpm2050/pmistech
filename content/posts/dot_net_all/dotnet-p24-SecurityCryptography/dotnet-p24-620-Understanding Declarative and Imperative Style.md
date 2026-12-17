@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p24-620"
-title: "Dot NET"
-subtitle: "620: Understanding Declarative and Imperative Style"
-date: "2026-12-11 14:24:28"
-description: ""
+url: dotnet-p24-620
+title: Dot NET
 chapters:
-  - "24 Security and Cryptography"
+  - 24 Security and Cryptography
+subtitle: '620: Understanding Declarative and Imperative Style'
+description: 'இங்கு நாம் 620: Understanding Declarative and Imperative Style பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-11 14:24:28
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

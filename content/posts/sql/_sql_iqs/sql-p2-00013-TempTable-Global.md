@@ -1,19 +1,17 @@
 ---
 url: sql-p2-00013
-title:  "SQL Practical"
-
-subtitle: "TempTable-Global"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: TempTable-Global
+description: இங்கு நாம் TempTable-Global பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "TempTable-Global"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - TempTable-Global
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🌐 **Global Temporary Table in SQL Server**
 A **Global Temporary Table** is a type of temporary table that is **accessible to all sessions and connections** until the last session using it is closed.

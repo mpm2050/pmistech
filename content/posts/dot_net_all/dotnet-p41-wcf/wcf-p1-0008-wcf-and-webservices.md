@@ -1,19 +1,18 @@
-
 ---
-
 url: wcf-p1-0002
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: WCF vs Web Services
-date: 2012-02-02 20:01:00
-description: ""
-chapters: 
-    - WCF
+description: இங்கு நாம் WCF vs Web Services பற்றி அறிவோம்
 categories:
- - WCF
- - நூல்கள்
+  - WCF
+  - நூல்கள்
 tags:
- - wcf
-
+  - wcf
+date: 2012-02-02 20:01:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 # WCF vs Web Services

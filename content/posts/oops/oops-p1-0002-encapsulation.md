@@ -1,20 +1,17 @@
 ---
-url: "oops-p1-0002"
-title:  "OOPS"
-
-subtitle: "0002. Encapsulation"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0002
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0002. Encapsulation
+description: இங்கு நாம் 0002. Encapsulation பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "OOP"
-date: "2026-10-26 10:54:09"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
-
+  - OOP
+date: 2026-10-26 10:54:09
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## What?
 - Encapsulation is the process of hiding data and exposing only necessary functionalities using class. 

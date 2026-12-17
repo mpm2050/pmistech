@@ -1,19 +1,17 @@
 ---
-url: "asp_dot_net_core-0001"
-title: "Dot Net ASP.Net Core"
-
-subtitle: "Middleware Order"
-description: ""
-
-chapters: 
-    - "ASP.Net Core"
+url: asp_dot_net_core-0001
+title: Dot Net ASP.Net Core
+chapters:
+  - ASP.Net Core
+subtitle: Middleware Order
+description: இங்கு நாம் Middleware Order பற்றி அறிவோம்
 categories:
-    - "ASP.Net Core"
+  - ASP.Net Core
 tags:
-    - "Middleware"
-date: "2026-10-08 18:07:43"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Middleware
+date: 2026-10-08 18:07:43
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### **The Hidden Bugs in Program.cs**
 **1. AuthN before AuthZ**  

@@ -1,19 +1,17 @@
 ---
-url: "sodftdsgn-p1-0001"
-title:  "Software Design"
-
-subtitle: "Best Coding Practices"
-description: ""
-
-chapters: 
-    - "Software Design"
+url: sodftdsgn-p1-0001
+title: Software Design
+chapters:
+  - Software Design
+subtitle: Best Coding Practices
+description: இங்கு நாம் Best Coding Practices பற்றி அறிவோம்
 categories:
-    - "Software Design"
+  - Software Design
 tags:
-    - "Software Design"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Software Design
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### ✅ **Best Coding Practices (All Languages)**
 Good coding practices help 

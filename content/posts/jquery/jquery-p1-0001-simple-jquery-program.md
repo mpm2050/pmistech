@@ -1,18 +1,18 @@
 ---
 url: jquery-p1-0001
-title:  jQuery
-
+title: jQuery
+chapters:
+  - jQuery
 subtitle: A simple JQuery Program
-date: 2012-08-20 06:31:49
-description: ""
-
-chapters: 
-    - jQuery
+description: இங்கு நாம் A simple JQuery Program பற்றி அறிவோம்
 categories:
- - இணையம்
+  - இணையம்
 tags:
- - hide 
- - jquery
+  - hide
+  - jquery
+date: 2012-08-20 06:31:49
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 இந்த நிரல் மூலம் என்னும் tag கொண்ட உள்ளடக்கங்களை அதன் மீது click செய்யும் பொழுது மறையும்படி செய்யப்போகிறோம்.               
 

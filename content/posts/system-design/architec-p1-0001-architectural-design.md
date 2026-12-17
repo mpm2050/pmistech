@@ -1,19 +1,17 @@
 ---
-url: "system-design-p1-0001"
-title:  "System Design"
-
-subtitle: "0001 Architectural Design"
-description: "Waht is Architectural Design in SDLC"
-
-chapters: 
-    - "System Design"
+url: system-design-p1-0001
+title: System Design
+chapters:
+  - System Design
+subtitle: 0001 Architectural Design
+description: Waht is Architectural Design in SDLC
 categories:
-  - "System Design"
+  - System Design
 tags:
-  - "Architectural"
-date: "2026-09-27 02:08:20"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Architectural
+date: 2026-09-27 02:08:20
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 # Architectural Design
 ## 📖 Overview

@@ -1,19 +1,19 @@
 ---
 url: sql-p1-0033
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0033 ORDER BY Keyword
-date: 2012-07-22 09:07:38
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0033 ORDER BY Keyword பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - order
- - by 
- - sql
+  - order
+  - by
+  - sql
+date: 2012-07-22 09:07:38
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ORDER BY திரவிவார்த்தை (keyword) கிடைக்கும் விளைவு அட்டவணையை (resultset) வரிசைப்படுத்தப் பயன்படுகிறது.  
 

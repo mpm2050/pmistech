@@ -1,19 +1,17 @@
 ---
-url: "coding-test-0002"
-title: "Coding Test IQs"
-subtitle: "0002 Count Pairs That Form a Complete Day"
-description: ""
+url: coding-test-0002
+title: Coding Test IQs
 chapters:
-    - "Coding Test IQs"
+  - Coding Test IQs
+subtitle: 0002 Count Pairs That Form a Complete Day
+description: இங்கு நாம் 0002 Count Pairs That Form a Complete Day பற்றி அறிவோம்
 categories:
-    - "Algorithms"
+  - Algorithms
 tags:
-    - "OOP"
-companies:
-    - "Infosys"
-date: "2026-11-18 16:56:50"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - OOP
+date: 2026-11-18 16:56:50
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Given an integer array `hours` representing times in **hours**, return an integer denoting the number of pairs `i`, `j` where `i < j` and `hours[i] + hours[j]` forms a **complete day**.
 A **complete day** is defined as a time duration that is an **exact** **multiple** of 24 hours.

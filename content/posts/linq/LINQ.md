@@ -1,19 +1,17 @@
 ---
-
 url: linq-p1-0001
-title:  LINQ
-
+title: LINQ
+chapters:
+  - LINQ
 subtitle: How to fix the error LINQ to Entities
-date: 2020-03-19 05:07:39
-
-description: ""
-
-chapters: 
-    - LINQ
+description: இங்கு நாம் How to fix the error LINQ to Entities பற்றி அறிவோம்
 categories:
- - புகைப்படம்
+  - புகைப்படம்
 tags:
-
+  - NoTags
+date: 2020-03-19 05:07:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 How to fix the error: LINQ to Entities does not recognize the method get_Item(Int32) method, and this method cannot be translated into a store expression.

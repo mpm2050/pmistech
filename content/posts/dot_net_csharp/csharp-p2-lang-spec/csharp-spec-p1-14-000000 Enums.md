@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-14-000000"
-title: "CSharp Specification"
-subtitle: "14-000000 Enums"
-date: "2026-12-07 01:05:39"
-description: ""
+url: csharp-spec-p1-14-000000
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 14-000000 Enums
+description: இங்கு நாம் 14-000000 Enums பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

@@ -1,17 +1,17 @@
 ---
-url: " dot_net_asp-0005"
-title: "ASP.Net"
-subtitle: "0005 Cross-Site Request Forgery (CSRF)"
-description: ""
+url: ' dot_net_asp-0005'
+title: ASP.Net
 chapters:
-  - ".Net Basic"
+  - .Net Basic
+subtitle: 0005 Cross-Site Request Forgery (CSRF)
+description: இங்கு நாம் 0005 Cross-Site Request Forgery (CSRF) பற்றி அறிவோம்
 categories:
-  - "Dot Net Basic"
+  - Dot Net Basic
 tags:
-  - "Dot Net Basic"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Dot Net Basic
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 The correct term you're likely referring to is **Cross-Site Request Forgery (CSRF)**, which is sometimes mistakenly called **"crossed-based posting"** or similar.
 

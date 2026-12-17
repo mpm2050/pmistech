@@ -1,16 +1,18 @@
 ---
-url: "csharp_spec-p1-16-000000"
-title: "CSharp Specification"
-subtitle: "16-000000 Exceptions"
-date: "2026-12-07 00:37:06"
-description: ""
+url: csharp_spec-p1-16-000000
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 16-000000 Exceptions
+description: இங்கு நாம் 16-000000 Exceptions பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 00:37:06
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
  Checking

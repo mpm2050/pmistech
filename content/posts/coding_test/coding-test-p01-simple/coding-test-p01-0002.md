@@ -1,18 +1,18 @@
 ---
-url: "coding-test-p01-0002"
-title: "Coding Test 01"
-subtitle: "0002 Swapping 2 numbers using 2 vars "
-description: "Write a program to swap (intechange) two numbers using 2 variables"
+url: coding-test-p01-0002
+title: Coding Test 01
 chapters:
-    - "Coding Test 01"
+  - Coding Test 01
+subtitle: '0002 Swapping 2 numbers using 2 vars '
+description: Write a program to swap (intechange) two numbers using 2 variables
 categories:
-    - "Coding Test"
+  - Coding Test
 tags:
-    - "sawp"
-    - "intechange"
-date: "2026-12-13 18:05:27"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - sawp
+  - intechange
+date: 2026-12-13 18:05:27
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

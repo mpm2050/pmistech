@@ -1,19 +1,17 @@
 ---
 url: sql-p2-00011
-title:  "SQL Practical"
-
-subtitle: "Order count for customers under the age of 20"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Order count for customers under the age of 20
+description: இங்கு நாம் Order count for customers under the age of 20 பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Salary"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Salary
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

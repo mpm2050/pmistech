@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0058
-title:  "Dot Net ASP.Net"
-
-subtitle:   CreateUserWizard
-date: 2012-11-27 02:51:33
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: CreateUserWizard
+description: இங்கு நாம் CreateUserWizard பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2012-11-27 02:51:33
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 CREATE  User Page.aspx 

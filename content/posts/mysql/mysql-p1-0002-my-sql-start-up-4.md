@@ -1,17 +1,17 @@
 ---
-
 url: mysql-p1-0002
-title:  My sql start up
-
-date: 2020-06-23 13:01:26
-description: ""
-
-chapters: 
-    - My sql start up
+title: My sql start up
+chapters:
+  - My sql start up
+subtitle: My sql start up
+description: இங்கு நாம்  பற்றி அறிவோம்
 categories:
- - புகைப்படம்
+  - புகைப்படம்
 tags:
-
+  - NoTags
+date: 2020-06-23 13:01:26
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 checking all

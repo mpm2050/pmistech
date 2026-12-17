@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0001-01"
-title:  "OOPS"
-
-subtitle: "0001.01. Concrete Class"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0001-01
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0001.01. Concrete Class
+description: இங்கு நாம் 0001.01. Concrete Class பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "OOP"
-date: "2026-11-08 14:14:25"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - OOP
+date: 2026-11-08 14:14:25
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Class
 A class is a blueprint or template that defines the properties and behaviors of an object. It does not occupy memory until an object is created.  

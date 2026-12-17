@@ -1,18 +1,20 @@
 ---
-url: "sql-p1-0023"
-title: "SQL BASICS"
-subtitle: "0023  Increment"
-date: "2012-08-13 02:20:24"
-description: ""
+url: sql-p1-0023
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0023  Increment
+description: இங்கு நாம் 0023  Increment பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "identity"
-  - "increment"
-  - "sql"
-  - "basics"
+  - identity
+  - increment
+  - sql
+  - basics
+date: 2012-08-13 02:20:24
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
   IDENDITY மூலம் ஒரு தரவுநிரலின் (data column) மதிப்பை தன்-அதிகரிப்பு (Auto Increment) மூலம் விவரிக்க முடியும்.  

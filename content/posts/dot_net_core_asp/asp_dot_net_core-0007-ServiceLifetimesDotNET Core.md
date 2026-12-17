@@ -1,19 +1,17 @@
 ---
-url: "asp_dot_net_core-0007"
-title: "Dot Net ASP.Net Core"
-
-subtitle: "Service Lifetimes"
-description: ""
-
-chapters: 
-    - "ASP.Net Core"
+url: asp_dot_net_core-0007
+title: Dot Net ASP.Net Core
+chapters:
+  - ASP.Net Core
+subtitle: Service Lifetimes
+description: இங்கு நாம் Service Lifetimes பற்றி அறிவோம்
 categories:
-    - "ASP.Net Core"
+  - ASP.Net Core
 tags:
-    - "Service"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Service
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 In **.NET Core / .NET (5, 6, 7, 8)**, when you register services for **Dependency Injection (DI)**, you must specify a **lifetime**. This lifetime determines **how and when** the object instance is created and reused.
 

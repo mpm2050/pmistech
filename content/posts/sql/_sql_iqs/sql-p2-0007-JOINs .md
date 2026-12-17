@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0007
-title:  "SQL Practical"
-
-subtitle: "JOINs"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: JOINs
+description: இங்கு நாம் JOINs பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "JOINs"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - JOINs
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🔗 **SQL JOINs Explained (With Examples)**
 JOINs in SQL are used to **combine rows** from two or more tables based on **related columns** (typically primary and foreign keys).

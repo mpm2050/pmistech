@@ -1,20 +1,18 @@
 ---
-url: 'coding-test-0001'
-title:  "Coding Test IQs"
-
-subtitle: '0001 Select N th Highest Salary Employee'
-date:  '2026-06-30 23:00:00'
-
-chapters: 
-    - "Coding Test IQs"
+url: coding-test-0001
+title: Coding Test IQs
+chapters:
+  - Coding Test IQs
+subtitle: 0001 Select N th Highest Salary Employee
+description: Select N th Highest Salary Employee
 categories:
- - 'Algorithms'
+  - Algorithms
 tags:
- - 'DENSE_RANK'
- - 'RANK'
-fmContentType: 'ThingBig_Content_TypeV2'
+  - DENSE_RANK
+  - RANK
+date: 2026-06-30 23:00:00
 bannerinline: ''
-description: 'Select N th Highest Salary Employee'
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## 
 CREATE  TABLE

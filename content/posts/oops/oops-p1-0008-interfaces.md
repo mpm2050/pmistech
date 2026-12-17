@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0008"
-title:  "OOPS"
-
-subtitle: "0008. Interfaces"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0008
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0008. Interfaces
+description: இங்கு நாம் 0008. Interfaces பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "Interface"
-date: "2026-11-08 16:10:23"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Interface
+date: 2026-11-08 16:10:23
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## What?
 

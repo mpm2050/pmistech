@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0061
-title:  "Dot Net ASP.Net"
-
-subtitle:   Directory structure
-date: 2012-06-13 22:57:08
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Directory structure
+description: இங்கு நாம் Directory structure பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2012-06-13 22:57:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ASP.Net Directory structure / ASP.Net கோப்புபிரிவுகளின் அமைப்பு
 ASP.NET பல இணையப் பக்கனகளைத் தனகத்தே கொண்டு இருப்பதால் அவற்றின் பயன்பாடு குறித்து சில கோப்பு அமைப்புகளை உருவாக்கி இருக்கிறோம். அவைகள் பின் வருமாறு இருக்கின்றன,

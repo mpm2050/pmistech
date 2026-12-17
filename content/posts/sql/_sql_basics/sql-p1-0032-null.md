@@ -1,18 +1,20 @@
 ---
-url: "sql-p1-0032"
-title: "SQL BASICS"
-subtitle: "0032   Null"
-date: "2012-08-13 03:14:44"
-description: ""
+url: sql-p1-0032
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0032   Null
+description: இங்கு நாம் 0032   Null பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "is"
-  - null
-  - "sql"
-  - "basics"
+  - is
+  - 
+  - sql
+  - basics
+date: 2012-08-13 03:14:44
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
   ஒரு அட்டவணையில் பல மதிப்புகளைக் கொண்ட தரவுப்பதிவுகள் (Data Records) இருக்கலாம், அவைகள் அனைத்துமே ஒரு குறிபிட்ட தரவுநிரலுக்கு (Data column) மதிப்புகளைக் கொண்டு இருக்கும் எனச் சொல்வதற்கு இல்லை. இதனை எவ்வாறு அணுகுவது (How to handle) என்பதைப் பற்றி இங்கு சற்று சுர்க்கமாகக் காணப்போகிறோம்.  

@@ -1,23 +1,20 @@
 ---
-
 url: jquery-p1-13
-title:  jQuery
-
+title: jQuery
+chapters:
+  - jQuery
 subtitle: Jtable Using Pure static List
-date: 2019-07-29 11:08:39
-
-description: ""
-
-chapters: 
-    - jQuery
+description: இங்கு நாம் Jtable Using Pure static List பற்றி அறிவோம்
 categories:
- - நெட்
+  - நெட்
 tags:
- - asp
- - net 
- - jtable 
- - mvc
-
+  - asp
+  - net
+  - jtable
+  - mvc
+date: 2019-07-29 11:08:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 Model:

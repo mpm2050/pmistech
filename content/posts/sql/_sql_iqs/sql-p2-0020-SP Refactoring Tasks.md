@@ -1,18 +1,18 @@
 ---
-url: "sql-p2-0020"
-title: "SQL Practical"
-subtitle: "Common SP Refactoring Tasks"
-date: "2026-11-18 16:57:04"
-description: null
+url: sql-p2-0020
+title: SQL Practical
 chapters:
-  - "SQL Practical"
+  - SQL Practical
+subtitle: Common SP Refactoring Tasks
+description: இங்கு நாம் Common SP Refactoring Tasks பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "தரவுத்தள"
-  - "இயல்பாக்கம்"
-companies:
-  - "MPhasis"
+  - தரவுத்தள
+  - இயல்பாக்கம்
+date: 2026-11-18 16:57:04
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

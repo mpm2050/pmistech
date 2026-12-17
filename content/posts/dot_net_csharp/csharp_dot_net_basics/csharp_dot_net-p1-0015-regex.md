@@ -1,17 +1,21 @@
 ---
-url: "csharp_dot_net-p1-0015"
-title: "CSharp"
-subtitle: "RegularExpressions On C#"
-date: "2011-03-27 07:50:16"
-description: ""
+url: csharp_dot_net-p1-0015
+title: CSharp
 chapters:
-  - "CSharp"
+  - CSharp
+subtitle: RegularExpressions On C#
+description: இங்கு நாம் RegularExpressions On C# பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "c"
-  - "net"
+  - c
+  - net
+date: 2011-03-27 07:50:16
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
+
+
 
 using System;
 using System.Collections.Generic;

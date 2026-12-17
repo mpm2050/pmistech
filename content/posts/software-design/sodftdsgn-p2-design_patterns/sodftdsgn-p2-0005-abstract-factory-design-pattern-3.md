@@ -1,20 +1,20 @@
 ---
 url: sodftdsgn-p2-0005
-title:  "Design Patterns"
-
+title: Design Patterns
+chapters:
+  - Design Patterns
 subtitle: Abstract Factory Design Pattern
-date: 2012-08-12 14:23:00
-description: ""
-
-chapters: 
-    - "Design Patterns"
+description: இங்கு நாம் Abstract Factory Design Pattern பற்றி அறிவோம்
 categories:
- - Design Patterns
+  - Design Patterns
 tags:
- - abstract
- - factory 
- - design
- - pattern
+  - abstract
+  - factory
+  - design
+  - pattern
+date: 2012-08-12 14:23:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## ## Definition (வரையறை):
   

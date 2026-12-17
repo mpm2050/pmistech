@@ -1,19 +1,17 @@
 ---
-url: "iis-p1-0001"
-title:  "IIS"
-
-subtitle: "Load Balancing"
-description: ""
-
-chapters: 
-    - "IIS"
+url: iis-p1-0001
+title: IIS
+chapters:
+  - IIS
+subtitle: Load Balancing
+description: இங்கு நாம் Load Balancing பற்றி அறிவோம்
 categories:
-    - "IIS"
+  - IIS
 tags:
-    - "IIS"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - IIS
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **Load balancing at the application level** refers to distributing incoming traffic across multiple instances of your application to ensure:
 - High **availability**

@@ -1,17 +1,17 @@
 ---
 url: hugo-p1-0002
 title: HUGO
+chapters:
+  - HUGO Basics
 subtitle: 0002 Hugo Theme creation
 description: Learn about hugo theme creation
-chapters:
-    - HUGO Basics
 categories:
-    - HUGO
-    - Themes
+  - HUGO
+  - Themes
 tags:
-    - Hugo
+  - Hugo
 date: 2026-06-30 23:00:00
-bannerinline: ""
+bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 

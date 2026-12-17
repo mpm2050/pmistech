@@ -1,19 +1,17 @@
 ---
-url: "azure-p1-0002"
-title:  "AZURE"
-
-subtitle: "Azure DevOps"
-description: ""
-
-chapters: 
-    - "AZURE"
+url: azure-p1-0002
+title: AZURE
+chapters:
+  - AZURE
+subtitle: Azure DevOps
+description: இங்கு நாம் Azure DevOps பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "DevOps"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - DevOps
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **The term “DevOps” comes from combining** ***Development*** **(Dev) and** ***Operations*** **(Ops), coined around 2009 by Belgian consultant Patrick Debois to describe a cultural and technical movement that bridges the gap between software developers and IT operations.** It was meant to unify two historically siloed groups into one collaborative practice focused on faster, more reliable software delivery.
 ## 📜 Origins of the Name

@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p06-130"
-title: "Dot NET"
-subtitle: "130: Setting Control's Tab Order"
-date: "2018-12-18 11:19:36"
-description: ""
+url: dotnet-p06-130
+title: Dot NET
 chapters:
-  - "06 Windows Programming"
+  - 06 Windows Programming
+subtitle: "130: Setting Control's Tab Order"
+description: "இங்கு நாம் 130: Setting Control's Tab Order பற்றி அறிவோம்"
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

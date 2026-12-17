@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p01-004"
-title: "RabbitMQ"
-subtitle: "004: Message Queues"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p01-004
+title: RabbitMQ
 chapters:
-  - "01 Getting Started"
+  - 01 Getting Started
+subtitle: '004: Message Queues'
+description: 'இங்கு நாம் 004: Message Queues பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ```mermaid

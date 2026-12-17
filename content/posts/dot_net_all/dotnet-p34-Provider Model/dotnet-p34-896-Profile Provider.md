@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p34-896"
-title: "Dot NET"
-subtitle: "896: Profile Provider"
-date: "2026-12-10 21:01:00"
-description: ""
+url: dotnet-p34-896
+title: Dot NET
 chapters:
-  - "34 Provider Model"
+  - 34 Provider Model
+subtitle: '896: Profile Provider'
+description: 'இங்கு நாம் 896: Profile Provider பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-10 21:01:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p24-604"
-title: "Dot NET"
-subtitle: "604: Understanding Code Access Security"
-date: "2026-12-11 14:24:28"
-description: ""
+url: dotnet-p24-604
+title: Dot NET
 chapters:
-  - "24 Security and Cryptography"
+  - 24 Security and Cryptography
+subtitle: '604: Understanding Code Access Security'
+description: 'இங்கு நாம் 604: Understanding Code Access Security பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-11 14:24:28
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

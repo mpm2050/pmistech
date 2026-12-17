@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-07-030000"
-title: "CSharp Specification"
-subtitle: "07-030000 Member lookup"
-date: "2026-12-07 01:05:37"
-description: ""
+url: csharp-spec-p1-07-030000
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 07-030000 Member lookup
+description: இங்கு நாம் 07-030000 Member lookup பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:37
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

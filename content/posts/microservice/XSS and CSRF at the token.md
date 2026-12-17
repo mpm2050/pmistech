@@ -1,19 +1,17 @@
 ---
-url: "micser-p1-0002"
-title:  "Microservices "
-
-subtitle: "XSS & CSRF"
-description: ""
-
-chapters: 
-    - "Microservices "
+url: micser-p1-0002
+title: 'Microservices '
+chapters:
+  - 'Microservices '
+subtitle: XSS & CSRF
+description: இங்கு நாம் XSS & CSRF பற்றி அறிவோம்
 categories:
-    - "Microservices"
+  - Microservices
 tags:
-    - "Microservices"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Microservices
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Great clarification!
 Let’s now break down what **XSS** and **CSRF** attacks mean **in the context of tokens** (like session tokens, JWTs, or access tokens):---

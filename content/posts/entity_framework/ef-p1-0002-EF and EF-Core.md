@@ -1,19 +1,17 @@
 ---
-url: "ef-p1-0002"
-title:  "Entity Framework"
-
-subtitle: "0002 Normalization"
-description: ""
-
-chapters: 
-    - "Entity Framework"
+url: ef-p1-0002
+title: Entity Framework
+chapters:
+  - Entity Framework
+subtitle: 0002 Normalization
+description: இங்கு நாம் 0002 Normalization பற்றி அறிவோம்
 categories:
-    - "Entity Framework"
+  - Entity Framework
 tags:
-    - "Entity Framework"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Entity Framework
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 The **difference between Entity Framework (EF)** and **Entity Framework Core (EF Core)** is significant—both conceptually and technically. While they share similar goals (i.e., simplifying data access in .NET applications using ORM), they are **different frameworks** with different architectures and capabilities.
 

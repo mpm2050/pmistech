@@ -1,21 +1,19 @@
 ---
-url: "iq-p1-0020"
-title:  Interview Questions
-
-subtitle:  Interview Questions
-date: 2010-09-07 09:27:00
+url: iq-p1-0020
+title: Interview Questions
+chapters:
+  - Interview Questions
+subtitle: Interview Questions
 description: ஒரு class மற்றொரு class‑இன் properties மற்றும் methods‑ஐ பெறுவது
-
-chapters: 
-    - Interview Questions
 categories:
- - Interview Questions
+  - Interview Questions
 tags:
- - Inheritance
- - Implementation
- - Interface
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2" 
+  - Inheritance
+  - Implementation
+  - Interface
+date: 2010-09-07 09:27:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 1. **Inheritance (General Concept)**
 - **Definition**: ஒரு class மற்றொரு class‑இன் properties மற்றும் methods‑ஐ பெறுவது.  

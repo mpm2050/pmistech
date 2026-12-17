@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0012"
-title:  "OOPS"
-
-subtitle: "0012. Overriding"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0012
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0012. Overriding
+description: இங்கு நாம் 0012. Overriding பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "Overriding"
-date: "2026-09-27 02:19:19"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Overriding
+date: 2026-09-27 02:19:19
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 - Allows a subclass to provide a new implementation for a method defined in its base class.

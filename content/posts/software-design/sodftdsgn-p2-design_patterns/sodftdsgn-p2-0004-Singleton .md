@@ -1,19 +1,17 @@
 ---
-url: "sodftdsgn-p2-0004"
-title:  "Design Patterns"
-
-subtitle: "0004 Singleton"
-description: ""
-
-chapters: 
-    - "Design Patterns"
+url: sodftdsgn-p2-0004
+title: Design Patterns
+chapters:
+  - Design Patterns
+subtitle: 0004 Singleton
+description: இங்கு நாம் 0004 Singleton பற்றி அறிவோம்
 categories:
-    - "Design Patterns"
+  - Design Patterns
 tags:
-    - "tag1"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - tag1
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Excellent question — knowing **when to use a Singleton** in .NET (especially in ASP.NET Core) is key to managing memory and performance properly.
 

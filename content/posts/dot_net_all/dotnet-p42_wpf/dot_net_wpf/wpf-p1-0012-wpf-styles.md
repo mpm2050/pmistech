@@ -1,18 +1,17 @@
-
 ---
-
 url: wpf-p1-0012
-title: "Dot NET"
-subtitle: "0012. WPF Styles"
-date: 2026-12-04 18:10:36
-description: ""
+title: Dot NET
 chapters:
   - WPF
+subtitle: 0012. WPF Styles
+description: இங்கு நாம் 0012. WPF Styles பற்றி அறிவோம்
 categories:
   - Dot Net
 tags:
   - wpf
-
+date: 2026-12-04 18:10:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## 1. What are WPF Styles?

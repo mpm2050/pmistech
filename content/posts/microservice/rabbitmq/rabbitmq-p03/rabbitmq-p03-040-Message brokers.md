@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p03-040"
-title: "RabbitMQ"
-subtitle: "040: Message brokers"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p03-040
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '040: Message brokers'
+description: 'இங்கு நாம் 040: Message brokers பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 Message Oriented Middleware == Message brokers

@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-05-030312"
-title: "CSharp Specification"
-subtitle: "05-030312 Return statements"
-date: "2026-12-07 01:05:36"
-description: ""
+url: csharp-spec-p1-05-030312
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 05-030312 Return statements
+description: இங்கு நாம் 05-030312 Return statements பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

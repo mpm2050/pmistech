@@ -1,19 +1,17 @@
 ---
-url: "ef-p1-0006"
-title:  "Entity Framework"
-
-subtitle: "Stored Procedure"
-description: ""
-
-chapters: 
-    - "Entity Framework"
+url: ef-p1-0006
+title: Entity Framework
+chapters:
+  - Entity Framework
+subtitle: Stored Procedure
+description: இங்கு நாம் Stored Procedure பற்றி அறிவோம்
 categories:
-    - "Entity Framework"
+  - Entity Framework
 tags:
-    - "Entity Framework"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Entity Framework
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 To use a **Stored Procedure** with **Entity Framework (EF)** (especially EF Core), you have a few options depending on your EF version and needs. Here's how to do it in **Entity Framework Core** (EF Core 5, 6, or later):---
 ### ✅ 1. **Simple Stored Procedure Call (No Result or Scalar Result)**

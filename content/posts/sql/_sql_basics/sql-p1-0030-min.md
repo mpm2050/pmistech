@@ -1,17 +1,19 @@
 ---
-url: "sql-p1-0030"
-title: "SQL BASICS"
-subtitle: "0030   MIN()"
-date: "2012-08-13 10:10:16"
-description: ""
+url: sql-p1-0030
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0030   MIN()
+description: இங்கு நாம் 0030   MIN() பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "min"
-  - "sql"
-  - "basics"
+  - min
+  - sql
+  - basics
+date: 2012-08-13 10:10:16
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
    ஒரு தரவு நிரலில் உள்ள குறைந்த மதிப்பைப் பெற MIN உதவுகிறது.  

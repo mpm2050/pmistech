@@ -1,21 +1,23 @@
 ---
-url: "sql-p1-0021"
-title: "SQL BASICS"
-subtitle: "0021  HAVING"
-date: "2012-08-13 11:19:10"
-description: ""
+url: sql-p1-0021
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0021  HAVING
+description: இங்கு நாம் 0021  HAVING பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "group"
-  - "by"
-  - "having"
-  - "sql"
-  - "basics"
-  - "where"
-  - "clause"
+  - group
+  - by
+  - having
+  - sql
+  - basics
+  - where
+  - clause
+date: 2012-08-13 11:19:10
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
    group by உபயோகம் செய்யும் பொழுது where CLAUSE உபயோகம் செய்ய முடியாது. அதற்குப் பதிலாக HAVING என்னும் செயலி உபயோகம் செய்யப்படுகிறது.  

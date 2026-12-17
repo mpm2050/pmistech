@@ -1,19 +1,17 @@
 ---
 url: sql-p2-00015
-title:  "SQL Practical"
-
-subtitle: "Unique"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Unique
+description: இங்கு நாம் Unique பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Unique"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Unique
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🔐 **Unique Key in C# / .NET (Database & Code Perspective)**
 The term **"Unique Key"** typically refers to **database constraints**, but it can also relate to **data structures** or logic in C# ensuring uniqueness.

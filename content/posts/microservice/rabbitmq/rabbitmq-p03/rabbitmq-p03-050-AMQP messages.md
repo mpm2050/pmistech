@@ -1,14 +1,17 @@
 ---
-url: "rabbitmq-p03-050"
-title: "RabbitMQ"
-subtitle: "050: AMQP messages"
-date: "2026-12-12 00:59:09"
-description: ""
+url: rabbitmq-p03-050
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '050: AMQP messages'
+description: 'இங்கு நாம் 050: AMQP messages பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:09
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

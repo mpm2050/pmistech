@@ -1,19 +1,18 @@
-
 ---
-
-url: "wpf-p1-0011"
-title: "Dot NET"
-subtitle: "0011. WPF Resources"
-date: "2026-12-04 18:08:33"
-description: ""
+url: wpf-p1-0011
+title: Dot NET
 chapters:
-  - "WPF"
+  - WPF
+subtitle: 0011. WPF Resources
+description: இங்கு நாம் 0011. WPF Resources பற்றி அறிவோம்
 categories:
-  - "Dot Net WPF"
+  - Dot Net WPF
 tags:
-  - "wpf"
+  - wpf
   - Resources
-
+date: 2026-12-04 18:08:33
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## 1. What are WPF Resources?

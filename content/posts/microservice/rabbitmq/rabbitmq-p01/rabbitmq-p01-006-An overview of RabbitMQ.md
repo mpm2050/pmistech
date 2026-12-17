@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p01-006"
-title: "RabbitMQ"
-subtitle: "006: An overview of RabbitMQ"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p01-006
+title: RabbitMQ
 chapters:
-  - "01 Getting Started"
+  - 01 Getting Started
+subtitle: '006: An overview of RabbitMQ'
+description: 'இங்கு நாம் 006: An overview of RabbitMQ பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 - RabbitMQ is an open source Message Broker software that tries to solve messaging problems by implementing the AMQP

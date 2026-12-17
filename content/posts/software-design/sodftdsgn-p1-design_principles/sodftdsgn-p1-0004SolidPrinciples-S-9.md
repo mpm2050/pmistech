@@ -1,17 +1,17 @@
 ---
-url: "sodftdsgn-p1-0009"
-title:  "Software Design"
-subtitle: "SOLID principles - S Means"
-description: "A class available for single reason only."
-chapters: 
-    - "Software Design"
+url: sodftdsgn-p1-0009
+title: Software Design
+chapters:
+  - Software Design
+subtitle: SOLID principles - S Means
+description: A class available for single reason only.
 categories:
-    - "Software Design"
+  - Software Design
 tags:
-    - "SOLID"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - SOLID
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## ✅ 1. Single Responsibility Principle (SRP)

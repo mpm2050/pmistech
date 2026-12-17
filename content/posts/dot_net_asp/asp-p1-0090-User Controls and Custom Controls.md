@@ -1,19 +1,17 @@
 ---
 url: dot_net_asp-p1-0090
-title:  "Dot Net ASP.Net"
-
-subtitle: "0001 **User Controls** and **Custom Controls**"
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: 0001 **User Controls** and **Custom Controls**
+description: இங்கு நாம் 0001 **User Controls** and **Custom Controls** பற்றி அறிவோம்
 categories:
-    - "Agile"
+  - Agile
 tags:
-    - "Agile"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Agile
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 In ASP.NET, both **User Controls** and **Custom Controls** are used to 

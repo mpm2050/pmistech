@@ -1,19 +1,17 @@
 ---
-url: "sodftdsgn-p2-0001"
-title:  "Design Patterns"
-
-subtitle: "0001 CQRS"
-description: ""
-
-chapters: 
-    - "Design Patterns"
+url: sodftdsgn-p2-0001
+title: Design Patterns
+chapters:
+  - Design Patterns
+subtitle: 0001 CQRS
+description: இங்கு நாம் 0001 CQRS பற்றி அறிவோம்
 categories:
-    - "Design Patterns"
+  - Design Patterns
 tags:
-    - "CQRS"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - CQRS
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **CQRS** stands for **Command Query Responsibility Segregation**. It’s a software design pattern that separates the operations that 
 1. **change data** (commands) from 

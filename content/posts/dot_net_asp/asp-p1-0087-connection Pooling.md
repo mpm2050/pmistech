@@ -1,19 +1,17 @@
 ---
 url: dot_net_asp-p1-0087
-title:  "Dot Net ASP.Net"
-
-subtitle:  "ASP.Net Connection Pooling"
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: ASP.Net Connection Pooling
+description: இங்கு நாம் ASP.Net Connection Pooling பற்றி அறிவோம்
 categories:
-    - "Agile"
+  - Agile
 tags:
-    - "Agile"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Agile
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

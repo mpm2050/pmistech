@@ -1,17 +1,15 @@
 ---
-url: "docker-p1-0001"
-title:  "DOCKER"
-
-subtitle: "0001 Agile"
-description: ""
-
-chapters: 
-    - "DOCKER"
+url: docker-p1-0001
+title: DOCKER
+chapters:
+  - DOCKER
+subtitle: 0001 Agile
+description: இங்கு நாம் 0001 Agile பற்றி அறிவோம்
 categories:
-    - "Agile"
+  - Agile
 tags:
-    - "Agile"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Agile
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

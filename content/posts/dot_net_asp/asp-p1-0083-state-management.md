@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0083
-title:  "Dot Net ASP.Net"
-
-subtitle:   State Management
-date: 2011-06-08 07:35:51
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: State Management
+description: இங்கு நாம் State Management பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2011-06-08 07:35:51
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ASP.NET State Management  Author : Karthi B Kumar  Table of Contents  1. Introduction  1.1 Purpose  2. ASP.NET State Management  3. Client-Based State Management Options  3.1 View State  3.2 Hidden Fields  3.3 Cookies  3.4 Query Strings  3.5 Control State  4. Server-Based State Management Options  4.1 Application State  4.2 Session State  4.3 Profile Properties  5. References  1. Introduction  Purpose  The purpose of this document is to provide a basic knowledge for beginners to use different options of state management in .NET. This document provides an introduction to the state management concepts and explaining the usages of various state management options in .NET.  All the sample codes are developed in C#.NET with Visual Studio 2005. Samples included in this document have been tested and are workable.  2. ASP.NET State Management  A web application is stateless. A new instance of the Web page class is created every time that the page is requested from the server. This would ordinarily mean that all information in the page and in its controls would be lost with each round trip.  Whenever the page is posted to the server, a new instance of page class will be created and all information in the page and controls on the page would not be preserved. To overcome this limitation on web applications, ASP.NET provides several options to keep all the information associated with page. It allows managing the state at client side and server side.  3. Client-Based State Management Options  The following sections describe state management on the client computer.  View State  By default, the ASP.NET page uses view state to preserve page values and control property values between round trips. By using the page's ViewState property, you can access view state values and it is a dictionary of key/value pairs which holds the view-state data.  When the page is processed, the current state of the page and controls is hashed into a string and saved in the page as a hidden field. If the amount of data stored in the ViewState property exceeds the specified value in the MaxPageStateFieldLength then saved it in multiple hidden fields. When the page is posted back to the server, the page parses the view-state string and restores property information in the page.  And you can store Strings, Integers, Boolean values, Array objects, ArrayList objects, Hash tables, and custom type converters in view state manually.  A View State Example:  All examples specified in this document for state management are available in StateManagementCS project.  The following code demonstrates uses of view state. During Page Load, it creates CreateCustomerList collection. During Page PreRender, it stores CreateCustomerList collection in ViewState, read collection values from ViewState and bounded to GridView to display the collection value.  Complete code is available in Default.aspx file.  <%@ Page Language="C#" AutoEventWireup="true" CodeFile="Default.aspx.cs" Inherits="_Default" %>  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">  <script runat="server"> ArrayList CustomerList;  ArrayList CreateCustomerList()  {// 
 CREATE  a CustomerList Array.ArrayList CustomerList = new ArrayList(3); CustomerList.Add("ABC 1 Company");CustomerList.Add("ABC 2 Company");CustomerList.Add("ABC 3 Company"); return CustomerList;} public void GetCustomerList() { // read the customer list from view state and bind the CustomerList array in GridView1 CustomerList = (ArrayList)ViewState["CustomerListInViewState"];  this.GridView1.DataSource = CustomerList;this.GridView1.DataBind();} void Page_Load(object sender, EventArgs e)  {if (ViewState["CustomerListInViewState"] != null){ CustomerList = (ArrayList)ViewState["CustomerListInViewState"]; } else {  // CustomerLst is not available in view state, so 

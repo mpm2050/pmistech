@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0008
-title:  "SQL Practical"
-
-subtitle: "Keys"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Keys
+description: இங்கு நாம் Keys பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Keys"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Keys
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🔑 **SQL Keys Explained**
 In SQL and relational database design, **keys** are used to **uniquely identify rows** in a table and enforce **relationships** and **integrity**.

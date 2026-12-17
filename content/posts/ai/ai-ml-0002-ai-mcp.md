@@ -1,20 +1,18 @@
 ---
-url: "ai-ml-0002"
-title:  "AI Era 1"
-
-subtitle: "MCP"
-description: "Know about MCP"
-
-chapters: 
-    - "AI Era 1"
+url: ai-ml-0002
+title: AI Era 1
+chapters:
+  - AI Era 1
+subtitle: MCP
+description: Know about MCP
 categories:
-    - "Artificial Intelligence"
+  - Artificial Intelligence
 tags:
-    - "AI"
-    - "LLM"
-date: "2026-10-17 14:23:16"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - AI
+  - LLM
+date: 2026-10-17 14:23:16
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 MCP
 AI-ML c#, ASP.Net

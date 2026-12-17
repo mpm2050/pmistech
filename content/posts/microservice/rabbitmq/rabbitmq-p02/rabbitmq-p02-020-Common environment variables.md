@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p02-020"
-title: "RabbitMQ"
-subtitle: "020: Common environment variables"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p02-020
+title: RabbitMQ
 chapters:
-  - "02 Configuring RabbitMQ"
+  - 02 Configuring RabbitMQ
+subtitle: '020: Common environment variables'
+description: 'இங்கு நாம் 020: Common environment variables பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 * RABBITMQ_BASE: This variable basically locates the directory of RabbitMQ. This directory has the database and log files.

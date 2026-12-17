@@ -1,17 +1,17 @@
 ---
-url: "angular-p1-0000"
-title: "Angular"
-subtitle: "Install Angular Microsoft Visual Studio 2022"
-description: ""
+url: angular-p1-0000
+title: Angular
 chapters:
-    - "Angular"
+  - Angular
+subtitle: Install Angular Microsoft Visual Studio 2022
+description: இங்கு நாம் Install Angular Microsoft Visual Studio 2022 பற்றி அறிவோம்
 categories:
-    - "Angular"
+  - Angular
 tags:
-    - "Angular"
-date: "2026-11-26 17:21:12"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Angular
+date: 2026-11-26 17:21:12
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

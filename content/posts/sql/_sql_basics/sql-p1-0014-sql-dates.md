@@ -1,18 +1,20 @@
 ---
-url: "sql-p1-0014"
-title: "SQL BASICS"
-subtitle: "0014 Dates"
-date: "2012-08-13 03:03:41"
-description: ""
+url: sql-p1-0014
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0014 Dates
+description: இங்கு நாம் 0014 Dates பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "date"
-  - "functions"
-  - "sql"
-  - "basics"
+  - date
+  - functions
+  - sql
+  - basics
+date: 2012-08-13 03:03:41
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
   ஒரு தரவுத் தளத்தில் தேதி (date) என்பது முக்கிய பங்கு வகிக்கிறது. எனவே சில தேதி சார்ந்த செயலிகளை மட்டும் இங்கு காண்போம்.  

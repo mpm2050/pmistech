@@ -1,18 +1,17 @@
-
 ---
-
 url: wcf-p1-0009
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: WCF Fault Contract நிரல் பிழை ஒப்பந்தி
-date: 2019-05-26 03:29:00
-description: ""
-chapters: 
-    - WCF
+description: இங்கு நாம் WCF Fault Contract நிரல் பிழை ஒப்பந்தி பற்றி அறிவோம்
 categories:
- - WCF
+  - WCF
 tags:
- - wcf
-
+  - wcf
+date: 2019-05-26 03:29:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 # WCF Fault Contract

@@ -1,19 +1,17 @@
 ---
-url: "asp_dot_net_mvc-p1-0001"
-title:  "Dot Net ASP.Net MVC"
-
-subtitle: "Routing in MVC*"
-description: ""
-
-chapters: 
-    - "ASP.Net MVC"
+url: asp_dot_net_mvc-p1-0001
+title: Dot Net ASP.Net MVC
+chapters:
+  - ASP.Net MVC
+subtitle: Routing in MVC*
+description: இங்கு நாம் Routing in MVC* பற்றி அறிவோம்
 categories:
-    - "ASP.Net MVC"
+  - ASP.Net MVC
 tags:
-    - "MVC"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - MVC
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **Routing in MVC**
 Routing in **ASP.NET MVC** is a mechanism that maps incoming **URLs** to specific **controller actions**. It helps define clean and user-friendly URLs without relying on physical file paths.

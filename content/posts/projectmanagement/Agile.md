@@ -1,19 +1,17 @@
 ---
-url: "pm-p1-0001"
-title:  "Project Management"
-
-subtitle: "0001 Agile"
-description: ""
-
-chapters: 
-    - "Project Management"
+url: pm-p1-0001
+title: Project Management
+chapters:
+  - Project Management
+subtitle: 0001 Agile
+description: இங்கு நாம் 0001 Agile பற்றி அறிவோம்
 categories:
-    - "Agile"
+  - Agile
 tags:
-    - "Agile"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Agile
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **Agile** is a flexible and collaborative approach to project management and software development. Instead of planning everything upfront, Agile focuses on **iterative progress**, where teams work in short cycles (called **sprints (run at full speed over a short distance)**) to continuously improve and adapt based on feedback.
 It emphasizes:

@@ -1,18 +1,17 @@
-
 ---
-
 url: wcf-p1-0017
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: 17. WCF EXCEPTION HANDLING
-date: 2012-04-11 01:15:20
-description: ""
-chapters: 
- - WCF
+description: இங்கு நாம் 17. WCF EXCEPTION HANDLING பற்றி அறிவோம்
 categories:
- - WCF
+  - WCF
 tags:
- - wcf
-
+  - wcf
+date: 2012-04-11 01:15:20
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 - If Service throw error it will not reach the client side

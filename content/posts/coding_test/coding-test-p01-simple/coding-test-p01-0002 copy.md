@@ -1,18 +1,18 @@
 ---
-url: "coding-test-p01-0003"
-title: "Coding Test 01"
-subtitle: "0003 Temperature centigrade to fohrenheit"
-description: "Write a program to convert Temperature centigrade to fohrenheit"
+url: coding-test-p01-0003
+title: Coding Test 01
 chapters:
-    - "Coding Test 01"
+  - Coding Test 01
+subtitle: 0003 Temperature centigrade to fohrenheit
+description: Write a program to convert Temperature centigrade to fohrenheit
 categories:
-    - "Coding Test"
+  - Coding Test
 tags:
-    - "sawp"
-    - "intechange"
-date: "2026-12-13 18:05:27"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - sawp
+  - intechange
+date: 2026-12-13 18:05:27
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

@@ -1,17 +1,17 @@
 ---
-url: "ef-p1-0003"
-title:  "Entity Framework"
-subtitle: "0004 AsNoTracking()"
-description: "performance-optimized EF repository pattern"
-chapters: 
-    - "Entity Framework"
+url: ef-p1-0003
+title: Entity Framework
+chapters:
+  - Entity Framework
+subtitle: 0004 AsNoTracking()
+description: performance-optimized EF repository pattern
 categories:
-    - "Entity Framework"
+  - Entity Framework
 tags:
-    - "Entity Framework"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Entity Framework
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 If you're using **Entity Framework (EF Core)** and care about performance (you should!), there are many techniques to **optimize query speed**, **reduce memory usage**, and **avoid pitfalls**.

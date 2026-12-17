@@ -1,18 +1,17 @@
-
 ---
-
-url: "wpf-p1-0003"
-title: "Dot NET"
-subtitle: "0003. WPF Architecture"
-date: "2012-10-26 01:26:48"
-description: ""
+url: wpf-p1-0003
+title: Dot NET
 chapters:
-  - "WPF"
+  - WPF
+subtitle: 0003. WPF Architecture
+description: இங்கு நாம் 0003. WPF Architecture பற்றி அறிவோம்
 categories:
-  - "Dot Net WPF"
+  - Dot Net WPF
 tags:
-  - "wpf"
-
+  - wpf
+date: 2012-10-26 01:26:48
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 WPF (Windows Presentation Foundation) is a UI framework developed by Microsoft for building Windows desktop applications.

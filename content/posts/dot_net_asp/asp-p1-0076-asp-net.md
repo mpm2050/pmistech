@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0076
-title:  "Dot Net ASP.Net"
-
-subtitle:  
-date: 2011-05-29 06:21:15
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Dot Net ASP.Net
 description: ASP.NET என்றால் என்ன?
-
-chapters: 
-    - ASP.Net
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2011-05-29 06:21:15
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## அறிமுகம்:
 ASP.NET என்பது அடுத்த தலைமுறைக்கான (generation) ASP ஆகும், 

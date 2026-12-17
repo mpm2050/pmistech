@@ -1,17 +1,17 @@
 ---
-url: "coding-test-0004"
-title:  "Coding Test IQs"
-
-subtitle: "Swapping two Vars"
-date: "2026-09-03 07:06:39"
-
-chapters: 
-    - "Coding Test IQs"
+url: coding-test-0004
+title: Coding Test IQs
+chapters:
+  - Coding Test IQs
+subtitle: Swapping two Vars
+description: swapping two Vars
 categories:
-    - "Algorithms"
+  - Algorithms
 tags:
-    - "swap"
-description: "swapping two Vars"
+  - swap
+date: 2026-09-03 07:06:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## swapping2Vars
 ```cs

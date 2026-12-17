@@ -47,6 +47,25 @@
     ],
     "description": "Insert Hugo youtube shortcode"
   }
+  ,"hugoyaml": {
+    "prefix": "hugoyaml",
+    "body": [
+"---"
+,"url: \"url-pn-000n\""
+,"title: \"XXXtitleXXX\""
+,"subtitle: \"XXXsubtitleXXX\""
+,"description: \"\""
+,"categories:"
+,"    - \"Cat1\""
+,"tags:"
+,"    - \"tag1\""
+,"date: \"2026-06-30 23:00:00\""
+,"bannerinline: \"\""
+,"fmContentType: \"ThingBig_Content_TypeV2\""
+,"---"
+    ],
+    "description": "Insert Hugo youtube shortcode"
+  }
 
 	// You can also restrict snippets to specific files using include/exclude patterns:
 	// "Test snippet": {

@@ -1,19 +1,17 @@
 ---
-url: "api-p1-0001"
-title:  "API"
-
-subtitle: "CORS (Cross-Origin Resource Sharing)"
-description: ""
-
-chapters: 
-    - "API"
+url: api-p1-0001
+title: API
+chapters:
+  - API
+subtitle: CORS (Cross-Origin Resource Sharing)
+description: இங்கு நாம் CORS (Cross-Origin Resource Sharing) பற்றி அறிவோம்
 categories:
-    - "API"
+  - API
 tags:
-    - "CORS"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - CORS
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🌐 What is CORS (Cross-Origin Resource Sharing)?
 **CORS** stands for **Cross-Origin Resource Sharing** — a security feature implemented by **browsers** to **control** which domains (origins) are allowed to **access resources (APIs, fonts, AJAX requests, etc.)** from another domain.

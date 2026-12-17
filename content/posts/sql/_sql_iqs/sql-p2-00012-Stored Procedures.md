@@ -1,19 +1,17 @@
 ---
 url: sql-p2-00012
-title:  "SQL Practical"
-
-subtitle: "Stored Procedure"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Stored Procedure
+description: இங்கு நாம் Stored Procedure பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Stored Procedure"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Stored Procedure
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🧾 **What is a Stored Procedure in SQL?**
 A **Stored Procedure** is a **precompiled collection of one or more SQL statements** stored under a name in the database. You can **execute it repeatedly** without rewriting the SQL every time.

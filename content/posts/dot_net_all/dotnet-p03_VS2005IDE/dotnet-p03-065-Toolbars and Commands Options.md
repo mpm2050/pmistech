@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p03-065"
-title: "Dot NET"
-subtitle: "065: Toolbars and Commands Options"
-date: "2018-12-18 11:19:36"
-description: ""
+url: dotnet-p03-065
+title: Dot NET
 chapters:
-  - "03 Visual Studio 2005 IDE"
+  - 03 Visual Studio 2005 IDE
+subtitle: '065: Toolbars and Commands Options'
+description: 'இங்கு நாம் 065: Toolbars and Commands Options பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

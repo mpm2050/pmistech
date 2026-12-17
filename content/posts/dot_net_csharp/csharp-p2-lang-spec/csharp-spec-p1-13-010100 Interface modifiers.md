@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-13-010100"
-title: "CSharp Specification"
-subtitle: "13-010100 Interface modifiers"
-date: "2026-12-07 01:05:39"
-description: ""
+url: csharp-spec-p1-13-010100
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 13-010100 Interface modifiers
+description: இங்கு நாம் 13-010100 Interface modifiers பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

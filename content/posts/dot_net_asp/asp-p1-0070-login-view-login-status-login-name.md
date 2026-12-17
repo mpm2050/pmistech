@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0070
-title:  "Dot Net ASP.Net"
-
-subtitle:   Login view, login status, login name
-date: 2012-11-27 02:55:28
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Login view, login status, login name
+description: இங்கு நாம் Login view, login status, login name பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2012-11-27 02:55:28
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Login view, login status, login name: 
 ஒரு மாஸ்டர் page உருவாக்கிக் கொள்ளவும். அதில் loginview, loginstatus loginname போன்ற control’களைச் சேர்க்கவும். மேலும் login செய்பவர் admin roleலாக இருப்பின் admin பக்கத்திற்கு உரிய linkயை loginview display செய்யும், மற்ற பயனர்களுக்கு அவர்களின் login name மற்றும் loginstatus போன்றவற்றை display செய்யும். அது பின்வருமாறு இருக்கும்.

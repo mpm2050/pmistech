@@ -1,19 +1,17 @@
 ---
-url: "azure-p2-0000"
-title:  "Azure 2"
-
-subtitle: "Azure offer?"
-description: ""
-
-chapters: 
-    - "Azure 2"
+url: azure-p2-0000
+title: Azure 2
+chapters:
+  - Azure 2
+subtitle: Azure offer?
+description: இங்கு நாம் Azure offer? பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "Azure regions"
-date: "2026-11-09 08:55:01"
-bannerinline: "/img/dot_net_asp/azure-service-categories.png"
-fmContentType: "ThingBig_Content_TypeV2"
+  - Azure regions
+date: 2026-11-09 08:55:01
+bannerinline: /img/dot_net_asp/azure-service-categories.png
+fmContentType: ThingBig_Content_TypeV2
 ---
 Azure is a continually expanding set of cloud services that help you meet current and future IT challenges. Azure gives you the freedom to build, manage, and deploy applications on a massive global network using your favorite tools and frameworks.
 ## What does Azure offer?

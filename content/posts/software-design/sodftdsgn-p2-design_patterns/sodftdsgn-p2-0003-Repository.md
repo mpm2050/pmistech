@@ -1,19 +1,17 @@
 ---
-url: "sodftdsgn-p2-0003"
-title:  "Design Patterns"
-
-subtitle: "0003 Repopsitory"
-description: ""
-
-chapters: 
-    - "Design Patterns"
+url: sodftdsgn-p2-0003
+title: Design Patterns
+chapters:
+  - Design Patterns
+subtitle: 0003 Repopsitory
+description: இங்கு நாம் 0003 Repopsitory பற்றி அறிவோம்
 categories:
-    - "Design Patterns"
+  - Design Patterns
 tags:
-    - "Repopsitory"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Repopsitory
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

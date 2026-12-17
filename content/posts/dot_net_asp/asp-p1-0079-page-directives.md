@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0079
-title:  "Dot Net ASP.Net"
-
-subtitle:   Page directives
-date: 2010-12-06 21:02:29
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Page directives
+description: இங்கு நாம் Page directives பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2010-12-06 21:02:29
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 What is it?
 Page directives are the optional settings that are used by the asp.net page and user controls when compilers process the ASP.net web form pages (aspx. files) and user control (.ascx files).

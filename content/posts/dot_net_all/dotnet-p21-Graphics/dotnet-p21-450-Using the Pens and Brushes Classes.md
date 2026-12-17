@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p21-450"
-title: "Dot NET"
-subtitle: "450: Using the Pens and Brushes Classes"
-date: "2026-12-11 14:31:42"
-description: ""
+url: dotnet-p21-450
+title: Dot NET
 chapters:
-  - "21 Graphics"
+  - 21 Graphics
+subtitle: '450: Using the Pens and Brushes Classes'
+description: 'இங்கு நாம் 450: Using the Pens and Brushes Classes பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-11 14:31:42
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

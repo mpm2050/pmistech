@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-07-040211"
-title: "CSharp Specification"
-subtitle: "07-040211 Inferred return type"
-date: "2026-12-07 01:05:38"
-description: ""
+url: csharp-spec-p1-07-040211
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 07-040211 Inferred return type
+description: இங்கு நாம் 07-040211 Inferred return type பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:38
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

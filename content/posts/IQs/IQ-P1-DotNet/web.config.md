@@ -1,16 +1,15 @@
 ---
-url: "iq-p1-0021"
-title:  Interview Questions
-
-subtitle:  "Interview Questions"
-date: "2026-09-18 17:31:39"
-description: ""
-
-chapters: 
-    - Interview Questions
+url: iq-p1-0021
+title: Interview Questions
+chapters:
+  - Interview Questions
+subtitle: Interview Questions
+description: இங்கு நாம் Interview Questions பற்றி அறிவோம்
 categories:
-    - "Dot Net"
-tags: null
-bannerinline: "/img/iqs/Api-Types.png"
-fmContentType: "ThingBig_Content_TypeV2"
+  - Dot Net
+tags:
+  - NoTags
+date: 2026-09-18 17:31:39
+bannerinline: /img/iqs/Api-Types.png
+fmContentType: ThingBig_Content_TypeV2
 ---

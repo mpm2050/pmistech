@@ -1,19 +1,17 @@
 ---
-url: "azure-p1-0001"
-title:  "AZURE"
-
-subtitle: "Azure Functions"
-description: ""
-
-chapters: 
-    - "AZURE"
+url: azure-p1-0001
+title: AZURE
+chapters:
+  - AZURE
+subtitle: Azure Functions
+description: இங்கு நாம் Azure Functions பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "Functions"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Functions
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 **Azure Functions** is a **serverless compute** service offered by Microsoft Azure that enables you to run event-driven code without having to explicitly provision or manage infrastructure. It's part of the **Azure Serverless Computing** ecosystem, which includes services like Azure Logic Apps and Azure Event Grid.
 

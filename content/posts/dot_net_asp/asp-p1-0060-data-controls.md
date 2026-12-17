@@ -1,20 +1,20 @@
 ---
 url: dot_net_asp-p1-0060
-title:  "Dot Net ASP.Net"
-
-subtitle:   Data Controls
-date: 2012-06-15 13:10:42
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Data Controls
+description: இங்கு நாம் Data Controls பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net 
- - data
- - controls
+  - asp
+  - net
+  - data
+  - controls
+date: 2012-06-15 13:10:42
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Controls என்பது தரவுத் தளத்தில்(database) உள்ள தரவுகளை (data) அட்டவணை வடிவில் காண்பிக்க பயன்படுகிறது. இதன் மூலம் ASP.NET Data Controls types:  GridView  DataList  DetailsView  FormView  Repeater  SqlDataSource  AccessDataSource  ObjectDataSource  XmlDataSource  SitemapDataSource    இவற்றைப் பற்றித் தெளிவாகக் காணப போகிறோம்   GridView GridView  ஒரு தரவை (a single record) வரிசைபடுத்த (sort columns), பக்கபடுத்துத்ல்  (page through data), மற்றும் திருத்துதல் (edit) அல்லது அழித்தல் (delete)  போன்றவற்றை செய்யப் பயன்படுகிறது      <asp:GridView ID="GridView1" runat="server"></asp:GridView> தரவுக் கட்டு (Data Binding): இரண்டு வகையான தரவுக் கட்டு முறைகள் உள்ளன.  DataSourceID - இந்த முறை மூலம் எந்த ஒரு data source control’உடன் கட்டி வைக்க உதவுகிறது. மேலும் வரிசைபடுத்த (sort columns), பக்கபடுத்துத்ல் (page through data), மற்றும் திருத்துதல் (edit) அல்லது அழித்தல் (delete) போன்றவை முன்னமே செய்யப் பட்டு இருக்கும். இந்த முறையே உபயோகத்திற்கு உகந்தது.       <asp:GridView ID="GridView1" runat="server" DataSourceID="AccessDataSource1">         </asp:GridView>       <asp:AccessDataSource ID="AccessDataSource1" runat="server">        </asp:AccessDataSource>   DataSource - இந்த முறை மூலம் எந்த ஒரு objects’உடன் –இவைகள் ADO.NET datasets and data readers’ஆகவும் இருக்கலாம்- கட்டி வைக்க உதவுகிறது. மேலும் வரிசைபடுத்த (sort columns), பக்கபடுத்துத்ல் (page through data), மற்றும் திருத்துதல் (edit) அல்லது அழித்தல் (delete) போன்றவை முன்னமே செய்யப் பட்டு இருக்காது தேவையான மாற்றத்திற்கு நிரல் (coding) செய்யப்பட வேண்டும்.     GridView1.DataSource = ds;GridView1.DataBind(); Editing and Deleting Data: தானாகவே GridView வாசிப்பு மட்டும் (read only) முறையில் இருக்கும். நமக்கு தேவைக்கு ஏற்ப edit, delete தரவுச் செயல்களுக்கும் நாம் உபயோகம் செய்ய முடியும். edit செய்ய writable controls உபயோகம் செய்யப்பட வேண்டும்.    
 public virtual bool AutoGenerateColumns { get; set; }

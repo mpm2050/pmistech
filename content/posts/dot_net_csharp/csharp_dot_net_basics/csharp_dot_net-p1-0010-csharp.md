@@ -1,17 +1,19 @@
 ---
-url: "csharp_dot_net-p1-0010"
-title: "Dot Net CSharp"
-subtitle: "C# extern"
-date: "2013-01-15 02:31:30"
-description: ""
+url: csharp_dot_net-p1-0010
+title: Dot Net CSharp
 chapters:
-  - "CSharp.Net"
+  - CSharp.Net
+subtitle: C# extern
+description: இங்கு நாம் C# extern பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "c"
-  - "net"
-  - "extern"
+  - c
+  - net
+  - extern
+date: 2013-01-15 02:31:30
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 In C#, the extern keyword is used in a few specific scenarios, mainly to indicate that a method or variable is implemented externally, outside of the C# code itself.
 extern திறவுச்சொல்லை DllImport என்னும் குணகம் உடன் உபயோகம் செய்யப்படுகிறது. இங்கு நாம் User32.dl என்னும் விண்டோஸ் dll'யை நமது நிரலுக்கு இறக்கி (import) அதில் உள்ள MessageBox என்னும் நிரல்ச்செயலியை உபயோகம் செய்யப் போகிறோம்.  திறவுச்சொற்கள்:  உதாரணம்:  

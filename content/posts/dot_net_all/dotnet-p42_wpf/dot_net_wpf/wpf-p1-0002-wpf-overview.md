@@ -1,18 +1,17 @@
-
 ---
-
-url: "wpf-p1-0002"
-title: "Dot NET"
-subtitle: "0002. WPF Overview"
-date: "2012-10-26 01:28:31"
-description: ""
+url: wpf-p1-0002
+title: Dot NET
 chapters:
-  - "WPF"
+  - WPF
+subtitle: 0002. WPF Overview
+description: இங்கு நாம் 0002. WPF Overview பற்றி அறிவோம்
 categories:
-  - "Dot Net WPF"
+  - Dot Net WPF
 tags:
-  - "wpf"
-
+  - wpf
+date: 2012-10-26 01:28:31
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 # 1. WPF Overview – Interview Points and Concepts

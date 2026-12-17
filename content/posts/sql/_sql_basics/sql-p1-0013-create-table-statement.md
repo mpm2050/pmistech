@@ -1,19 +1,19 @@
 ---
 url: sql-p1-0013
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0013 CREATE  TABLE Statement
-date: 2012-07-24 03:47:39
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0013 CREATE  TABLE Statement பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - create
- - table 
- - sql
+  - create
+  - table
+  - sql
+date: 2012-07-24 03:47:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ஒரு குறிப்பிட்ட தரவுத்தளத்தில் (database) புதிய அட்டவணையை உருவாக்க இந்த தரவுக்கட்டளை உபயோகம் செய்யப்படுகிறது.  வரைவுவரி (Syntax):                                  
 CREATE  TABLE table_name           (            column_name1 data_type,            column_name2 data_type,            column_name3 data_type,            ....            )                 உதாரணமாக,  

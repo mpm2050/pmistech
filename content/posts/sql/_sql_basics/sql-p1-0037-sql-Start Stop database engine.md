@@ -1,17 +1,17 @@
 ---
-
-url: "sql-p1-0037"
-title: "SQL BASICS"
-subtitle: "0037 Server 2005 Start and Stop database engine"
-date: "2011-08-21 07:32:46"
-description: ""
+url: sql-p1-0037
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0037 Server 2005 Start and Stop database engine
+description: இங்கு நாம் 0037 Server 2005 Start and Stop database engine பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "sql server 2005"
-
+  - sql server 2005
+date: 2011-08-21 07:32:46
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## How to start and stop database engine in SQL 2005?  

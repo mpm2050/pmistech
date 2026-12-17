@@ -1,16 +1,18 @@
 ---
-url: "csharp_dot_net-p1-0013"
-title: "CSharp"
-subtitle: "How to create a customized input using UserControl at C#"
-date: "2011-04-01 21:02:14"
-description: ""
+url: csharp_dot_net-p1-0013
+title: CSharp
 chapters:
-  - "CSharp"
+  - CSharp
+subtitle: How to create a customized input using UserControl at C#
+description: இங்கு நாம் How to create a customized input using UserControl at C# பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "c"
-  - "net"
+  - c
+  - net
+date: 2011-04-01 21:02:14
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 It is very difficult job for a reasonable programmer while creating a GUI. In my work experience I got lot of issues based upon the design. But it is very funny one creating a error free design at compile time itself; Here we will try to make a GUI which has; My tester always making issue document uder this very simply.

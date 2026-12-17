@@ -1,14 +1,17 @@
 ---
-url: "sql-p1-0038"
-title: "SQL BASICS"
-subtitle: "0038 Server Compact toolbox - Installation"
-date: "2020-03-13 04:54:50"
-description: ""
+url: sql-p1-0038
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0038 Server Compact toolbox - Installation
+description: இங்கு நாம் 0038 Server Compact toolbox - Installation பற்றி அறிவோம்
 categories:
-  - "SQL"
-tags: null
+  - SQL
+tags:
+  - NoTags
+date: 2020-03-13 04:54:50
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Pitchaimuthu – Software Crafter
 In VS 2019 The Compact Database installation process is given as below.

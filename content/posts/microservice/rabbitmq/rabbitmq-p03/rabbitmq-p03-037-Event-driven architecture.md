@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p03-037"
-title: "RabbitMQ"
-subtitle: "037: Event-driven architecture"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p03-037
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '037: Event-driven architecture'
+description: 'இங்கு நாம் 037: Event-driven architecture பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 producers send message to the

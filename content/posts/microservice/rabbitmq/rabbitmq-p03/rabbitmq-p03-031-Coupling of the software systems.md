@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p03-031"
-title: "RabbitMQ"
-subtitle: "031: Coupling of the software systems"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p03-031
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '031: Coupling of the software systems'
+description: 'இங்கு நாம் 031: Coupling of the software systems பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 - Problem Coupling is generally referred to as the expression of **dependency between two modules** with respect to each other

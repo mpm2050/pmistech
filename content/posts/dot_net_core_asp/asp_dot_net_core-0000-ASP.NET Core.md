@@ -1,19 +1,17 @@
 ---
-url: "asp_dot_net_core-0000"
-title: "Dot Net ASP.Net Core"
-
-subtitle: "Basic concepts"
-description: ""
-
-chapters: 
-    - "ASP.Net Core"
+url: asp_dot_net_core-0000
+title: Dot Net ASP.Net Core
+chapters:
+  - ASP.Net Core
+subtitle: Basic concepts
+description: இங்கு நாம் Basic concepts பற்றி அறிவோம்
 categories:
-    - "ASP.Net Core"
+  - ASP.Net Core
 tags:
-    - "ASP.Net Core"
-date: "2026-10-17 12:26:10"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - ASP.Net Core
+date: 2026-10-17 12:26:10
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## ASP.NET Core
 * ASP.NET Core is the open-source version of ASP.NET, 

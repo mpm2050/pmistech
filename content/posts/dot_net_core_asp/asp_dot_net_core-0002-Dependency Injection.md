@@ -1,19 +1,17 @@
 ---
-url: "asp_dot_net_core-0002"
-title: "Dot Net ASP.Net Core"
-
-subtitle: "Dependency Injection"
-description: ""
-
-chapters: 
-    - "ASP.Net Core"
+url: asp_dot_net_core-0002
+title: Dot Net ASP.Net Core
+chapters:
+  - ASP.Net Core
+subtitle: Dependency Injection
+description: இங்கு நாம் Dependency Injection பற்றி அறிவோம்
 categories:
-    - "ASP.Net Core"
+  - ASP.Net Core
 tags:
-    - "ASP.Net Core"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - ASP.Net Core
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## [Understanding Dependency Injection]()
 **Dependency Injection (DI)** is a design pattern used in software engineering to achieve **loose coupling** between classes and their dependencies. Instead of a class creating its own dependencies, they are provided by an external source, often referred to as an **injector**.

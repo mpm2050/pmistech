@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0068
-title:  "Dot Net ASP.Net"
-
-subtitle:   Login control
-date: 2012-11-27 02:43:05
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Login control
+description: இங்கு நாம் Login control பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2012-11-27 02:43:05
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Login control  வரைவுவரி (Syntax):  <asp:Login ID="Login1" runat="server">         </asp:Login> இதன் வடிவம்:  மேலும் புதிதாக வந்துள்ள பயனர்கள் புதிய user account உருவாக்கும் link கொடுக்கப்பட வேண்டும். இதனை பின்வருமாறு செய்யலாம். அதற்க்கு முன்னர் 
 CREATE  User Page.aspx, Forget Password Page.aspx ஆகிய பக்கங்களை உருவாக்கி CreateUserWizard, PasswordRecovery controls களை முறையே அவற்றுள் இடவும். பின்வருமாறு பக்கங்கள் வடிவமைப்பு இருக்கும்.  பின்னர் பின்வருமாறு login control properties செட் செய்யவும்.  <asp:Login ID="Login1" runat="server"     CreateUserText="Register New User Account"     CreateUserUrl="~/Login/

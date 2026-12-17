@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0007"
-title:  "OOPS"
-
-subtitle: "0007. Static Members"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0007
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0007. Static Members
+description: இங்கு நாம் 0007. Static Members பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "OOP"
-date: "2026-11-08 16:01:36"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - OOP
+date: 2026-11-08 16:01:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## What?
 Static members belong to the class rather than any instance.

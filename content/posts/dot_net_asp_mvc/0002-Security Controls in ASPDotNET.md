@@ -1,19 +1,17 @@
 ---
-url: "asp_dot_net_mvc-p1-0002"
-title:  "Dot Net ASP.Net MVC"
-
-subtitle: "Security Controls in ASP.NET"
-description: ""
-
-chapters: 
-    - "ASP.Net MVC"
+url: asp_dot_net_mvc-p1-0002
+title: Dot Net ASP.Net MVC
+chapters:
+  - ASP.Net MVC
+subtitle: Security Controls in ASP.NET
+description: இங்கு நாம் Security Controls in ASP.NET பற்றி அறிவோம்
 categories:
-    - "ASP.Net MVC"
+  - ASP.Net MVC
 tags:
-    - "ASP.NET"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - ASP.NET
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ASP.NET provides a wide range of **security controls and features** to help protect web applications from common threats like unauthorized access, data tampering, cross-site scripting (XSS), SQL injection, and more. These controls span multiple categories including authentication, authorization, data protection, input validation, and secure communication.
 

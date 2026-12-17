@@ -1,18 +1,20 @@
 ---
-url: "sql-p1-0020"
-title: "SQL BASICS"
-subtitle: "0020  Group By"
-date: "2012-08-13 10:51:18"
-description: ""
+url: sql-p1-0020
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0020  Group By
+description: இங்கு நாம் 0020  Group By பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "group"
-  - "by"
-  - "sql"
-  - "basics"
+  - group
+  - by
+  - sql
+  - basics
+date: 2012-08-13 10:51:18
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
    Group By – என்பது விளைவுக் கணத்தை குறிபிட்ட தரவுநிரல் (data column) அடிப்படையில் குழுக்களாக மாற்ற உதவுகிறது. இதில் கண்டிப்பாக ஒரு AGGREGATED Function உபயோகம் செய்யப்பட வேண்டும்.  

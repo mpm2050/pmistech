@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-04-010400"
-title: "CSharp Specification"
-subtitle: "04-010400 Simple types"
-date: "2026-12-07 01:05:34"
-description: ""
+url: csharp-spec-p1-04-010400
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 04-010400 Simple types
+description: இங்கு நாம் 04-010400 Simple types பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:34
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

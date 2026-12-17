@@ -1,18 +1,18 @@
 ---
 url: sql-p1-0007
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0007   CHECK
-date: 2012-07-28 14:23:17
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0007   CHECK பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - check 
- - sql
+  - check
+  - sql
+date: 2012-07-28 14:23:17
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Sql Check தரவுக்கட்டளை (command) ஒரு தரவுநிரலில் (டேபிள் column) இடப்படும் மதிப்புகள் அனைத்தும் குறிபிட்ட விதிமுறையை சார்ந்து அமைகின்றனவா என்பதை பரிசோதிக்கும்.  உதாரணமாக ஒரு column தேதியை பதிவு செய்து வைக்க உபயோகிக்கிறோம் என வைத்துக் கொள்வோம். அப்போது ஒரு சில் பயனர்கள் 31 க்கு மேல் இடுகிறார்கள் என வைத்துக் கொள்வோம். சாதாரணமாக நமது தரவுத் தளமும் அந்த மதிப்பை பதிவு செய்து கொள்ளும். ஆனால் உண்மையில் எந்த ஒரு தேதியும் 31 க்கு மேல் இருப்பதில்லை. இதனை தரவுத்தளத்தில் குறிப்பிட SQL CHECK உபயோகம் செய்யப்படுகிறது.     வரைவுவரி (Syntax):  
 CREATE  TABLE table_name  (……………………..  col_name [data_type] NOT NULL CHECK(condition),  ………………………..);     உதாரணமாக, தேதியை பரிசோதிக்க,  

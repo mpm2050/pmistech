@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p12-298"
-title: "Dot NET"
-subtitle: "298: Running the Application"
-date: "2018-12-18 11:19:37"
-description: ""
+url: dotnet-p12-298
+title: Dot NET
 chapters:
-  - "12 Developing Windows Mobile Applications"
+  - 12 Developing Windows Mobile Applications
+subtitle: '298: Running the Application'
+description: 'இங்கு நாம் 298: Running the Application பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:37
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

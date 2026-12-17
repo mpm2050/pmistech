@@ -1,22 +1,20 @@
 ---
-url: "oops-p1-0011"
-title:  "OOPS"
-
-subtitle: "0011. Overloading"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0011
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0011. Overloading
+description: இங்கு நாம் 0011. Overloading பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "Overloading"
-    - Method Overloading
-    - Constructor Overloading
-    - Operator overloading
-date: "2026-09-27 02:18:55"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Overloading
+  - Method Overloading
+  - Constructor Overloading
+  - Operator overloading
+date: 2026-09-27 02:18:55
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🔁 Overloading in C# (.NET Core)
 - Defining multiple methods with the same name but different signatures in the same class. 

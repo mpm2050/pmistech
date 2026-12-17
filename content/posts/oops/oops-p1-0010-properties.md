@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0010"
-title:  "OOPS"
-
-subtitle: "0010. Properties"
-description: ""
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0010
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0010. Properties
+description: இங்கு நாம் 0010. Properties பற்றி அறிவோம்
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "OOP"
-date: "2026-11-08 16:04:33"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - OOP
+date: 2026-11-08 16:04:33
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## What?
 Properties act as wrappers around private fields, controlling access.

@@ -1,19 +1,17 @@
 ---
-url: "hugo-p1-0001"
-title:  "HUGO"
-
-subtitle: "0001 Hugo"
-description: ""
-
-chapters: 
-    - "Entity Framework"
+url: hugo-p1-0001
+title: HUGO
+chapters:
+  - Entity Framework
+subtitle: 0001 Hugo
+description: இங்கு நாம் 0001 Hugo பற்றி அறிவோம்
 categories:
-    - "Entity Framework"
+  - Entity Framework
 tags:
-    - "Entity Framework"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Entity Framework
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 Hugo supports multilingual websites natively. You can maintain your **.NET Basic pages in English and Tamil (or any other language)** without duplicating your Hugo templates.

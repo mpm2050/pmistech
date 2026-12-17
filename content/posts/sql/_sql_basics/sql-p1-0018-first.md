@@ -1,17 +1,19 @@
 ---
-url: "sql-p1-0018"
-title: "SQL BASICS"
-subtitle: "0018   FIRST()"
-date: "2012-08-13 10:02:48"
-description: ""
+url: sql-p1-0018
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0018   FIRST()
+description: இங்கு நாம் 0018   FIRST() பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "first"
-  - "sql"
-  - "basics"
+  - first
+  - sql
+  - basics
+date: 2012-08-13 10:02:48
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
    ஒரு தரவுநிரலின் முதல் மதிப்பை அறிய FIRST என்னும் செயலி உபயோகம் செய்யப்படுகிறது.  

@@ -1,20 +1,22 @@
 ---
-url: "dot_net_asp-p1-0040"
-title: "ASP.Net"
-subtitle: "ASP.NET 4.0 - Session state compression"
-date: "2013-03-31 17:52:23"
-description: ""
+url: dot_net_asp-p1-0040
+title: ASP.Net
 chapters:
-  - "ASP.Net"
+  - ASP.Net
+subtitle: ASP.NET 4.0 - Session state compression
+description: இங்கு நாம் ASP.NET 4.0 - Session state compression பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "asp"
-  - "net"
-  - "asp"
-  - "net"
-  - "session"
-  - "management"
+  - asp
+  - net
+  - asp
+  - net
+  - session
+  - management
+date: 2013-03-31 17:52:23
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
   <?xml version=&quot;1.0&quot;?>
 <configuration>

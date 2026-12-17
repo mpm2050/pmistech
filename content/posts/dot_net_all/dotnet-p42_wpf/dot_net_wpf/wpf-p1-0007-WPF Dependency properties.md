@@ -1,18 +1,17 @@
-
 ---
-
-url: "wpf-p1-0007"
-title: "Dot NET"
-subtitle: "0007 WPF Dependency properties"
-date: "2012-10-26 01:29:21"
-description: ""
+url: wpf-p1-0007
+title: Dot NET
 chapters:
-  - "WPF"
+  - WPF
+subtitle: 0007 WPF Dependency properties
+description: இங்கு நாம் 0007 WPF Dependency properties பற்றி அறிவோம்
 categories:
-  - "Dot Net WPF"
+  - Dot Net WPF
 tags:
-  - "WPF"
-
+  - WPF
+date: 2012-10-26 01:29:21
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## 1. What is a Dependency Property?

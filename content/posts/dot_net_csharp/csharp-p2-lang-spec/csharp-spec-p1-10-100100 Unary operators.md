@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-10-100100"
-title: "CSharp Specification"
-subtitle: "10-100100 Unary operators"
-date: "2026-12-07 01:05:39"
-description: ""
+url: csharp-spec-p1-10-100100
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 10-100100 Unary operators
+description: இங்கு நாம் 10-100100 Unary operators பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

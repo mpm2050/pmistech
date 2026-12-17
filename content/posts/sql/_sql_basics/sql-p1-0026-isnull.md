@@ -1,17 +1,19 @@
 ---
-url: "sql-p1-0026"
-title: "SQL BASICS"
-subtitle: "0026 isnull()"
-date: "2012-08-13 03:43:11"
-description: ""
+url: sql-p1-0026
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0026 isnull()
+description: இங்கு நாம் 0026 isnull() பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "isnull"
-  - "sql"
-  - "basics"
+  - isnull
+  - sql
+  - basics
+date: 2012-08-13 03:43:11
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
 

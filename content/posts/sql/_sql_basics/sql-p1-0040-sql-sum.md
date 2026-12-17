@@ -1,17 +1,19 @@
 ---
-url: "sql-p1-0040"
-title: "SQL BASICS"
-subtitle: "0040 SUM()"
-date: "2012-08-13 10:17:40"
-description: ""
+url: sql-p1-0040
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0040 SUM()
+description: இங்கு நாம் 0040 SUM() பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "sql"
-  - "basics"
-  - "sum"
+  - sql
+  - basics
+  - sum
+date: 2012-08-13 10:17:40
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
    ஒரு நிரலின் மொத்த மதிப்பைப் பெற SUM() உபயோகம் செய்யப்படுகிறது.  

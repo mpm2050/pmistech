@@ -1,21 +1,18 @@
 ---
-
 url: jquery-p1-0002
-title:  jQuery
-
+title: jQuery
+chapters:
+  - jQuery
 subtitle: jQuery AJAX
-date: 2012-08-20 05:59:40
-
-description: ""
-
-chapters: 
-    - jQuery
+description: இங்கு நாம் jQuery AJAX பற்றி அறிவோம்
 categories:
- - இணையம்
+  - இணையம்
 tags:
- - ajax 
- - jquery
-
+  - ajax
+  - jquery
+date: 2012-08-20 05:59:40
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
             Request        Description                  $(selector).load(url,data,callback)        Load remote data into selected elements                  $.ajax(options)        Load remote data into an XMLHttpRequest object               &lt;&gt;&lt;/&gt;   

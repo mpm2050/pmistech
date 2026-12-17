@@ -1,19 +1,17 @@
 ---
-url: "ef-p1-0001"
-title:  "Entity Framework"
-
-subtitle: "0001 Connection Pooling"
-description: ""
-
-chapters: 
-    - "Entity Framework"
+url: ef-p1-0001
+title: Entity Framework
+chapters:
+  - Entity Framework
+subtitle: 0001 Connection Pooling
+description: இங்கு நாம் 0001 Connection Pooling பற்றி அறிவோம்
 categories:
-    - "Entity Framework"
+  - Entity Framework
 tags:
-    - "Entity Framework"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Entity Framework
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 In **.NET (ADO.NET)** or **Entity Framework Core**, **connection pooling** is a built-in feature that enhances performance by reusing existing connections to a database rather than creating a new one each time.
 ### ✅ **Requirements & Standard Settings for Connection Pooling**

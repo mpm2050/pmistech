@@ -1,20 +1,18 @@
 ---
-url: "ado_dot_net-p1-0001"
-title:  "ADO.NET"
-
-subtitle: "ADO.NET vs Entity Framework"
-description: ""
-
-chapters: 
-    - "ADO.NET"
+url: ado_dot_net-p1-0001
+title: ADO.NET
+chapters:
+  - ADO.NET
+subtitle: ADO.NET vs Entity Framework
+description: இங்கு நாம் ADO.NET vs Entity Framework பற்றி அறிவோம்
 categories:
-    - "ADO.NET"
+  - ADO.NET
 tags:
-    - "Entity Framework"
-    - ADO.NET
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Entity Framework
+  - ADO.NET
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Let’s look at **ADO.NET vs Entity Framework (EF)** — both are used for **data access in .NET**, but they serve **different levels of abstraction**.
 

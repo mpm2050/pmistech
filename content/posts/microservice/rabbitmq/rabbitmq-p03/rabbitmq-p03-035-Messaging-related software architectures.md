@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p03-035"
-title: "RabbitMQ"
-subtitle: "035: Messaging-related software architectures"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p03-035
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '035: Messaging-related software architectures'
+description: 'இங்கு நாம் 035: Messaging-related software architectures பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## Message Oriented Middleware

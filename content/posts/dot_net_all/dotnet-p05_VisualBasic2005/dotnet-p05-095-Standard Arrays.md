@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p05-095"
-title: "Dot NET"
-subtitle: "095: Standard Arrays"
-date: "2018-12-18 11:19:36"
-description: ""
+url: dotnet-p05-095
+title: Dot NET
 chapters:
-  - "05 Introduction to Visual Basic 2005"
+  - 05 Introduction to Visual Basic 2005
+subtitle: '095: Standard Arrays'
+description: 'இங்கு நாம் 095: Standard Arrays பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

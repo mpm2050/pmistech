@@ -1,19 +1,18 @@
-
 ---
-
-url: "wpf-p1-0005"
-title: "Dot NET"
-subtitle: "0005. WPF Layouts"
-date: "2012-10-26 01:25:27"
-description: ""
+url: wpf-p1-0005
+title: Dot NET
 chapters:
-  - "WPF"
+  - WPF
+subtitle: 0005. WPF Layouts
+description: இங்கு நாம் 0005. WPF Layouts பற்றி அறிவோம்
 categories:
-  - "Dot Net WPF"
+  - Dot Net WPF
 tags:
-  - "layout"
-  - "wpf"
-
+  - layout
+  - wpf
+date: 2012-10-26 01:25:27
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 WPF Layout is the mechanism used to arrange, position, and resize UI elements (controls) inside a window.

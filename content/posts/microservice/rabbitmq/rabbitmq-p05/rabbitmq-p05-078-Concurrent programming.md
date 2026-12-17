@@ -1,14 +1,17 @@
 ---
-url: "rabbitmq-p05-078"
-title: "RabbitMQ"
-subtitle: "078: Concurrent programming"
-date: "2026-12-12 00:59:09"
-description: ""
+url: rabbitmq-p05-078
+title: RabbitMQ
 chapters:
-  - "Plugins and Plugin Development"
+  - Plugins and Plugin Development
+subtitle: '078: Concurrent programming'
+description: 'இங்கு நாம் 078: Concurrent programming பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:09
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

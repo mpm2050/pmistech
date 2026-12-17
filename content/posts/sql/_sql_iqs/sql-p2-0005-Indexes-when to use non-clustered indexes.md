@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0005
-title:  "SQL Practical"
-
-subtitle: "non-clustered index"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: non-clustered index
+description: இங்கு நாம் non-clustered index பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Index"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Index
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## 📌 **What is a Non-Clustered Index?**
 A **non-clustered index** creates a **separate structure** from the data rows. It contains:

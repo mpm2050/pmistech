@@ -1,19 +1,17 @@
 ---
-url: "comps-p1-0001"
-title:  "SQL"
-
-subtitle: "Normalization"
-description: ""
-
-chapters: 
-    - "SQL"
+url: comps-p1-0001
+title: SQL
+chapters:
+  - SQL
+subtitle: Normalization
+description: இங்கு நாம் Normalization பற்றி அறிவோம்
 categories:
-    - "Technical Questions"
+  - Technical Questions
 tags:
-    - "Questions"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Questions
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Interviewing for a **Senior .NET Programmer** role at **PhillipCapital**? Here's a tailored list of questions you might encounter, blending insights from general .NET senior-level interviews with what’s known about PhillipCapital’s hiring style:
 ### 🧠 Technical Questions

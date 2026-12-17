@@ -1,19 +1,17 @@
 ---
 url: sql-p2-00010
-title:  "SQL Practical"
-
-subtitle: "Nth Highest Salary"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Nth Highest Salary
+description: இங்கு நாம் Nth Highest Salary பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Salary"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Salary
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Here’s your SQL script and output, professionally formatted for clarity and structured understanding. I've organized it into logical sections with headings and consistent indentation:---
 # 🗃️ Employee Table Setup and Data Manipulation in SQL Server---

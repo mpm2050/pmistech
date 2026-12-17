@@ -1,19 +1,17 @@
 ---
-
-url: "ef-p1-0004"
-title:  "Entity Framework"
-subtitle: "0004 FirstOrDefault() First()"
-description: ""
-chapters: 
-    - "Entity Framework"
+url: ef-p1-0004
+title: Entity Framework
+chapters:
+  - Entity Framework
+subtitle: 0004 FirstOrDefault() First()
+description: இங்கு நாம் 0004 FirstOrDefault() First() பற்றி அறிவோம்
 categories:
-    - "Entity Framework"
+  - Entity Framework
 tags:
-    - "Entity Framework"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
-
+  - Entity Framework
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 In **Entity Framework Core** (and LINQ in general), `First()` and `FirstOrDefault()` are both used to retrieve the **first matching element** from a collection or query, but there is a key difference in how they behave when **no match is found**.

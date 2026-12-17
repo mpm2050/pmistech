@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p22-522"
-title: "Dot NET"
-subtitle: "522: Setting the Trust Level"
-date: "2026-12-11 14:24:27"
-description: ""
+url: dotnet-p22-522
+title: Dot NET
 chapters:
-  - "22 Remoting 2005"
+  - 22 Remoting 2005
+subtitle: '522: Setting the Trust Level'
+description: 'இங்கு நாம் 522: Setting the Trust Level பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-11 14:24:27
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

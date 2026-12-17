@@ -1,21 +1,19 @@
 ---
-url: "soft-architec-p1-0003"
-title:  "Software Security"
-
-subtitle: "Authentication"
-description: ""
-
-chapters: 
-    - "Software Security"
+url: soft-architec-p1-0003
+title: Software Security
+chapters:
+  - Software Security
+subtitle: Authentication
+description: இங்கு நாம் Authentication பற்றி அறிவோம்
 categories:
-    - "Software Architecture"
+  - Software Architecture
 tags:
-    - SAML
-    - OAuth 2.0
-    - OIDC  
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - SAML
+  - OAuth 2.0
+  - OIDC
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 10 books I can't recommend enough:
 On your way to Software Architect

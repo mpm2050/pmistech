@@ -1,14 +1,16 @@
 ---
-url: "csharp-spec-p1-09-070100"
-title: "CSharp Specification"
-subtitle: "09-070100 Uniqueness of aliases"
-date: "2026-12-07 01:05:39"
-description: ""
+url: csharp-spec-p1-09-070100
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 09-070100 Uniqueness of aliases
+description: இங்கு நாம் 09-070100 Uniqueness of aliases பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

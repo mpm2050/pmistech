@@ -1,18 +1,18 @@
 ---
 url: sql-p1-0044
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0044 UNIQUE
-date: 2012-07-24 09:55:49
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0044 UNIQUE பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - sql 
- - unique
+  - sql
+  - unique
+date: 2012-07-24 09:55:49
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ஒரு தரவுஅட்டவணையில் ஒரு குறிபிட்ட தரவுநிரல் ஒரே ஒரு மதிப்பை அந்த அட்டவணை முழுவதும் பெற்று இருக்க வேண்டுமென விதிமுறையை இடும். இதன் மூலம் அந்த ஆடவனையில் இருக்கும் தரவை தனித் தன்மையுடன் கண்டு பிடிக்க உதவும். இதனைச் செய்ய 
 CREATE  TABLE மற்றும் ALTER TABLE உதவுகிறது.  வரைவுவரி (Syntax):                       SQL UNIQUE Constraint on 

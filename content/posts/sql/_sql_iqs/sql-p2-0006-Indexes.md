@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0006
-title:  "SQL Practical"
-
-subtitle: "Indexes"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Indexes
+description: இங்கு நாம் Indexes பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Indexes"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Indexes
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Here's a clear comparison between **Clustered Index** and **Non-Clustered Index**, often asked in **database or SQL-related interviews**:---
 ### ? **1. Clustered Index**

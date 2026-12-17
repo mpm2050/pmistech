@@ -1,15 +1,17 @@
 ---
-url: "sql-p1-0042"
-title: "SQL BASICS"
-subtitle: "0042 Tutorial"
-date: "2011-08-21 07:38:29"
-description: ""
+url: sql-p1-0042
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0042 Tutorial
+description: இங்கு நாம் 0042 Tutorial பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "பொருளடக்கம்"
+  - பொருளடக்கம்
+date: 2011-08-21 07:38:29
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 	தரவுத்தளம்
 	SQL Server 2005

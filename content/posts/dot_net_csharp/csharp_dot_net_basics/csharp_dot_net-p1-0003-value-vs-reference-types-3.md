@@ -1,18 +1,20 @@
 ---
-url: "csharp_dot_net-p1-0003"
-title: "Dot Net CSharp"
-subtitle: "C# Concepts Value vs Reference Types Part 3"
-date: "2011-06-06 09:34:00"
-description: ""
+url: csharp_dot_net-p1-0003
+title: Dot Net CSharp
 chapters:
-  - "CSharp.Net"
+  - CSharp.Net
+subtitle: C# Concepts Value vs Reference Types Part 3
+description: இங்கு நாம் C# Concepts Value vs Reference Types Part 3 பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "type"
-  - "value"
-  - "type"
+  - reference
+  - type
+  - value
+  - type
+date: 2011-06-06 09:34:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 The stack is a place in the computer memory where all the variables that are declared and initialized before runtime are stored. The heap is the section of computer memory where all the variables created or initialized at runtime are stored.
 What are the memory segments?

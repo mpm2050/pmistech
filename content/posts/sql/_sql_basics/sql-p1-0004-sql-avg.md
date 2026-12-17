@@ -1,17 +1,19 @@
 ---
-url: "sql-p1-0004"
-title: "SQL BASICS"
-subtitle: "0004 AVG"
-date: "2012-08-13 09:39:45"
-description: ""
+url: sql-p1-0004
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0004 AVG
+description: இங்கு நாம் 0004 AVG பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "avg"
-  - "sql"
-  - "basics"
+  - avg
+  - sql
+  - basics
+date: 2012-08-13 09:39:45
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
    சராசரியைக் காண AVG() என்னும் செயலி பயன்படுகிறது.  

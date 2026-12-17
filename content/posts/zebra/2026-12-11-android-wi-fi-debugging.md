@@ -1,19 +1,18 @@
-
 ---
-
 url: zebra-p1-0001
 title: Android
-subtitle: "1. Android Wi-Fi Debugging with ADB and Xamarin Visual Studio "
-date: 2026-12-11T07:26:34.869Z
-description: ""
 chapters:
   - Android
+subtitle: '1. Android Wi-Fi Debugging with ADB and Xamarin Visual Studio '
+description: இங்கு நாம் 1. Android Wi-Fi Debugging with ADB and Xamarin Visual Studio  பற்றி அறிவோம்
 categories:
   - Android
 tags:
   - Xamarin
   - Visual Studio
-
+date: 2026-12-11T07:26:34.869Z
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 Debugging an Android App over wifi opens up new scenarios that you can't simulate with an emulator or connected device via USB. If you are like me and have custom hardware that requires a large charging cradle, it makes it even harder to test a device in your hand. See my blog about the [Zebra TC70x] which shows you the kind of device I am currently working with.

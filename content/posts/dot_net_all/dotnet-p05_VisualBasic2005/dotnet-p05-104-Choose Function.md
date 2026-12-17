@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p05-104"
-title: "Dot NET"
-subtitle: "104: Choose Function"
-date: "2018-12-18 11:19:36"
-description: ""
+url: dotnet-p05-104
+title: Dot NET
 chapters:
-  - "05 Introduction to Visual Basic 2005"
+  - 05 Introduction to Visual Basic 2005
+subtitle: '104: Choose Function'
+description: 'இங்கு நாம் 104: Choose Function பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

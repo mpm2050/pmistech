@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p16-354"
-title: "Dot NET"
-subtitle: "354: Namespaces"
-date: "2018-12-18 11:19:37"
-description: ""
+url: dotnet-p16-354
+title: Dot NET
 chapters:
-  - "16 Introduction to CSharp 2005"
+  - 16 Introduction to CSharp 2005
+subtitle: '354: Namespaces'
+description: 'இங்கு நாம் 354: Namespaces பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:37
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

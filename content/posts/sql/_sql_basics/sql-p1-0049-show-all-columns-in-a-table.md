@@ -1,19 +1,21 @@
 ---
-url: "sql-p1-0049"
-title: "SQL BASICS"
-subtitle: "show all columns in a table"
-date: "2016-12-01 11:50:37"
-description: ""
+url: sql-p1-0049
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: show all columns in a table
+description: இங்கு நாம் show all columns in a table பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "columns"
-  - "object_id"
-  - "sys"
-  - "table"
-  - "tables"
+  - columns
+  - object_id
+  - sys
+  - table
+  - tables
+date: 2016-12-01 11:50:37
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ```sql

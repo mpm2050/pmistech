@@ -1,18 +1,18 @@
 ---
 url: dot_net_asp-p1-0086
-title:  "Dot Net ASP.Net"
-
-subtitle:  Simple Authorization in MVC
-date: 2019-07-04 15:32:00
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: Simple Authorization in MVC
+description: இங்கு நாம் Simple Authorization in MVC பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - authorize 
- - mvc
+  - authorize
+  - mvc
+date: 2019-07-04 15:32:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ஒரு Controller முழுதும் Authorization என்பதை பயன்படுத்த வேண்டும் என்றால், [Authorize] என்னும் Attribute'யை பயன்படுத்த வேண்டும்.
 இரண்டு வகையான Authorization MVCல் உள்ளது.

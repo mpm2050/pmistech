@@ -1,19 +1,18 @@
-
 ---
-
 url: wcf-p1-0010
-title: "Dot NET"
+title: Dot NET
+chapters:
+  - WCF
 subtitle: Endponts
-date: 2012-03-19 19:13:51
-description: ""
-chapters: 
-    - WCF
+description: இங்கு நாம் Endponts பற்றி அறிவோம்
 categories:
- - WCF
- - நூல்கள்
+  - WCF
+  - நூல்கள்
 tags:
- - wcf
-
+  - wcf
+date: 2012-03-19 19:13:51
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 # WCF Endpoints

@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p28-787"
-title: "Dot NET"
-subtitle: "787: The CheckBox Control"
-date: "2018-12-18 11:19:39"
-description: ""
+url: dotnet-p28-787
+title: Dot NET
 chapters:
-  - "28 Standard and HTML Controls"
+  - 28 Standard and HTML Controls
+subtitle: '787: The CheckBox Control'
+description: 'இங்கு நாம் 787: The CheckBox Control பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

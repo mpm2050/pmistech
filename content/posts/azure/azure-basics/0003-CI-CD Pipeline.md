@@ -1,19 +1,17 @@
 ---
-url: "azure-p1-0003"
-title:  "AZURE"
-
-subtitle: "Azure CI/CD"
-description: ""
-
-chapters: 
-    - "AZURE"
+url: azure-p1-0003
+title: AZURE
+chapters:
+  - AZURE
+subtitle: Azure CI/CD
+description: இங்கு நாம் Azure CI/CD பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "CI/CD"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - CI/CD
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 CI/CD Pipeline
 Deploying from **Development (Dev)** to **User Acceptance Testing (UAT)** in **Azure DevOps** involves setting up a **CI/CD pipeline** to automate the process. Here’s a general approach:

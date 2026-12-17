@@ -1,14 +1,17 @@
 ---
-url: "rabbitmq-p04-055"
-title: "RabbitMQ"
-subtitle: "055: High reliability in RabbitMQ"
-date: "2026-12-12 00:59:09"
-description: ""
+url: rabbitmq-p04-055
+title: RabbitMQ
 chapters:
-  - "Clustering and High Availability"
+  - Clustering and High Availability
+subtitle: '055: High reliability in RabbitMQ'
+description: 'இங்கு நாம் 055: High reliability in RabbitMQ பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:09
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

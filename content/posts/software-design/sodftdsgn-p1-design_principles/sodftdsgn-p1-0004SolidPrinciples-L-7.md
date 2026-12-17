@@ -1,19 +1,17 @@
 ---
-url: "sodftdsgn-p1-0007"
-title:  "Software Design"
-
-subtitle: "SOLID principles - L Means"
-description: ""
-
-chapters: 
-    - "Software Design"
+url: sodftdsgn-p1-0007
+title: Software Design
+chapters:
+  - Software Design
+subtitle: SOLID principles - L Means
+description: இங்கு நாம் SOLID principles - L Means பற்றி அறிவோம்
 categories:
-    - "Software Design"
+  - Software Design
 tags:
-    - "SOLID"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - SOLID
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## ✅ 3. Liskov Substitution Principle (LSP)

@@ -1,14 +1,16 @@
 ---
-url: "dotnet-p10-236"
-title: "Dot NET"
-subtitle: "236: Logical Operations"
-date: "2018-12-18 11:19:37"
-description: ""
+url: dotnet-p10-236
+title: Dot NET
 chapters:
-  - "10 Database Programming in Visual Basic 2005"
+  - 10 Database Programming in Visual Basic 2005
+subtitle: '236: Logical Operations'
+description: 'இங்கு நாம் 236: Logical Operations பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:37
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

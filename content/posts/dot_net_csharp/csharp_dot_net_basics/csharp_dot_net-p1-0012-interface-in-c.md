@@ -1,16 +1,18 @@
 ---
-url: "csharp_dot_net-p1-0009"
-title: "CSharp"
-subtitle: "Explain what is an Interface in C#"
-date: "2011-06-21 03:40:18"
-description: ""
+url: csharp_dot_net-p1-0009
+title: CSharp
 chapters:
-  - "CSharp"
+  - CSharp
+subtitle: Explain what is an Interface in C#
+description: இங்கு நாம் Explain what is an Interface in C# பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "interview"
-  - "questions"
+  - interview
+  - questions
+date: 2011-06-21 03:40:18
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 An Interface in C# is created using the interface keyword. An example is shown below.    &lt;span class="kwrd"&gt;using&lt;/span&gt; System;

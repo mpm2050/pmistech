@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0009
-title:  "SQL Practical"
-
-subtitle: "Keys"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: Keys
+description: இங்கு நாம் Keys பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "Normalization"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Normalization
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 📘 **SQL Normalization: A Clear Overview**
 **Normalization** is the process of organizing data in a relational database to **reduce redundancy** and **improve data integrity**. It involves dividing large tables into smaller, related tables and defining relationships between them.

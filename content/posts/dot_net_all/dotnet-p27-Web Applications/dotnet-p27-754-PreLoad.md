@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p27-754"
-title: "Dot NET"
-subtitle: "754: PreLoad"
-date: "2018-12-18 11:19:39"
-description: ""
+url: dotnet-p27-754
+title: Dot NET
 chapters:
-  - "27 Web Applications in ASP Dot Net"
+  - 27 Web Applications in ASP Dot Net
+subtitle: '754: PreLoad'
+description: 'இங்கு நாம் 754: PreLoad பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

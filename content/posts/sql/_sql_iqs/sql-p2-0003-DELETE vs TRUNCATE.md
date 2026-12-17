@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0003
-title:  "SQL Practical"
-
-subtitle: "`DELETE` vs `TRUNCATE`"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: '`DELETE` vs `TRUNCATE`'
+description: இங்கு நாம் `DELETE` vs `TRUNCATE` பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "DELETE"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - DELETE
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### ❌ `DELETE` vs `TRUNCATE` in SQL Server (and applicable to .NET usage)
 

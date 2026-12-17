@@ -1,16 +1,18 @@
 ---
-url: "csharp-spec-p1-13-040700"
-title: "CSharp Specification"
-subtitle: "13-040700 Abstract classes and interfaces"
-date: "2026-12-07 01:05:39"
-description: ""
+url: csharp-spec-p1-13-040700
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 13-040700 Abstract classes and interfaces
+description: இங்கு நாம் 13-040700 Abstract classes and interfaces பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 Like a non-abstract class, an abstract class must provide implementations of all members of the interfaces that are listed in the base class list of the class. However, an abstract class is permitted to map interface methods onto abstract methods. For example

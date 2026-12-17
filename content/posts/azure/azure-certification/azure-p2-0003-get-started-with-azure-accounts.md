@@ -1,19 +1,17 @@
 ---
-url: "azure-p2-0003"
-title:  "Azure 2"
-
-subtitle: "Azure account"
-description: ""
-
-chapters: 
-    - "Azure 2"
+url: azure-p2-0003
+title: Azure 2
+chapters:
+  - Azure 2
+subtitle: Azure account
+description: இங்கு நாம் Azure account பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "Azure regions"
-date: "2026-11-09 09:03:39"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Azure regions
+date: 2026-11-09 09:03:39
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 # Get started with Azure accounts
 Completed100 XP

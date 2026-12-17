@@ -1,22 +1,17 @@
 ---
-url: "coding-test-0003"
-title:  "Coding Test IQs"
-
-subtitle: "Calculate each user lent borrowed with net amount"
-description: ""
-
-chapters: 
-    - "Coding Test IQs"
+url: coding-test-0003
+title: Coding Test IQs
+chapters:
+  - Coding Test IQs
+subtitle: Calculate each user lent borrowed with net amount
+description: இங்கு நாம் Calculate each user lent borrowed with net amount பற்றி அறிவோம்
 categories:
-    - "Algorithms"
+  - Algorithms
 tags:
-    - "Transactions"
-companies:
-    - "Aspire Systems"
-    - "XOME"
-date: "2026-11-19 06:22:05"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Transactions
+date: 2026-11-19 06:22:05
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 You are given a list of lending transactions between multiple users. Each transaction has:
 

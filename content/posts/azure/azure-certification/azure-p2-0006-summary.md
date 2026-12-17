@@ -1,19 +1,17 @@
 ---
-url: "azure-p2-0006"
-title:  "Azure 2"
-
-subtitle: "Summary Core architectural components"
-description: ""
-
-chapters: 
-    - "Azure 2"
+url: azure-p2-0006
+title: Azure 2
+chapters:
+  - Azure 2
+subtitle: Summary Core architectural components
+description: இங்கு நாம் Summary Core architectural components பற்றி அறிவோம்
 categories:
-    - "AZURE"
+  - AZURE
 tags:
-    - "Azure regions"
-date: "2026-11-09 09:22:02"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Azure regions
+date: 2026-11-09 09:22:02
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 # Summary
 Completed100 XP

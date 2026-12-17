@@ -1,19 +1,17 @@
 ---
 url: sql-p2-0001
-title:  "SQL Practical"
-
-subtitle: "ACID Principle"
-description: ""
-
-chapters: 
-    - "SQL Practical"
+title: SQL Practical
+chapters:
+  - SQL Practical
+subtitle: ACID Principle
+description: இங்கு நாம் ACID Principle பற்றி அறிவோம்
 categories:
-    - "SQL"
+  - SQL
 tags:
-    - "ACID"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - ACID
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ### 🔐 **ACID Principles in Database Systems**
 **ACID** is a set of properties that guarantee reliable **transaction processing** in a **relational database** system.

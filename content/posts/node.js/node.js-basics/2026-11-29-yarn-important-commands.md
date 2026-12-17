@@ -1,15 +1,17 @@
 ---
-url: "nodejs-p1-0000"
-title: "node js"
-subtitle: "yarn important commands"
-description: ""
+url: nodejs-p1-0000
+title: node js
+chapters:
+  - nodejs
+subtitle: yarn important commands
+description: இங்கு நாம் yarn important commands பற்றி அறிவோம்
 categories:
-  - "nodejs"
+  - nodejs
 tags:
-  - "YARN"
-date: "2026-11-29 15:50:50"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - YARN
+date: 2026-11-29 15:50:50
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 # Yarn – Important Commands

@@ -1,19 +1,17 @@
 ---
-url: "system-design-p1-0002"
-title:  "System Design"
-
-subtitle: "automotive application"
-description: ""
-
-chapters: 
-    - "System Design"
+url: system-design-p1-0002
+title: System Design
+chapters:
+  - System Design
+subtitle: automotive application
+description: இங்கு நாம் automotive application பற்றி அறிவோம்
 categories:
-  - "Architectural"
+  - Architectural
 tags:
-  - "automotive"
-date: "2026-09-27 02:08:20"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - automotive
+date: 2026-09-27 02:08:20
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 An **automotive application** can mean different things depending on the context—software for vehicles, apps for car owners, or enterprise systems for automotive companies. Let me break it down into clear categories so you can decide which direction you want to explore:
 ### 🚗 Types of Automotive Applications

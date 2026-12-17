@@ -1,22 +1,22 @@
 ---
 url: dot_net_asp-p1-0082
-title:  "Dot Net ASP.Net"
-
-subtitle:   State Management View State
-date: 2012-10-28 11:04:18
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: State Management View State
+description: இங்கு நாம் State Management View State பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net 
- - asp
- - net
- - state
- - management
+  - asp
+  - net
+  - asp
+  - net
+  - state
+  - management
+date: 2012-10-28 11:04:18
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 Definition ViewState: 
     

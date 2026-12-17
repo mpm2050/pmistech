@@ -1,19 +1,19 @@
 ---
 url: sql-p1-0011
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0011   CREATE  Function
-date: 2012-08-04 06:47:19
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0011   CREATE  Function பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - create
- - function 
- - sql
+  - create
+  - function
+  - sql
+date: 2012-08-04 06:47:19
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 CREATE  Function என்பது ஒரு பயனர் உருவாக்கிய தனிபயன்செயலி (User Defined Function) ஆகும்.  Syntax:     

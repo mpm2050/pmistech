@@ -1,21 +1,21 @@
 ---
 url: sql-p1-0003
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0003 AND OR Operators
-date: 2012-07-22 09:01:35
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0003 AND OR Operators பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - and
- - clause 
- - or
- - clause 
- - sql
+  - and
+  - clause
+  - or
+  - clause
+  - sql
+date: 2012-07-22 09:01:35
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ஒன்றுக்கு மேற்பட்ட நிபந்தனைகளைக் கொடுத்து அவற்றைத் தெரிவு செய்ய   AND  OR Operators உபயோகம் செய்யப்படுகிறது.     

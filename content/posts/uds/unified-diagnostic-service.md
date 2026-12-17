@@ -1,19 +1,17 @@
 ---
-url: "pjrs-p1-0001"
-title:  "UDS"
-
-subtitle: "0001 Agile"
-description: ""
-
-chapters: 
-    - "UDS"
+url: pjrs-p1-0001
+title: UDS
+chapters:
+  - UDS
+subtitle: 0001 Agile
+description: இங்கு நாம் 0001 Agile பற்றி அறிவோம்
 categories:
-    - "Agile"
+  - Agile
 tags:
-    - "Agile"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Agile
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ISO 14229

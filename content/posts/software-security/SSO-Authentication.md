@@ -1,21 +1,19 @@
 ---
-url: "software-security-p1-0001"
-title:  "Software Security"
-
-subtitle: "Authentication"
-description: ""
-
-chapters: 
-    - "Software Security"
+url: software-security-p1-0001
+title: Software Security
+chapters:
+  - Software Security
+subtitle: Authentication
+description: இங்கு நாம் Authentication பற்றி அறிவோம்
 categories:
-    - "Software Security"
+  - Software Security
 tags:
-    - SAML
-    - OAuth 2.0
-    - OIDC  
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - SAML
+  - OAuth 2.0
+  - OIDC
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 SSO (Single Sign‑On) is a way to let users log in once and then access multiple applications or systems without needing to re‑enter their credentials each time. It’s widely used in enterprises to simplify authentication and improve security.
 ### 🔑 Core Idea

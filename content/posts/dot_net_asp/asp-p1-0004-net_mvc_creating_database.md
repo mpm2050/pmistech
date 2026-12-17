@@ -1,17 +1,17 @@
 ---
 url: dot_net_asp-p1-0004
-title:  "Dot Net ASP.Net"
-
-subtitle:  தரவுத் தளத்தை உருவாக்கல்
-date: 2012-11-30 09:22:02
-description: ""
-
-chapters: 
-    - ASP.Net
+title: Dot Net ASP.Net
+chapters:
+  - ASP.Net
+subtitle: தரவுத் தளத்தை உருவாக்கல்
+description: இங்கு நாம் தரவுத் தளத்தை உருவாக்கல் பற்றி அறிவோம்
 categories:
- - ASP.Net
+  - ASP.Net
 tags:
- - asp
- - net
+  - asp
+  - net
+date: 2012-11-30 09:22:02
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 App_Data என்னும் கொப்பகத்தின் மீது right click செய்யவும். பின்னர் add new item என்பதை கிளிக் செய்யவும்.  பின்னர் வரும் வினவல் பெட்டியில் Data என்னும் வகையைத் தேர்ந்தெடுத்து, SQL Server Database என்பதைத் தேர்ந்தெடுக்கவும். பின்னர் அதற்க்கு EmployeeDB.mdf எனப் பெயரிடவும்  பின்னர் Add கட்டளையை அழுத்தவும். தற்பொழுது EmployeeDB.mdf என்னும் தரவுத் தளம் நமது நிரல் திட்டத்துடன் சேர்க்கப்பட்டு இருப்பதை Solution Explorer மூலம் காண முடியும்  அதில் பின்வருமாறு ஒரு அட்டவனையைச் சேர்க்கவும். அதற்கு Employee எனப் பெயரிடலாம்.  மேலும் Employee அட்டவணையில் உள்ள EmpId என்னும் column யை முதன்மைத்திரவியாக – PrimaryKey – மாற்றவும். அதற்க்கு அந்த குறிப்பிட்ட வரிசை மீது, right click செய்து மாற்றலாம். 

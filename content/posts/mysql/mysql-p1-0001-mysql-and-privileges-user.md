@@ -1,20 +1,17 @@
 ---
-
 url: mysql-p1-0001
-title:  MQL
-
+title: MQL
+chapters:
+  - MQL
 subtitle: Ccreate a MySQL database and set privileges to a user]
-date: 2011-01-11 20:16:44
-
-description: ""
-
-chapters: 
-    - MQL
+description: இங்கு நாம் Ccreate a MySQL database and set privileges to a user] பற்றி அறிவோம்
 categories:
- - புகைப்படம்
+  - புகைப்படம்
 tags:
- - mysql
-
+  - mysql
+date: 2011-01-11 20:16:44
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 மைஎஸ்க்யுஎல் வில் தரவுத்தளம் எப்படி உண்டாக்குவது மற்றும் ஒரு பயனருக்குரிய பயன்பாட்டு நிபந்தனைகளை உண்டாக்குவது எப்படி [How-To create a MySQL database and set privileges to a user]

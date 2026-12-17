@@ -1,18 +1,18 @@
 ---
 url: sql-p1-0027
-title:  SQL BASICS
-
+title: SQL BASICS
+chapters:
+  - SQL BASICS
 subtitle: 0027   Joins
-date: 2012-07-23 08:27:11
-description: ""
-
-chapters: 
-    - SQL BASICS
+description: இங்கு நாம் 0027   Joins பற்றி அறிவோம்
 categories:
- - SQL
+  - SQL
 tags:
- - joins 
- - sql
+  - joins
+  - sql
+date: 2012-07-23 08:27:11
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 சேர்ப்புகள் (JOINS) ஒன்றுக்கு மேற்பட்ட அட்டவணைகளை இணைத்து தேவையான தரவுக்கேள்வியை உருவாக்கப் பயன்படுகிறது. தற்பொழுது இரண்டு வேறுபட்ட அட்டவணைகளை உருவாக்கப் போகிறோம். அவைகள் பின்வருமாறு உள்ளன.     
 CREATE  table customers   (cus_id int,    first_name varchar(25),    last_name varchar(25),    city varchar(15));     

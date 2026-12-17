@@ -1,16 +1,19 @@
 ---
-url: "rabbitmq-p03-030"
-title: "RabbitMQ"
-subtitle: "030: Messaging and its use cases"
-date: "2026-12-12 00:59:08"
-description: ""
+url: rabbitmq-p03-030
+title: RabbitMQ
 chapters:
-  - "Architecture and Messaging"
+  - 03 Architecture and Messaging
+subtitle: '030: Messaging and its use cases'
+description: 'இங்கு நாம் 030: Messaging and its use cases பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Message Broker
+  - RabbitMQ
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-12 00:59:08
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 - Messaging is simply defined as communication between the message producer and the consumer of the message.

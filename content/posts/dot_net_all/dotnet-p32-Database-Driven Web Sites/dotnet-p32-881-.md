@@ -1,16 +1,16 @@
-
 ---
-
-url: "dotnet-p32-881"
-title: "Dot NET"
-subtitle: "881: "
-date: "2018-12-18 11:19:40"
-description: ""
+url: dotnet-p32-881
+title: Dot NET
 chapters:
-  - "32 Building Database-Driven Web Sites with Database Controls"
+  - 32 Building Database-Driven Web Sites with Database Controls
+subtitle: '881: '
+description: 'இங்கு நாம் 881:  பற்றி அறிவோம்'
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2018-12-18 11:19:40
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---

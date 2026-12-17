@@ -1,18 +1,17 @@
-
 ---
-
 url: wpf-p1-0013
-title: "Dot NET"
-subtitle: "0013. WPF Control Templates"
-date: 2026-12-04 18:10:36
-description: ""
+title: Dot NET
 chapters:
   - WPF
+subtitle: 0013. WPF Control Templates
+description: இங்கு நாம் 0013. WPF Control Templates பற்றி அறிவோம்
 categories:
   - Dot Net
 tags:
   - wpf
-
+date: 2026-12-04 18:10:36
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 ## 1. What are WPF Control Templates?

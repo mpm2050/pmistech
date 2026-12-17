@@ -1,21 +1,19 @@
 ---
-url: "developer-p1-0001"
-title:  "PM Developer"
-
-subtitle: "Senior C# Developer Checklist"
-description: ""
-
-chapters: 
-    - "PM Developer"
+url: developer-p1-0001
+title: PM Developer
+chapters:
+  - PM Developer
+subtitle: Senior C# Developer Checklist
+description: இங்கு நாம் Senior C# Developer Checklist பற்றி அறிவோம்
 categories:
-    - "Developer"
+  - Developer
 tags:
-    - "SRP"
-    - "OCP"
-    - "DIP"
-date: "2026-09-28 04:06:45"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - SRP
+  - OCP
+  - DIP
+date: 2026-09-28 04:06:45
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## ★ Senior C# Developer Checklist
 what separates senior code from working code

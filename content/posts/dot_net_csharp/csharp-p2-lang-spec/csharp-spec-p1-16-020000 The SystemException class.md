@@ -1,16 +1,18 @@
 ---
-url: "csharp-spec-p1-16-020000"
-title: "CSharp Specification"
-subtitle: "16-020000 The SystemException class"
-date: "2026-12-07 00:37:06"
-description: ""
+url: csharp-spec-p1-16-020000
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 16-020000 The SystemException class
+description: இங்கு நாம் 16-020000 The SystemException class பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 00:37:06
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 

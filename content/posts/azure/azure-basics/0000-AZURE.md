@@ -1,19 +1,17 @@
 ---
-url: "azure-p1-0000"
-title:  "AZURE"
-
-subtitle: "Popular Azure Services"
-description: ""
-
-chapters: 
-    - "AZURE"
+url: azure-p1-0000
+title: AZURE
+chapters:
+  - AZURE
+subtitle: Popular Azure Services
+description: இங்கு நாம் Popular Azure Services பற்றி அறிவோம்
 categories:
-    - "Azure"
+  - Azure
 tags:
-    - "Functions"
-date: "2026-06-30 23:00:00"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Functions
+date: 2026-06-30 23:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## AZURE
 **Microsoft Azure** is a **cloud computing platform** developed by Microsoft that provides a wide range of services for building, deploying, and managing applications. It offers solutions for **computing, storage, networking, AI, security, and databases**, making it a powerful tool for businesses and developers.

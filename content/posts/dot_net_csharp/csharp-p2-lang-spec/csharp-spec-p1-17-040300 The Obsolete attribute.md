@@ -1,16 +1,18 @@
 ---
-url: "csharp-spec-p1-17-040300"
-title: "CSharp Specification"
-subtitle: "17-040300 The Obsolete attribute"
-date: "2026-12-07 01:05:40"
-description: ""
+url: csharp-spec-p1-17-040300
+title: CSharp Specification
 chapters:
-  - "CSharp Specification"
+  - CSharp Specification
+subtitle: 17-040300 The Obsolete attribute
+description: இங்கு நாம் 17-040300 The Obsolete attribute பற்றி அறிவோம்
 categories:
-  - "Dot Net"
+  - Dot Net
 tags:
-  - "reference"
-  - "value"
+  - reference
+  - value
+date: 2026-12-07 01:05:40
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 
 The attribute Obsolete is used to mark types and members of types that should no longer be used.

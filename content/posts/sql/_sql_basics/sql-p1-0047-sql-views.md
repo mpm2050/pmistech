@@ -1,17 +1,19 @@
 ---
-url: "sql-p1-0047"
-title: "SQL BASICS"
-subtitle: "0047 Views"
-date: "2012-08-13 02:51:50"
-description: ""
+url: sql-p1-0047
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0047 Views
+description: இங்கு நாம் 0047 Views பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "sql"
-  - "basics"
-  - "view"
+  - sql
+  - basics
+  - view
+date: 2012-08-13 02:51:50
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## Definition (வரையறை):
    VIEWS என்பது மறைமுக அட்டவனையாகும் (Virtual Table). இதன் தரவு மதிப்புகள் அனைத்தும் மற்றொரு உண்மை அட்டவணையில் இருந்து பெறப்பட்டு காண்பிக்கப்படுகிறது.  

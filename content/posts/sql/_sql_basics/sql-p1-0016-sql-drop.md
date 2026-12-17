@@ -1,16 +1,18 @@
 ---
-url: "sql-p1-0016"
-title: "SQL BASICS"
-subtitle: "0016 Drop"
-date: "2012-08-12 14:28:59"
-description: ""
+url: sql-p1-0016
+title: SQL BASICS
 chapters:
-  - "SQL BASICS"
+  - SQL BASICS
+subtitle: 0016 Drop
+description: இங்கு நாம் 0016 Drop பற்றி அறிவோம்
 categories:
-  - "SQL"
+  - SQL
 tags:
-  - "drop"
-  - "sql"
-  - "basics"
+  - drop
+  - sql
+  - basics
+date: 2012-08-12 14:28:59
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 drop தரவுக் கட்டளை ஒரு குறிப்பிட்ட தரவுப் பொருளை அழிக்க உதவுகிறது.  உதாரணமாக ஒரு table பொருளை அழிக்க,  DROP TABLE [TABLE_Name];  இதன் மூலம் ஒரு table அழிக்க முடியும்.  [publicize yahoo]

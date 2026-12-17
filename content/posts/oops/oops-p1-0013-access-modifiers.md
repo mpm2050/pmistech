@@ -1,19 +1,17 @@
 ---
-url: "oops-p1-0013"
-title:  "OOPS"
-
-subtitle: "0013. Access Modifiers"
-description: "Know about Control the visibility of class members."
-
-chapters: 
-    - "OOPS"
+url: oops-p1-0013
+title: OOPS
+chapters:
+  - OOPS
+subtitle: 0013. Access Modifiers
+description: Know about Control the visibility of class members.
 categories:
-    - "OOPs"
+  - OOPs
 tags:
-    - "Modifiers"
-date: "2026-11-08 16:06:01"
-bannerinline: ""
-fmContentType: "ThingBig_Content_TypeV2"
+  - Modifiers
+date: 2026-11-08 16:06:01
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
 ---
 ## What?
 Control the visibility of class members.
