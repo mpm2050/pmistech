@@ -10,7 +10,9 @@ categories:
 tags:
   - Xamarin
   - Visual Studio
-date: 2026-12-11T07:26:34.869Z
+companies: []
+date: 2008-04-14 21:00:00
+lastmod: 2008-04-14 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

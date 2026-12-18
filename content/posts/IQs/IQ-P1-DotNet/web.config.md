@@ -9,7 +9,9 @@ categories:
   - Dot Net
 tags:
   - NoTags
-date: 2026-09-18 17:31:39
+companies: []
+date: 2024-07-21 06:00:00
+lastmod: 2024-07-21 06:00:00
 bannerinline: /img/iqs/Api-Types.png
 fmContentType: ThingBig_Content_TypeV2
 ---

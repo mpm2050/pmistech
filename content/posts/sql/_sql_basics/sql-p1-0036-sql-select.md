@@ -10,7 +10,9 @@ categories:
 tags:
   - select
   - sql
-date: 2012-07-22 06:00:07
+companies: []
+date: 2025-02-02 00:00:00
+lastmod: 2025-02-02 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

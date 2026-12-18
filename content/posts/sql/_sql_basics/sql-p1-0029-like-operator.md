@@ -10,7 +10,9 @@ categories:
 tags:
   - like
   - sql
-date: 2012-07-22 16:40:22
+companies: []
+date: 2025-01-07 15:00:00
+lastmod: 2025-01-07 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

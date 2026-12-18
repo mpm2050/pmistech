@@ -12,7 +12,9 @@ tags:
   - sql
   - basics
   - upper
-date: 2012-08-13 11:25:18
+companies: []
+date: 2025-03-03 00:00:00
+lastmod: 2025-03-03 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

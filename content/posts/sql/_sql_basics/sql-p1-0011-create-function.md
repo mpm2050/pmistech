@@ -11,7 +11,9 @@ tags:
   - create
   - function
   - sql
-date: 2012-08-04 06:47:19
+companies: []
+date: 2024-11-03 09:00:00
+lastmod: 2024-11-03 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

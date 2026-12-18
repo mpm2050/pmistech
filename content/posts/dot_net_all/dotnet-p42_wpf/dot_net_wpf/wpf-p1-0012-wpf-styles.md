@@ -9,7 +9,9 @@ categories:
   - Dot Net
 tags:
   - wpf
-date: 2026-12-04 18:10:36
+companies: []
+date: 2025-06-27 00:00:00
+lastmod: 2025-06-27 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

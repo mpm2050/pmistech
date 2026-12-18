@@ -9,7 +9,9 @@ categories:
   - SQL
 tags:
   - Salary
-date: 2026-06-30 23:00:00
+companies: []
+date: 2025-03-24 18:00:00
+lastmod: 2025-03-24 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

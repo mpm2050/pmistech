@@ -9,7 +9,9 @@ categories:
   - ASP.Net MVC
 tags:
   - MVC
-date: 2026-06-30 23:00:00
+companies: []
+date: 2007-05-24 15:00:00
+lastmod: 2007-05-24 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

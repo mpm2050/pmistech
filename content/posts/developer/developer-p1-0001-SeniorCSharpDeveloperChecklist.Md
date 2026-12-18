@@ -11,7 +11,9 @@ tags:
   - SRP
   - OCP
   - DIP
-date: 2026-09-28 04:06:45
+companies: []
+date: 2006-11-09 21:00:00
+lastmod: 2006-11-09 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

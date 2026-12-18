@@ -9,7 +9,9 @@ categories:
   - AZURE
 tags:
   - Azure regions
-date: 2026-11-09 08:55:01
+companies: []
+date: 2008-05-06 15:00:00
+lastmod: 2008-05-06 15:00:00
 bannerinline: /img/dot_net_asp/azure-service-categories.png
 fmContentType: ThingBig_Content_TypeV2
 ---

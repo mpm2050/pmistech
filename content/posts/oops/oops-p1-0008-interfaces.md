@@ -9,7 +9,9 @@ categories:
   - OOPs
 tags:
   - Interface
-date: 2026-11-08 16:10:23
+companies: []
+date: 2007-11-14 15:00:00
+lastmod: 2007-11-14 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

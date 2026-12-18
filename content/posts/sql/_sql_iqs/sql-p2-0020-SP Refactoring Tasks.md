@@ -10,7 +10,9 @@ categories:
 tags:
   - தரவுத்தள
   - இயல்பாக்கம்
-date: 2026-11-18 16:57:04
+companies: []
+date: 2025-05-29 00:00:00
+lastmod: 2025-05-29 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

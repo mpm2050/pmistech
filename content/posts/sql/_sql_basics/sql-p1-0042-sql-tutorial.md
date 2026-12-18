@@ -9,7 +9,9 @@ categories:
   - SQL
 tags:
   - பொருளடக்கம்
-date: 2011-08-21 07:38:29
+companies: []
+date: 2025-02-20 03:00:00
+lastmod: 2025-02-20 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

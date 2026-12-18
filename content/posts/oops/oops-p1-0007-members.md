@@ -9,7 +9,9 @@ categories:
   - OOPs
 tags:
   - OOP
-date: 2026-11-08 16:01:36
+companies: []
+date: 2007-11-11 00:00:00
+lastmod: 2007-11-11 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

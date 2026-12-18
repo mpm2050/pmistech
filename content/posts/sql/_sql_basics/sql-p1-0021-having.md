@@ -15,7 +15,9 @@ tags:
   - basics
   - where
   - clause
-date: 2012-08-13 11:19:10
+companies: []
+date: 2024-12-09 15:00:00
+lastmod: 2024-12-09 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

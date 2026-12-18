@@ -9,7 +9,9 @@ categories:
   - Angular
 tags:
   - Angular
-date: 2026-11-26 17:21:12
+companies: []
+date: 2006-10-08 06:00:00
+lastmod: 2006-10-08 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

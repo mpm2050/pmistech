@@ -9,7 +9,9 @@ categories:
   - Architectural
 tags:
   - automotive
-date: 2026-09-27 02:08:20
+companies: []
+date: 2008-01-15 06:00:00
+lastmod: 2008-01-15 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

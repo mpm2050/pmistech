@@ -10,7 +10,9 @@ categories:
 tags:
   - joins
   - sql
-date: 2012-07-23 08:27:11
+companies: []
+date: 2024-12-31 09:00:00
+lastmod: 2024-12-31 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

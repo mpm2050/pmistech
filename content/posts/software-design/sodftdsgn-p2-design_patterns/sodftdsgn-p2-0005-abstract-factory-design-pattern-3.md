@@ -12,7 +12,9 @@ tags:
   - factory
   - design
   - pattern
-date: 2012-08-12 14:23:00
+companies: []
+date: 2024-09-24 12:00:00
+lastmod: 2024-09-24 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

@@ -9,7 +9,9 @@ categories:
   - SQL
 tags:
   - sql server 2005
-date: 2011-08-21 07:32:46
+companies: []
+date: 2025-02-05 15:00:00
+lastmod: 2025-02-05 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

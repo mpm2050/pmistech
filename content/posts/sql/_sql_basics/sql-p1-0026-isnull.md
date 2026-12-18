@@ -11,7 +11,9 @@ tags:
   - isnull
   - sql
   - basics
-date: 2012-08-13 03:43:11
+companies: []
+date: 2024-12-27 18:00:00
+lastmod: 2024-12-27 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

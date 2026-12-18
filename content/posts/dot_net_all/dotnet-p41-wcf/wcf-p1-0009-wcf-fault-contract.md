@@ -9,7 +9,9 @@ categories:
   - WCF
 tags:
   - wcf
-date: 2019-05-26 03:29:00
+companies: []
+date: 2018-05-19 12:00:00
+lastmod: 2018-05-19 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

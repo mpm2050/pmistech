@@ -12,7 +12,9 @@ tags:
   - net
   - jtable
   - mvc
-date: 2019-07-29 11:08:39
+companies: []
+date: 2007-09-10 09:00:00
+lastmod: 2007-09-10 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

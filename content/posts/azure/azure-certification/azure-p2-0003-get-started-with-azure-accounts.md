@@ -9,7 +9,9 @@ categories:
   - AZURE
 tags:
   - Azure regions
-date: 2026-11-09 09:03:39
+companies: []
+date: 2008-05-10 06:00:00
+lastmod: 2008-05-10 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

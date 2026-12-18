@@ -12,7 +12,9 @@ tags:
   - functions
   - sql
   - basics
-date: 2012-08-13 03:03:41
+companies: []
+date: 2024-11-14 06:00:00
+lastmod: 2024-11-14 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

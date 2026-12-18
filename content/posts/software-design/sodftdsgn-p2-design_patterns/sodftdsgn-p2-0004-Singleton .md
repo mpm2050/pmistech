@@ -9,7 +9,9 @@ categories:
   - Design Patterns
 tags:
   - tag1
-date: 2026-06-30 23:00:00
+companies: []
+date: 2024-09-20 21:00:00
+lastmod: 2024-09-20 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

@@ -9,7 +9,9 @@ categories:
   - Microservices
 tags:
   - Microservices
-date: 2026-06-30 23:00:00
+companies: []
+date: 2007-09-28 12:00:00
+lastmod: 2007-09-28 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

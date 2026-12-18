@@ -12,7 +12,9 @@ tags:
   - right
   - join
   - sql
-date: 2012-07-23 16:55:25
+companies: []
+date: 2025-01-29 09:00:00
+lastmod: 2025-01-29 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

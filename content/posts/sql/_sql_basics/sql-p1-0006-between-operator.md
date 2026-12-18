@@ -12,7 +12,9 @@ tags:
   - and
   - operator
   - sql
-date: 2012-07-22 17:15:19
+companies: []
+date: 2024-10-16 06:00:00
+lastmod: 2024-10-16 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

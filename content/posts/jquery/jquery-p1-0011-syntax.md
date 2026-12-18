@@ -11,7 +11,9 @@ tags:
   - jquery
   - jquery
   - syntax
-date: 2012-08-20 06:29:39
+companies: []
+date: 2007-09-03 03:00:00
+lastmod: 2007-09-03 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

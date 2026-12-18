@@ -11,7 +11,9 @@ tags:
   - drop
   - sql
   - basics
-date: 2012-08-12 14:28:59
+companies: []
+date: 2024-11-21 12:00:00
+lastmod: 2024-11-21 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

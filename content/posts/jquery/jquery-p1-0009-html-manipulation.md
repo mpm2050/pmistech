@@ -11,7 +11,9 @@ tags:
   - html
   - manipulation
   - jquery
-date: 2012-08-20 05:48:14
+companies: []
+date: 2007-08-26 21:00:00
+lastmod: 2007-08-26 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

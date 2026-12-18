@@ -13,7 +13,9 @@ tags:
   - index
   - sql
   - basics
-date: 2012-08-13 01:57:56
+companies: []
+date: 2024-11-07 00:00:00
+lastmod: 2024-11-07 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

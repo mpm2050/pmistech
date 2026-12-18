@@ -9,7 +9,9 @@ categories:
   - Software Design
 tags:
   - SOLID
-date: 2026-06-30 23:00:00
+companies: []
+date: 2024-08-19 06:00:00
+lastmod: 2024-08-19 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

@@ -10,7 +10,9 @@ categories:
 tags:
   - ajax
   - jquery
-date: 2012-08-20 05:59:40
+companies: []
+date: 2007-08-01 12:00:00
+lastmod: 2007-08-01 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

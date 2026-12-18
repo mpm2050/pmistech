@@ -11,7 +11,9 @@ tags:
   - sql
   - basics
   - sum
-date: 2012-08-13 10:17:40
+companies: []
+date: 2025-02-12 21:00:00
+lastmod: 2025-02-12 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

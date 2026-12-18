@@ -13,7 +13,9 @@ tags:
   - Inheritance
   - OOP
   - Polymorphism
-date: 2026-09-27 02:19:05
+companies: []
+date: 2007-10-13 00:00:00
+lastmod: 2007-10-13 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

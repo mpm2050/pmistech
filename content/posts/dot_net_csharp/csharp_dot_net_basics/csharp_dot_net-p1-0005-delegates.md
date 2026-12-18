@@ -11,7 +11,9 @@ tags:
   - cSharp net
   - delegates
   - ஒப்படைவி
-date: 2013-01-13 17:04:39
+companies: []
+date: 2024-03-20 00:00:00
+lastmod: 2024-03-20 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

@@ -9,7 +9,9 @@ categories:
   - SQL
 tags:
   - DELETE
-date: 2026-06-30 23:00:00
+companies: []
+date: 2025-04-19 03:00:00
+lastmod: 2025-04-19 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

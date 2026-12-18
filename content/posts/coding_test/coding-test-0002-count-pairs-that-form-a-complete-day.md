@@ -9,7 +9,9 @@ categories:
   - Algorithms
 tags:
   - OOP
-date: 2026-11-18 16:56:50
+companies: []
+date: 2006-10-26 09:00:00
+lastmod: 2006-10-26 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

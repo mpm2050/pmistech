@@ -11,7 +11,9 @@ tags:
   - min
   - sql
   - basics
-date: 2012-08-13 10:10:16
+companies: []
+date: 2025-01-11 06:00:00
+lastmod: 2025-01-11 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

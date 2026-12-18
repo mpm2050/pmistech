@@ -9,7 +9,9 @@ categories:
   - System Design
 tags:
   - Architectural
-date: 2026-09-27 02:08:20
+companies: []
+date: 2008-01-08 00:00:00
+lastmod: 2008-01-08 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

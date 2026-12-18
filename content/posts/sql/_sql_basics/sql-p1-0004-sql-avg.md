@@ -11,7 +11,9 @@ tags:
   - avg
   - sql
   - basics
-date: 2012-08-13 09:39:45
+companies: []
+date: 2024-10-09 00:00:00
+lastmod: 2024-10-09 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

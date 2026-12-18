@@ -11,7 +11,9 @@ tags:
   - Inheritance
   - Implementation
   - Interface
-date: 2010-09-07 09:27:00
+companies: []
+date: 2024-05-09 18:00:00
+lastmod: 2024-05-09 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

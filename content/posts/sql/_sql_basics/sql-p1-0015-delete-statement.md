@@ -10,7 +10,9 @@ categories:
 tags:
   - delete
   - sql
-date: 2012-07-22 09:48:57
+companies: []
+date: 2024-11-17 21:00:00
+lastmod: 2024-11-17 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

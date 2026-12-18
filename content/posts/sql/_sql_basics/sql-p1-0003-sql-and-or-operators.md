@@ -13,7 +13,9 @@ tags:
   - or
   - clause
   - sql
-date: 2012-07-22 09:01:35
+companies: []
+date: 2024-10-05 09:00:00
+lastmod: 2024-10-05 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

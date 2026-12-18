@@ -11,7 +11,9 @@ tags:
   - len
   - sql
   - basics
-date: 2012-08-13 11:28:29
+companies: []
+date: 2025-01-04 00:00:00
+lastmod: 2025-01-04 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

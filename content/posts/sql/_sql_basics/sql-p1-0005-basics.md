@@ -10,7 +10,9 @@ categories:
 tags:
   - sql
   - basics
-date: 2012-07-22 05:24:32
+companies: []
+date: 2024-10-12 15:00:00
+lastmod: 2024-10-12 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

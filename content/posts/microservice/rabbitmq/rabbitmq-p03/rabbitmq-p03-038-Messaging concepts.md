@@ -11,7 +11,9 @@ categories:
 tags:
   - reference
   - value
-date: 2026-12-12 00:59:08
+companies: []
+date: 2025-11-19 00:00:00
+lastmod: 2025-11-19 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---

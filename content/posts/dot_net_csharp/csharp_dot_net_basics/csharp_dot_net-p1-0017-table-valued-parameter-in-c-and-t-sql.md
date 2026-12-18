@@ -4,6 +4,14 @@ title: CSharp
 chapters:
   - CSharp
   - Uncategory
+  - Uncategory
+  - Uncategory
+  - Uncategory
+  - Uncategory
+  - Uncategory
+  - Uncategory
+  - Uncategory
+  - Uncategory
 subtitle: Creating and Using Table-Valued Parameter in C# and T-SQL
 description: இங்கு நாம் Creating and Using Table-Valued Parameter in C# and T-SQL பற்றி அறிவோம்
 categories: []
@@ -11,7 +19,9 @@ tags:
   - sql
   - sql
   - advanced
-date: 2013-01-22 16:16:01
+companies: []
+date: 2024-05-02 12:00:00
+lastmod: 2024-05-02 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
