@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 33 Master Pages and Themes in ASP Dot Net 2 0
 subtitle: '885: Creating Nested Master Pages'
-description: 'இங்கு நாம் 885: Creating Nested Master Pages பற்றி அறிவோம்'
+description: 'In this post we will see about - 885: Creating Nested Master Pages'
 categories:
   - Dot Net
 tags:

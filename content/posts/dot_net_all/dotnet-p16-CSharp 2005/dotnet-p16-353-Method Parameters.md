@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '353: Method Parameters'
-description: 'இங்கு நாம் 353: Method Parameters பற்றி அறிவோம்'
+description: 'In this post we will see about - 353: Method Parameters'
 categories:
   - Dot Net
 tags:

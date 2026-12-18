@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '778: The WebControl Class'
-description: 'இங்கு நாம் 778: The WebControl Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 778: The WebControl Class'
 categories:
   - Dot Net
 tags:

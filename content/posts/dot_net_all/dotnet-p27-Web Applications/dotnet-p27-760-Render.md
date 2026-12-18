@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '760: Render'
-description: 'இங்கு நாம் 760: Render பற்றி அறிவோம்'
+description: 'In this post we will see about - 760: Render'
 categories:
   - Dot Net
 tags:

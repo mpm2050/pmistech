@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '647: '
-description: 'இங்கு நாம் 647:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 647: '
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '771: ASP Dot Net Application Compilation Models - Normal Compilation Model'
-description: 'இங்கு நாம் 771: ASP Dot Net Application Compilation Models - Normal Compilation Model பற்றி அறிவோம்'
+description: 'In this post we will see about - 771: ASP Dot Net Application Compilation Models - Normal Compilation Model'
 categories:
   - Dot Net
 tags:

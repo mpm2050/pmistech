@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '576: More About Generics'
-description: 'இங்கு நாம் 576: More About Generics பற்றி அறிவோம்'
+description: 'In this post we will see about - 576: More About Generics'
 categories:
   - Dot Net
 tags:

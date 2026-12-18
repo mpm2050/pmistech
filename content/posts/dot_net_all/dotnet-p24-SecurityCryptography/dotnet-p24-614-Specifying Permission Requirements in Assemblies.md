@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '614: Specifying Permission Requirements in Assemblies'
-description: 'இங்கு நாம் 614: Specifying Permission Requirements in Assemblies பற்றி அறிவோம்'
+description: 'In this post we will see about - 614: Specifying Permission Requirements in Assemblies'
 categories:
   - Dot Net
 tags:

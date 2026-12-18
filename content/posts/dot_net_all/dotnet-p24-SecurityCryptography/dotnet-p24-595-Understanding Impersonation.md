@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '595: Understanding Impersonation'
-description: 'இங்கு நாம் 595: Understanding Impersonation பற்றி அறிவோம்'
+description: 'In this post we will see about - 595: Understanding Impersonation'
 categories:
   - Dot Net
 tags:

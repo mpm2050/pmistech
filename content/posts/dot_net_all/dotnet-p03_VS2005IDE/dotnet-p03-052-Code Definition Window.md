@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '052: Code Definition Window'
-description: 'இங்கு நாம் 052: Code Definition Window பற்றி அறிவோம்'
+description: 'In this post we will see about - 052: Code Definition Window'
 categories:
   - Dot Net
 tags:

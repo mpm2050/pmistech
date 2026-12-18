@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 35 Developing Multilingual Applications
 subtitle: '908: '
-description: 'இங்கு நாம் 908:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 908: '
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '402: Events and Delegates'
-description: 'இங்கு நாம் 402: Events and Delegates பற்றி அறிவோம்'
+description: 'In this post we will see about - 402: Events and Delegates'
 categories:
   - Dot Net
 tags:

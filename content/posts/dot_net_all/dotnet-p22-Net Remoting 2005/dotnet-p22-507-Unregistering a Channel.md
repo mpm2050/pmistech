@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '507: Unregistering a Channel'
-description: 'இங்கு நாம் 507: Unregistering a Channel பற்றி அறிவோம்'
+description: 'In this post we will see about - 507: Unregistering a Channel'
 categories:
   - Dot Net
 tags:

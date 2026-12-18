@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 04 Solutions and Projects in Visual Studio 2005
 subtitle: '072: Structure of Solutions'
-description: 'இங்கு நாம் 072: Structure of Solutions பற்றி அறிவோம்'
+description: 'In this post we will see about - 072: Structure of Solutions'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '206: Creating MDI Windows Menus'
-description: 'இங்கு நாம் 206: Creating MDI Windows Menus பற்றி அறிவோம்'
+description: 'In this post we will see about - 206: Creating MDI Windows Menus'
 categories:
   - Dot Net
 tags:

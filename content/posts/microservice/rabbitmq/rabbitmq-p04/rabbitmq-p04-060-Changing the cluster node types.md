@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '060: Changing the cluster node types'
-description: 'இங்கு நாம் 060: Changing the cluster node types பற்றி அறிவோம்'
+description: 'In this post we will see about - 060: Changing the cluster node types'
 categories:
   - Message Broker
   - RabbitMQ

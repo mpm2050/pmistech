@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 36 Caching in ASP Dot Net 2 0
 subtitle: '916: Retrieving Items from Cache'
-description: 'இங்கு நாம் 916: Retrieving Items from Cache பற்றி அறிவோம்'
+description: 'In this post we will see about - 916: Retrieving Items from Cache'
 categories:
   - Dot Net
 tags:

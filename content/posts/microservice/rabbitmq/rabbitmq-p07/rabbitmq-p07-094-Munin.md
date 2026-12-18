@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Monitoring
 subtitle: '094: Munin'
-description: 'இங்கு நாம் 094: Munin பற்றி அறிவோம்'
+description: 'In this post we will see about - 094: Munin'
 categories:
   - Message Broker
   - RabbitMQ

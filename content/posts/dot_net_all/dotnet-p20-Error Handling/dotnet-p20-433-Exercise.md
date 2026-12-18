@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '433: Exercise'
-description: 'இங்கு நாம் 433: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 433: Exercise'
 categories:
   - Dot Net
 tags:

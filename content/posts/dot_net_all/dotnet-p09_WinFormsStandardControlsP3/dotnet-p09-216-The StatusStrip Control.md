@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '216: The StatusStrip Control'
-description: 'இங்கு நாம் 216: The StatusStrip Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 216: The StatusStrip Control'
 categories:
   - Dot Net
 tags:

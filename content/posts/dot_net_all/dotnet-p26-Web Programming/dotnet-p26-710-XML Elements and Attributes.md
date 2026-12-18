@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '710: XML Elements and Attributes'
-description: 'இங்கு நாம் 710: XML Elements and Attributes பற்றி அறிவோம்'
+description: 'In this post we will see about - 710: XML Elements and Attributes'
 categories:
   - Dot Net
 tags:

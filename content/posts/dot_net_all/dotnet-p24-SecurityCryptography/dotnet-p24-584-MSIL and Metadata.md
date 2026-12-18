@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '584: MSIL and Metadata'
-description: 'இங்கு நாம் 584: MSIL and Metadata பற்றி அறிவோம்'
+description: 'In this post we will see about - 584: MSIL and Metadata'
 categories:
   - Dot Net
 tags:

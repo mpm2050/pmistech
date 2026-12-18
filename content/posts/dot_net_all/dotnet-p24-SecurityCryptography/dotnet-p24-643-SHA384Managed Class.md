@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '643: SHA384Managed Class'
-description: 'இங்கு நாம் 643: SHA384Managed Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 643: SHA384Managed Class'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '199: Creating Submenus'
-description: 'இங்கு நாம் 199: Creating Submenus பற்றி அறிவோம்'
+description: 'In this post we will see about - 199: Creating Submenus'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '782: The Button Control'
-description: 'இங்கு நாம் 782: The Button Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 782: The Button Control'
 categories:
   - Dot Net
 tags:

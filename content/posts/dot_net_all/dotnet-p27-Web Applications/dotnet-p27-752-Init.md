@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '752: Init'
-description: 'இங்கு நாம் 752: Init பற்றி அறிவோம்'
+description: 'In this post we will see about - 752: Init'
 categories:
   - Dot Net
 tags:

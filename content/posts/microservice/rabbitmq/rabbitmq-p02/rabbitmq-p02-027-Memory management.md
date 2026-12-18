@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '027: Memory management'
-description: 'இங்கு நாம் 027: Memory management பற்றி அறிவோம்'
+description: 'In this post we will see about - 027: Memory management'
 categories:
   - Message Broker
   - RabbitMQ

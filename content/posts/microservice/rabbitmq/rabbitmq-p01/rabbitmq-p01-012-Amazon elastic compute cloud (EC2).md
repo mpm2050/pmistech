@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '012: Amazon elastic compute cloud (EC2)'
-description: 'இங்கு நாம் 012: Amazon elastic compute cloud (EC2) பற்றி அறிவோம்'
+description: 'In this post we will see about - 012: Amazon elastic compute cloud (EC2)'
 categories:
   - Message Broker
   - RabbitMQ

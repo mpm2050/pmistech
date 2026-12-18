@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '246: Creating a New Database'
-description: 'இங்கு நாம் 246: Creating a New Database பற்றி அறிவோம்'
+description: 'In this post we will see about - 246: Creating a New Database'
 categories:
   - Dot Net
 tags:

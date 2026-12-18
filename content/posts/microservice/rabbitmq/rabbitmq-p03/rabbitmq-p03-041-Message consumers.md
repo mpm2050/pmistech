@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '041: Message consumers'
-description: 'இங்கு நாம் 041: Message consumers பற்றி அறிவோம்'
+description: 'In this post we will see about - 041: Message consumers'
 categories:
   - Message Broker
   - RabbitMQ

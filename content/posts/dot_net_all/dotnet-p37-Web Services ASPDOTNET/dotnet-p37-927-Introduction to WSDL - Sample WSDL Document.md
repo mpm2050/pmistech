@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '927: Introduction to WSDL - Sample WSDL Document'
-description: 'இங்கு நாம் 927: Introduction to WSDL - Sample WSDL Document பற்றி அறிவோம்'
+description: 'In this post we will see about - 927: Introduction to WSDL - Sample WSDL Document'
 categories:
   - Dot Net
 tags:

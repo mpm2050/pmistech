@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '011: Fedora'
-description: 'இங்கு நாம் 011: Fedora பற்றி அறிவோம்'
+description: 'In this post we will see about - 011: Fedora'
 categories:
   - Message Broker
   - RabbitMQ

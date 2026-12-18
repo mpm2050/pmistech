@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 34 Provider Model
 subtitle: '895: Role Provider'
-description: 'இங்கு நாம் 895: Role Provider பற்றி அறிவோம்'
+description: 'In this post we will see about - 895: Role Provider'
 categories:
   - Dot Net
 tags:

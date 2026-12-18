@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '527: Leasing Information Settings in Configuration Files'
-description: 'இங்கு நாம் 527: Leasing Information Settings in Configuration Files பற்றி அறிவோம்'
+description: 'In this post we will see about - 527: Leasing Information Settings in Configuration Files'
 categories:
   - Dot Net
 tags:

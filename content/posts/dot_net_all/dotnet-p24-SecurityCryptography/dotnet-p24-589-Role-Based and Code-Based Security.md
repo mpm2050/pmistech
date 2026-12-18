@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '589: Role-Based and Code-Based Security'
-description: 'இங்கு நாம் 589: Role-Based and Code-Based Security பற்றி அறிவோம்'
+description: 'In this post we will see about - 589: Role-Based and Code-Based Security'
 categories:
   - Dot Net
 tags:

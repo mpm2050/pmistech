@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 30 Validation Controls in ASP Dot Net 2 0
 subtitle: '833: The CompareValidator Control'
-description: 'இங்கு நாம் 833: The CompareValidator Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 833: The CompareValidator Control'
 categories:
   - Dot Net
 tags:

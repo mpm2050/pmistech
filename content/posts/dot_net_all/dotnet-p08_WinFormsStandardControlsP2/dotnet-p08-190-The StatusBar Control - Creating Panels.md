@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '190: The StatusBar Control - Creating Panels'
-description: 'இங்கு நாம் 190: The StatusBar Control - Creating Panels பற்றி அறிவோம்'
+description: 'In this post we will see about - 190: The StatusBar Control - Creating Panels'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '945: Using Application Tab'
-description: 'இங்கு நாம் 945: Using Application Tab பற்றி அறிவோம்'
+description: 'In this post we will see about - 945: Using Application Tab'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '631: DESCryptoServiceProvider Class'
-description: 'இங்கு நாம் 631: DESCryptoServiceProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 631: DESCryptoServiceProvider Class'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '419: User-Defined Controls'
-description: 'இங்கு நாம் 419: User-Defined Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 419: User-Defined Controls'
 categories:
   - Dot Net
 tags:

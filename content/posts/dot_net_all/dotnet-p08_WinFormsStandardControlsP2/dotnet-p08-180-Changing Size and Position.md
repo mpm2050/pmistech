@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '180: Changing Size and Position'
-description: 'இங்கு நாம் 180: Changing Size and Position பற்றி அறிவோம்'
+description: 'In this post we will see about - 180: Changing Size and Position'
 categories:
   - Dot Net
 tags:

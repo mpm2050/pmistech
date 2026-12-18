@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '650: Global Assembly Cache'
-description: 'இங்கு நாம் 650: Global Assembly Cache பற்றி அறிவோம்'
+description: 'In this post we will see about - 650: Global Assembly Cache'
 categories:
   - Dot Net
 tags:

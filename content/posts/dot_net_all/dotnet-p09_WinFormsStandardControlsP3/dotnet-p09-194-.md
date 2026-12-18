@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '194: '
-description: 'இங்கு நாம் 194:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 194: '
 categories:
   - Dot Net
 tags:

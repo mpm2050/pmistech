@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '567: Creating Queue Collection Object'
-description: 'இங்கு நாம் 567: Creating Queue Collection Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 567: Creating Queue Collection Object'
 categories:
   - Dot Net
 tags:

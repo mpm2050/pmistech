@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '055: High reliability in RabbitMQ'
-description: 'இங்கு நாம் 055: High reliability in RabbitMQ பற்றி அறிவோம்'
+description: 'In this post we will see about - 055: High reliability in RabbitMQ'
 categories:
   - Message Broker
   - RabbitMQ

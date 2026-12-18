@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '031: Coupling of the software systems'
-description: 'இங்கு நாம் 031: Coupling of the software systems பற்றி அறிவோம்'
+description: 'In this post we will see about - 031: Coupling of the software systems'
 categories:
   - Message Broker
   - RabbitMQ

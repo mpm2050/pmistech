@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '111: Skipping with Continue Statement'
-description: 'இங்கு நாம் 111: Skipping with Continue Statement பற்றி அறிவோம்'
+description: 'In this post we will see about - 111: Skipping with Continue Statement'
 categories:
   - Dot Net
 tags:

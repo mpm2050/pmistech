@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '089: Summary'
-description: 'இங்கு நாம் 089: Summary பற்றி அறிவோம்'
+description: 'In this post we will see about - 089: Summary'
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '009: Applications Domain'
-description: 'இங்கு நாம் 009: Applications Domain பற்றி அறிவோம்'
+description: 'In this post we will see about - 009: Applications Domain'
 categories:
   - Dot Net
 tags:

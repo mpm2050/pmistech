@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '453: Using the FileStream Class'
-description: 'இங்கு நாம் 453: Using the FileStream Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 453: Using the FileStream Class'
 categories:
   - Dot Net
 tags:

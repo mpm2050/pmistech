@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '539: Using Collection Classes as Alternative to Arrays'
-description: 'இங்கு நாம் 539: Using Collection Classes as Alternative to Arrays பற்றி அறிவோம்'
+description: 'In this post we will see about - 539: Using Collection Classes as Alternative to Arrays'
 categories:
   - Dot Net
 tags:

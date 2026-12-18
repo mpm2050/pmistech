@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '784: The LinkButton Control'
-description: 'இங்கு நாம் 784: The LinkButton Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 784: The LinkButton Control'
 categories:
   - Dot Net
 tags:

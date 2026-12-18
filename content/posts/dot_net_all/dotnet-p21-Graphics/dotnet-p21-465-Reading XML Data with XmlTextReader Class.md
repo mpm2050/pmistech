@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '465: Reading XML Data with XmlTextReader Class'
-description: 'இங்கு நாம் 465: Reading XML Data with XmlTextReader Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 465: Reading XML Data with XmlTextReader Class'
 categories:
   - Dot Net
 tags:

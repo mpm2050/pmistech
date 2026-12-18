@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '133: Setting Properties at Runtime'
-description: 'இங்கு நாம் 133: Setting Properties at Runtime பற்றி அறிவோம்'
+description: 'In this post we will see about - 133: Setting Properties at Runtime'
 categories:
   - Dot Net
 tags:

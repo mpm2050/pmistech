@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '078: Concurrent programming'
-description: 'இங்கு நாம் 078: Concurrent programming பற்றி அறிவோம்'
+description: 'In this post we will see about - 078: Concurrent programming'
 categories:
   - Message Broker
   - RabbitMQ

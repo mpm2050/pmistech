@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '764: App_Code'
-description: 'இங்கு நாம் 764: App_Code பற்றி அறிவோம்'
+description: 'In this post we will see about - 764: App_Code'
 categories:
   - Dot Net
 tags:

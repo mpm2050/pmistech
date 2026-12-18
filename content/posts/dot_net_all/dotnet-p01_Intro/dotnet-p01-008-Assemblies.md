@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '008: Assemblies'
-description: 'இங்கு நாம் 008: Assemblies பற்றி அறிவோம்'
+description: 'In this post we will see about - 008: Assemblies'
 categories:
   - Dot Net
 tags:

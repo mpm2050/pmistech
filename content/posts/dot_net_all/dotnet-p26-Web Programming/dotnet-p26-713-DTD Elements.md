@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '713: DTD Elements'
-description: 'இங்கு நாம் 713: DTD Elements பற்றி அறிவோம்'
+description: 'In this post we will see about - 713: DTD Elements'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '074: Tuples and lists'
-description: 'இங்கு நாம் 074: Tuples and lists பற்றி அறிவோம்'
+description: 'In this post we will see about - 074: Tuples and lists'
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '671: Configuration Files'
-description: 'இங்கு நாம் 671: Configuration Files பற்றி அறிவோம்'
+description: 'In this post we will see about - 671: Configuration Files'
 categories:
   - Dot Net
 tags:

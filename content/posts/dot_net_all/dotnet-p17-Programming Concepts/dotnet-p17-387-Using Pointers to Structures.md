@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '387: Using Pointers to Structures'
-description: 'இங்கு நாம் 387: Using Pointers to Structures பற்றி அறிவோம்'
+description: 'In this post we will see about - 387: Using Pointers to Structures'
 categories:
   - Dot Net
 tags:

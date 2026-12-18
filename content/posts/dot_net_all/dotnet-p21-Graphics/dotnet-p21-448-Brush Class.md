@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '448: Brush Class'
-description: 'இங்கு நாம் 448: Brush Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 448: Brush Class'
 categories:
   - Dot Net
 tags:

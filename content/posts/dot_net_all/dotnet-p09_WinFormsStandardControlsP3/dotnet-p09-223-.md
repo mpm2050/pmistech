@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '223: '
-description: 'இங்கு நாம் 223:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 223: '
 categories:
   - Dot Net
 tags:

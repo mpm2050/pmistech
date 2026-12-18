@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '512: Hosting in ASPDOTNET Application'
-description: 'இங்கு நாம் 512: Hosting in ASPDOTNET Application பற்றி அறிவோம்'
+description: 'In this post we will see about - 512: Hosting in ASPDOTNET Application'
 categories:
   - Dot Net
 tags:

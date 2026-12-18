@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '611: Creating Permission Sets'
-description: 'இங்கு நாம் 611: Creating Permission Sets பற்றி அறிவோம்'
+description: 'In this post we will see about - 611: Creating Permission Sets'
 categories:
   - Dot Net
 tags:

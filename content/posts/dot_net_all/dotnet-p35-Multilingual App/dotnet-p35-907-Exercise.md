@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 35 Developing Multilingual Applications
 subtitle: '907: Exercise'
-description: 'இங்கு நாம் 907: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 907: Exercise'
 categories:
   - Dot Net
 tags:

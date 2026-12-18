@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '822: The Wizard Control - Wizard Control Architecture'
-description: 'இங்கு நாம் 822: The Wizard Control - Wizard Control Architecture பற்றி அறிவோம்'
+description: 'In this post we will see about - 822: The Wizard Control - Wizard Control Architecture'
 categories:
   - Dot Net
 tags:

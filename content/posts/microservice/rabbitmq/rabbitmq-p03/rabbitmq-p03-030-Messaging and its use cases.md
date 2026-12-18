@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '030: Messaging and its use cases'
-description: 'இங்கு நாம் 030: Messaging and its use cases பற்றி அறிவோம்'
+description: 'In this post we will see about - 030: Messaging and its use cases'
 categories:
   - Message Broker
   - RabbitMQ

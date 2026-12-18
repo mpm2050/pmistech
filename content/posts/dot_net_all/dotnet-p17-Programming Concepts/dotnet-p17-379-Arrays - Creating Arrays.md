@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '379: Arrays - Creating Arrays'
-description: 'இங்கு நாம் 379: Arrays - Creating Arrays பற்றி அறிவோம்'
+description: 'In this post we will see about - 379: Arrays - Creating Arrays'
 categories:
   - Dot Net
 tags:

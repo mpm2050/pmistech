@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '874: SiteMapDataSource Control'
-description: 'இங்கு நாம் 874: SiteMapDataSource Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 874: SiteMapDataSource Control'
 categories:
   - Dot Net
 tags:

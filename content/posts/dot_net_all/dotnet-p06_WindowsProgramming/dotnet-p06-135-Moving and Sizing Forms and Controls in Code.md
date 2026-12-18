@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '135: Moving and Sizing Forms and Controls in Code'
-description: 'இங்கு நாம் 135: Moving and Sizing Forms and Controls in Code பற்றி அறிவோம்'
+description: 'In this post we will see about - 135: Moving and Sizing Forms and Controls in Code'
 categories:
   - Dot Net
 tags:

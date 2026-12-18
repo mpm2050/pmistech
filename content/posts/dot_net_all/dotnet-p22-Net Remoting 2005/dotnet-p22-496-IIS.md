@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '496: IIS'
-description: 'இங்கு நாம் 496: IIS பற்றி அறிவோம்'
+description: 'In this post we will see about - 496: IIS'
 categories:
   - Dot Net
 tags:

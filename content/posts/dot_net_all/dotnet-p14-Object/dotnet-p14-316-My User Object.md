@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 14 Working with My Object
 subtitle: '316: My User Object'
-description: 'இங்கு நாம் 316: My User Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 316: My User Object'
 categories:
   - Dot Net
 tags:

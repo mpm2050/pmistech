@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '426: Exception Classes'
-description: 'இங்கு நாம் 426: Exception Classes பற்றி அறிவோம்'
+description: 'In this post we will see about - 426: Exception Classes'
 categories:
   - Dot Net
 tags:

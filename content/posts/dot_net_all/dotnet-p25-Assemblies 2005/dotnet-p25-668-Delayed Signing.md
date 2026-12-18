@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '668: Delayed Signing'
-description: 'இங்கு நாம் 668: Delayed Signing பற்றி அறிவோம்'
+description: 'In this post we will see about - 668: Delayed Signing'
 categories:
   - Dot Net
 tags:

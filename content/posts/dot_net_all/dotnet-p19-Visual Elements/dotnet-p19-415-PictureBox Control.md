@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '415: PictureBox Control'
-description: 'இங்கு நாம் 415: PictureBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 415: PictureBox Control'
 categories:
   - Dot Net
 tags:

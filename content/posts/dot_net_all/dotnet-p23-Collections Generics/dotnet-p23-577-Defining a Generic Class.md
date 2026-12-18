@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '577: Defining a Generic Class'
-description: 'இங்கு நாம் 577: Defining a Generic Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 577: Defining a Generic Class'
 categories:
   - Dot Net
 tags:

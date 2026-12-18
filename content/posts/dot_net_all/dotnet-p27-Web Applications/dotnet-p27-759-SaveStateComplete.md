@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '759: SaveStateComplete'
-description: 'இங்கு நாம் 759: SaveStateComplete பற்றி அறிவோம்'
+description: 'In this post we will see about - 759: SaveStateComplete'
 categories:
   - Dot Net
 tags:

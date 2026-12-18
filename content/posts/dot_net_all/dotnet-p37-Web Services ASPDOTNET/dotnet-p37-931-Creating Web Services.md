@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '931: Creating Web Services'
-description: 'இங்கு நாம் 931: Creating Web Services பற்றி அறிவோம்'
+description: 'In this post we will see about - 931: Creating Web Services'
 categories:
   - Dot Net
 tags:

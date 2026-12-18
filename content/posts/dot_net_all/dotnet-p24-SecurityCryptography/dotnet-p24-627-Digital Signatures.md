@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '627: Digital Signatures'
-description: 'இங்கு நாம் 627: Digital Signatures பற்றி அறிவோம்'
+description: 'In this post we will see about - 627: Digital Signatures'
 categories:
   - Dot Net
 tags:

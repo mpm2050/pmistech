@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '080: Summary'
-description: 'இங்கு நாம் 080: Summary பற்றி அறிவோம்'
+description: 'In this post we will see about - 080: Summary'
 categories:
   - Message Broker
   - RabbitMQ

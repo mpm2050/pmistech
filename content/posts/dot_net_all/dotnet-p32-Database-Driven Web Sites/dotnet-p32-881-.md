@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '881: '
-description: 'இங்கு நாம் 881:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 881: '
 categories:
   - Dot Net
 tags:

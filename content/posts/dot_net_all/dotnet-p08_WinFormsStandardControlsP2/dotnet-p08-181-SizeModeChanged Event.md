@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '181: SizeModeChanged Event'
-description: 'இங்கு நாம் 181: SizeModeChanged Event பற்றி அறிவோம்'
+description: 'In this post we will see about - 181: SizeModeChanged Event'
 categories:
   - Dot Net
 tags:

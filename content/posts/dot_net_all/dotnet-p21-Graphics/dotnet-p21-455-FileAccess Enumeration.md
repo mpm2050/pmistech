@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '455: FileAccess Enumeration'
-description: 'இங்கு நாம் 455: FileAccess Enumeration பற்றி அறிவோம்'
+description: 'In this post we will see about - 455: FileAccess Enumeration'
 categories:
   - Dot Net
 tags:

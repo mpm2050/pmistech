@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '813: Retrieving Data from Database'
-description: 'இங்கு நாம் 813: Retrieving Data from Database பற்றி அறிவோம்'
+description: 'In this post we will see about - 813: Retrieving Data from Database'
 categories:
   - Dot Net
 tags:

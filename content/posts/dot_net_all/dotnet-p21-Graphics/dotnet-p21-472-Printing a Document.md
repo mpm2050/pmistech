@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '472: Printing a Document'
-description: 'இங்கு நாம் 472: Printing a Document பற்றி அறிவோம்'
+description: 'In this post we will see about - 472: Printing a Document'
 categories:
   - Dot Net
 tags:

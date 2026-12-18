@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '727: Introduction to Cascading Style Sheet'
-description: 'இங்கு நாம் 727: Introduction to Cascading Style Sheet பற்றி அறிவோம்'
+description: 'In this post we will see about - 727: Introduction to Cascading Style Sheet'
 categories:
   - Dot Net
 tags:

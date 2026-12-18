@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 33 Master Pages and Themes in ASP Dot Net 2 0
 subtitle: '884: Creating a Simple Master Page'
-description: 'இங்கு நாம் 884: Creating a Simple Master Page பற்றி அறிவோம்'
+description: 'In this post we will see about - 884: Creating a Simple Master Page'
 categories:
   - Dot Net
 tags:

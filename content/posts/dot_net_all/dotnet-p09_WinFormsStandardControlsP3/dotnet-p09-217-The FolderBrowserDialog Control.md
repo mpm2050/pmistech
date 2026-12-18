@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '217: The FolderBrowserDialog Control'
-description: 'இங்கு நாம் 217: The FolderBrowserDialog Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 217: The FolderBrowserDialog Control'
 categories:
   - Dot Net
 tags:

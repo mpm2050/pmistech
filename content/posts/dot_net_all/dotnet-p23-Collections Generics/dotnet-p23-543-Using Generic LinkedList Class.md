@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '543: Using Generic LinkedList Class'
-description: 'இங்கு நாம் 543: Using Generic LinkedList Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 543: Using Generic LinkedList Class'
 categories:
   - Dot Net
 tags:

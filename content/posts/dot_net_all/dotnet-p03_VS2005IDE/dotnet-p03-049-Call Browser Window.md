@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '049: Call Browser Window'
-description: 'இங்கு நாம் 049: Call Browser Window பற்றி அறிவோம்'
+description: 'In this post we will see about - 049: Call Browser Window'
 categories:
   - Dot Net
 tags:

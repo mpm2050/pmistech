@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '734: Web Standards'
-description: 'இங்கு நாம் 734: Web Standards பற்றி அறிவோம்'
+description: 'In this post we will see about - 734: Web Standards'
 categories:
   - Dot Net
 tags:

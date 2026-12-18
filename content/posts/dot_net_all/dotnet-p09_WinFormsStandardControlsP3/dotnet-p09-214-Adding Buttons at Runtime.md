@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '214: Adding Buttons at Runtime'
-description: 'இங்கு நாம் 214: Adding Buttons at Runtime பற்றி அறிவோம்'
+description: 'In this post we will see about - 214: Adding Buttons at Runtime'
 categories:
   - Dot Net
 tags:

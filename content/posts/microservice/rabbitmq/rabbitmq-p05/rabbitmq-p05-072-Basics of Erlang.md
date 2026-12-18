@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '072: Basics of Erlang'
-description: 'இங்கு நாம் 072: Basics of Erlang பற்றி அறிவோம்'
+description: 'In this post we will see about - 072: Basics of Erlang'
 categories:
   - Message Broker
   - RabbitMQ

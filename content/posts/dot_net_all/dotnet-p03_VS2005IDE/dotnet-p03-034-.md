@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '034: '
-description: 'இங்கு நாம் 034:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 034: '
 categories:
   - Dot Net
 tags:

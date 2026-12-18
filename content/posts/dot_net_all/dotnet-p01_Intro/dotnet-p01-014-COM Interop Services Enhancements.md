@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '014: COM Interop Services Enhancements'
-description: 'இங்கு நாம் 014: COM Interop Services Enhancements பற்றி அறிவோம்'
+description: 'In this post we will see about - 014: COM Interop Services Enhancements'
 categories:
   - Dot Net
 tags:

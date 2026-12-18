@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '478: PrintPreviewControl Class'
-description: 'இங்கு நாம் 478: PrintPreviewControl Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 478: PrintPreviewControl Class'
 categories:
   - Dot Net
 tags:

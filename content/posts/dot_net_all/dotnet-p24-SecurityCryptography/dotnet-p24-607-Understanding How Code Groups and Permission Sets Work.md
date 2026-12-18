@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '607: Understanding How Code Groups and Permission Sets Work'
-description: 'இங்கு நாம் 607: Understanding How Code Groups and Permission Sets Work பற்றி அறிவோம்'
+description: 'In this post we will see about - 607: Understanding How Code Groups and Permission Sets Work'
 categories:
   - Dot Net
 tags:

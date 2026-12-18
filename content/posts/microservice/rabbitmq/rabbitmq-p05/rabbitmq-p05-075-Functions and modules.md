@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '075: Functions and modules'
-description: 'இங்கு நாம் 075: Functions and modules பற்றி அறிவோம்'
+description: 'In this post we will see about - 075: Functions and modules'
 categories:
   - Message Broker
   - RabbitMQ

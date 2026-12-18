@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '930: Web Service Discovery - UDDI'
-description: 'இங்கு நாம் 930: Web Service Discovery - UDDI பற்றி அறிவோம்'
+description: 'In this post we will see about - 930: Web Service Discovery - UDDI'
 categories:
   - Dot Net
 tags:

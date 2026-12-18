@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '499: When to use Web Services and Remoting'
-description: 'இங்கு நாம் 499: When to use Web Services and Remoting பற்றி அறிவோம்'
+description: 'In this post we will see about - 499: When to use Web Services and Remoting'
 categories:
   - Dot Net
 tags:

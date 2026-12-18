@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '677: Configuring CodeBase for Signed Assemblies'
-description: 'இங்கு நாம் 677: Configuring CodeBase for Signed Assemblies பற்றி அறிவோம்'
+description: 'In this post we will see about - 677: Configuring CodeBase for Signed Assemblies'
 categories:
   - Dot Net
 tags:

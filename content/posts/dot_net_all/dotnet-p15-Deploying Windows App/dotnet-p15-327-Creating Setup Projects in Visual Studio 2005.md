@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '327: Creating Setup Projects in Visual Studio 2005'
-description: 'இங்கு நாம் 327: Creating Setup Projects in Visual Studio 2005 பற்றி அறிவோம்'
+description: 'In this post we will see about - 327: Creating Setup Projects in Visual Studio 2005'
 categories:
   - Dot Net
 tags:

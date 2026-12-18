@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '659: Cross-Section of Dot NET Assemblies'
-description: 'இங்கு நாம் 659: Cross-Section of Dot NET Assemblies பற்றி அறிவோம்'
+description: 'In this post we will see about - 659: Cross-Section of Dot NET Assemblies'
 categories:
   - Dot Net
 tags:

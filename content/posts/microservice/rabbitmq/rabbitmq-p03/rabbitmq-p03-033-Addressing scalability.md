@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '033: Addressing scalability'
-description: 'இங்கு நாம் 033: Addressing scalability பற்றி அறிவோம்'
+description: 'In this post we will see about - 033: Addressing scalability'
 categories:
   - Message Broker
   - RabbitMQ

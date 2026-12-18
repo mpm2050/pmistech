@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '468: Putting XmlTextWriter to Work'
-description: 'இங்கு நாம் 468: Putting XmlTextWriter to Work பற்றி அறிவோம்'
+description: 'In this post we will see about - 468: Putting XmlTextWriter to Work'
 categories:
   - Dot Net
 tags:

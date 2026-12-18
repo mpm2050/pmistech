@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '000: '
-description: 'இங்கு நாம் 000:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 000: '
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 33 Master Pages and Themes in ASP Dot Net 2 0
 subtitle: '887: Creating Themes for Web Sites'
-description: 'இங்கு நாம் 887: Creating Themes for Web Sites பற்றி அறிவோம்'
+description: 'In this post we will see about - 887: Creating Themes for Web Sites'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '051: Virtual hosts'
-description: 'இங்கு நாம் 051: Virtual hosts பற்றி அறிவோம்'
+description: 'In this post we will see about - 051: Virtual hosts'
 categories:
   - Message Broker
   - RabbitMQ

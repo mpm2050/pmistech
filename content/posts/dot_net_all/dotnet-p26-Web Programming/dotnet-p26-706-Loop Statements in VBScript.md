@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '706: Loop Statements in VBScript'
-description: 'இங்கு நாம் 706: Loop Statements in VBScript பற்றி அறிவோம்'
+description: 'In this post we will see about - 706: Loop Statements in VBScript'
 categories:
   - Dot Net
 tags:

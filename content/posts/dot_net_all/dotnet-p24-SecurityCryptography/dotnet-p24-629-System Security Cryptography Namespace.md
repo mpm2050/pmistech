@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '629: System Security Cryptography Namespace'
-description: 'இங்கு நாம் 629: System Security Cryptography Namespace பற்றி அறிவோம்'
+description: 'In this post we will see about - 629: System Security Cryptography Namespace'
 categories:
   - Dot Net
 tags:

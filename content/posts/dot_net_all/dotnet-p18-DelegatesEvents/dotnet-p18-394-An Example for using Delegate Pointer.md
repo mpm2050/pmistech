@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '394: An Example for using Delegate Pointer'
-description: 'இங்கு நாம் 394: An Example for using Delegate Pointer பற்றி அறிவோம்'
+description: 'In this post we will see about - 394: An Example for using Delegate Pointer'
 categories:
   - Dot Net
 tags:

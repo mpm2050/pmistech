@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '585: Type Safety Check (Metadata Validation and MSIL Verification)'
-description: 'இங்கு நாம் 585: Type Safety Check (Metadata Validation and MSIL Verification) பற்றி அறிவோம்'
+description: 'In this post we will see about - 585: Type Safety Check (Metadata Validation and MSIL Verification)'
 categories:
   - Dot Net
 tags:

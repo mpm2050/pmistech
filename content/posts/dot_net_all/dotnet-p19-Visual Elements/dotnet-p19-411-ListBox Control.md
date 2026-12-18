@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '411: ListBox Control'
-description: 'இங்கு நாம் 411: ListBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 411: ListBox Control'
 categories:
   - Dot Net
 tags:

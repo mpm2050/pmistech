@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '043: Server Explorer'
-description: 'இங்கு நாம் 043: Server Explorer பற்றி அறிவோம்'
+description: 'In this post we will see about - 043: Server Explorer'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '112: Summary'
-description: 'இங்கு நாம் 112: Summary பற்றி அறிவோம்'
+description: 'In this post we will see about - 112: Summary'
 categories:
   - Message Broker
   - RabbitMQ

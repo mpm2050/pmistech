@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '700: Control Statements in JavaScript'
-description: 'இங்கு நாம் 700: Control Statements in JavaScript பற்றி அறிவோம்'
+description: 'In this post we will see about - 700: Control Statements in JavaScript'
 categories:
   - Dot Net
 tags:

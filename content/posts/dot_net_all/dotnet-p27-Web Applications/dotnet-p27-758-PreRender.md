@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '758: PreRender'
-description: 'இங்கு நாம் 758: PreRender பற்றி அறிவோம்'
+description: 'In this post we will see about - 758: PreRender'
 categories:
   - Dot Net
 tags:

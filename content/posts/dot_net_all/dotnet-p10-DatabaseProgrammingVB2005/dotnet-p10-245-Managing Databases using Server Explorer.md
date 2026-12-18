@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '245: Managing Databases using Server Explorer'
-description: 'இங்கு நாம் 245: Managing Databases using Server Explorer பற்றி அறிவோம்'
+description: 'In this post we will see about - 245: Managing Databases using Server Explorer'
 categories:
   - Dot Net
 tags:

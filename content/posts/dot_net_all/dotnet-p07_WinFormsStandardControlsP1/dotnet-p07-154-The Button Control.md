@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '154: The Button Control'
-description: 'இங்கு நாம் 154: The Button Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 154: The Button Control'
 categories:
   - Dot Net
 tags:

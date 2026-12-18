@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '367: Runtime Polymorphism'
-description: 'இங்கு நாம் 367: Runtime Polymorphism பற்றி அறிவோம்'
+description: 'In this post we will see about - 367: Runtime Polymorphism'
 categories:
   - Dot Net
 tags:

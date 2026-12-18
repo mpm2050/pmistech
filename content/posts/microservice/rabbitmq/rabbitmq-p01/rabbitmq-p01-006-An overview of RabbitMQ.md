@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '006: An overview of RabbitMQ'
-description: 'இங்கு நாம் 006: An overview of RabbitMQ பற்றி அறிவோம்'
+description: 'In this post we will see about - 006: An overview of RabbitMQ'
 categories:
   - Message Broker
   - RabbitMQ

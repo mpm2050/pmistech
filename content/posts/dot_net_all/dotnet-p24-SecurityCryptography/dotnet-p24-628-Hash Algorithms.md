@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '628: Hash Algorithms'
-description: 'இங்கு நாம் 628: Hash Algorithms பற்றி அறிவோம்'
+description: 'In this post we will see about - 628: Hash Algorithms'
 categories:
   - Dot Net
 tags:

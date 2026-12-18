@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '126: Setting the Startup Form'
-description: 'இங்கு நாம் 126: Setting the Startup Form பற்றி அறிவோம்'
+description: 'In this post we will see about - 126: Setting the Startup Form'
 categories:
   - Dot Net
 tags:

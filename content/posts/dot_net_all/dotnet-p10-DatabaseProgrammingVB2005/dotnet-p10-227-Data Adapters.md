@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '227: Data Adapters'
-description: 'இங்கு நாம் 227: Data Adapters பற்றி அறிவோம்'
+description: 'In this post we will see about - 227: Data Adapters'
 categories:
   - Dot Net
 tags:

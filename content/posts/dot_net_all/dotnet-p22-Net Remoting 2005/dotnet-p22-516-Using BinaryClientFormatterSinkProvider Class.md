@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '516: Using BinaryClientFormatterSinkProvider Class'
-description: 'இங்கு நாம் 516: Using BinaryClientFormatterSinkProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 516: Using BinaryClientFormatterSinkProvider Class'
 categories:
   - Dot Net
 tags:

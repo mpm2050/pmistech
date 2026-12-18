@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '404: Exercise'
-description: 'இங்கு நாம் 404: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 404: Exercise'
 categories:
   - Dot Net
 tags:

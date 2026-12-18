@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '069: Exercise'
-description: 'இங்கு நாம் 069: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 069: Exercise'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '855: ADODOTNET'
-description: 'இங்கு நாம் 855: ADODOTNET பற்றி அறிவோம்'
+description: 'In this post we will see about - 855: ADODOTNET'
 categories:
   - Dot Net
 tags:

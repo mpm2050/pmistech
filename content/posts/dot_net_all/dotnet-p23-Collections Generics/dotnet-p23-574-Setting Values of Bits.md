@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '574: Setting Values of Bits'
-description: 'இங்கு நாம் 574: Setting Values of Bits பற்றி அறிவோம்'
+description: 'In this post we will see about - 574: Setting Values of Bits'
 categories:
   - Dot Net
 tags:

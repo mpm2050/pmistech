@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '735: Exercise'
-description: 'இங்கு நாம் 735: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 735: Exercise'
 categories:
   - Dot Net
 tags:

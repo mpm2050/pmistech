@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '929: WSDL Syntax'
-description: 'இங்கு நாம் 929: WSDL Syntax பற்றி அறிவோம்'
+description: 'In this post we will see about - 929: WSDL Syntax'
 categories:
   - Dot Net
 tags:

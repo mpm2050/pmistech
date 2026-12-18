@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '684: SGML'
-description: 'இங்கு நாம் 684: SGML பற்றி அறிவோம்'
+description: 'In this post we will see about - 684: SGML'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '050: AMQP messages'
-description: 'இங்கு நாம் 050: AMQP messages பற்றி அறிவோம்'
+description: 'In this post we will see about - 050: AMQP messages'
 categories:
   - Message Broker
   - RabbitMQ

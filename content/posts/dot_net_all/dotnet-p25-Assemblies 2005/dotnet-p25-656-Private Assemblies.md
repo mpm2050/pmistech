@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '656: Private Assemblies'
-description: 'இங்கு நாம் 656: Private Assemblies பற்றி அறிவோம்'
+description: 'In this post we will see about - 656: Private Assemblies'
 categories:
   - Dot Net
 tags:

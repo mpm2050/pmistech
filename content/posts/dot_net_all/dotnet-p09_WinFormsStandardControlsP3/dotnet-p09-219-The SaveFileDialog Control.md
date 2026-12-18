@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '219: The SaveFileDialog Control'
-description: 'இங்கு நாம் 219: The SaveFileDialog Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 219: The SaveFileDialog Control'
 categories:
   - Dot Net
 tags:

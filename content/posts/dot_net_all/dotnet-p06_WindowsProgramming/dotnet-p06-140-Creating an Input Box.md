@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '140: Creating an Input Box'
-description: 'இங்கு நாம் 140: Creating an Input Box பற்றி அறிவோம்'
+description: 'In this post we will see about - 140: Creating an Input Box'
 categories:
   - Dot Net
 tags:

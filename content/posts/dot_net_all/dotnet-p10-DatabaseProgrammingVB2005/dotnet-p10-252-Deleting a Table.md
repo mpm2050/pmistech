@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '252: Deleting a Table'
-description: 'இங்கு நாம் 252: Deleting a Table பற்றி அறிவோம்'
+description: 'In this post we will see about - 252: Deleting a Table'
 categories:
   - Dot Net
 tags:

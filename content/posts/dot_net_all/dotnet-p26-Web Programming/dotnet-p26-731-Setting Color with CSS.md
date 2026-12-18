@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '731: Setting Color with CSS'
-description: 'இங்கு நாம் 731: Setting Color with CSS பற்றி அறிவோம்'
+description: 'In this post we will see about - 731: Setting Color with CSS'
 categories:
   - Dot Net
 tags:

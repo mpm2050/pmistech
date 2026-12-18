@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '801: The HtmlInputRadioButton Control'
-description: 'இங்கு நாம் 801: The HtmlInputRadioButton Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 801: The HtmlInputRadioButton Control'
 categories:
   - Dot Net
 tags:

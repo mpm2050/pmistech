@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '423: Exceptions'
-description: 'இங்கு நாம் 423: Exceptions பற்றி அறிவோம்'
+description: 'In this post we will see about - 423: Exceptions'
 categories:
   - Dot Net
 tags:

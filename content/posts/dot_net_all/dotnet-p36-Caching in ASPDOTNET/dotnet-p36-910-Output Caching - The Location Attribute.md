@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 36 Caching in ASP Dot Net 2 0
 subtitle: '910: Output Caching - The Location Attribute'
-description: 'இங்கு நாம் 910: Output Caching - The Location Attribute பற்றி அறிவோம்'
+description: 'In this post we will see about - 910: Output Caching - The Location Attribute'
 categories:
   - Dot Net
 tags:

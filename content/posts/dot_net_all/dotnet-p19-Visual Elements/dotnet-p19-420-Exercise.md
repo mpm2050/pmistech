@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '420: Exercise'
-description: 'இங்கு நாம் 420: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 420: Exercise'
 categories:
   - Dot Net
 tags:

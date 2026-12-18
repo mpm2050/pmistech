@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 36 Caching in ASP Dot Net 2 0
 subtitle: '921: Exercise'
-description: 'இங்கு நாம் 921: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 921: Exercise'
 categories:
   - Dot Net
 tags:

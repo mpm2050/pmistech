@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '861: Logical Operations'
-description: 'இங்கு நாம் 861: Logical Operations பற்றி அறிவோம்'
+description: 'In this post we will see about - 861: Logical Operations'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '458: Writing Text with StreamWriter'
-description: 'இங்கு நாம் 458: Writing Text with StreamWriter பற்றி அறிவோம்'
+description: 'In this post we will see about - 458: Writing Text with StreamWriter'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '087: Operator Precedence'
-description: 'இங்கு நாம் 087: Operator Precedence பற்றி அறிவோம்'
+description: 'In this post we will see about - 087: Operator Precedence'
 categories:
   - Dot Net
 tags:

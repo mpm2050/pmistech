@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 40 Code Snippets in Visual Studio 2005
 subtitle: '983: Packaging Code Snippets'
-description: 'இங்கு நாம் 983: Packaging Code Snippets பற்றி அறிவோம்'
+description: 'In this post we will see about - 983: Packaging Code Snippets'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '028: Summary'
-description: 'இங்கு நாம் 028: Summary பற்றி அறிவோம்'
+description: 'In this post we will see about - 028: Summary'
 categories:
   - Message Broker
   - RabbitMQ

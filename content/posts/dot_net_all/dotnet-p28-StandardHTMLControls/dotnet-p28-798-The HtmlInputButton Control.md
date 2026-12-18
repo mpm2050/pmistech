@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '798: The HtmlInputButton Control'
-description: 'இங்கு நாம் 798: The HtmlInputButton Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 798: The HtmlInputButton Control'
 categories:
   - Dot Net
 tags:

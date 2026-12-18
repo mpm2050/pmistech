@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '556: Adding Items'
-description: 'இங்கு நாம் 556: Adding Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 556: Adding Items'
 categories:
   - Dot Net
 tags:

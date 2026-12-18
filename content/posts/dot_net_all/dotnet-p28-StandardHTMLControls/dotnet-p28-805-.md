@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '805: '
-description: 'இங்கு நாம் 805:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 805: '
 categories:
   - Dot Net
 tags:

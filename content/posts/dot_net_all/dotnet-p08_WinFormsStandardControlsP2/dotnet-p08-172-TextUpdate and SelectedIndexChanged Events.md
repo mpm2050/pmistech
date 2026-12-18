@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '172: TextUpdate and SelectedIndexChanged Events'
-description: 'இங்கு நாம் 172: TextUpdate and SelectedIndexChanged Events பற்றி அறிவோம்'
+description: 'In this post we will see about - 172: TextUpdate and SelectedIndexChanged Events'
 categories:
   - Dot Net
 tags:

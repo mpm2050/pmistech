@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '451: Handling Images'
-description: 'இங்கு நாம் 451: Handling Images பற்றி அறிவோம்'
+description: 'In this post we will see about - 451: Handling Images'
 categories:
   - Dot Net
 tags:

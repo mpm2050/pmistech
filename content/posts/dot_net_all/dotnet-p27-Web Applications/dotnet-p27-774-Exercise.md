@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '774: Exercise'
-description: 'இங்கு நாம் 774: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 774: Exercise'
 categories:
   - Dot Net
 tags:

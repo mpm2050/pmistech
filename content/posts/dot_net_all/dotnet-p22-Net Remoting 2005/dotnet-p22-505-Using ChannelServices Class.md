@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '505: Using ChannelServices Class'
-description: 'இங்கு நாம் 505: Using ChannelServices Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 505: Using ChannelServices Class'
 categories:
   - Dot Net
 tags:

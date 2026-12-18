@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '811: Retrieving Data using XMLDataSource Control'
-description: 'இங்கு நாம் 811: Retrieving Data using XMLDataSource Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 811: Retrieving Data using XMLDataSource Control'
 categories:
   - Dot Net
 tags:

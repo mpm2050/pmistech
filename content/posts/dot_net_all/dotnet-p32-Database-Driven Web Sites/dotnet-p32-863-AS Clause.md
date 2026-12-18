@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '863: AS Clause'
-description: 'இங்கு நாம் 863: AS Clause பற்றி அறிவோம்'
+description: 'In this post we will see about - 863: AS Clause'
 categories:
   - Dot Net
 tags:

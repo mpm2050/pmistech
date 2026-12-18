@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '229: Working with ADODOTNET'
-description: 'இங்கு நாம் 229: Working with ADODOTNET பற்றி அறிவோம்'
+description: 'In this post we will see about - 229: Working with ADODOTNET'
 categories:
   - Dot Net
 tags:

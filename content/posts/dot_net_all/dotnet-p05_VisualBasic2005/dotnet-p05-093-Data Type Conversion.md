@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '093: Data Type Conversion'
-description: 'இங்கு நாம் 093: Data Type Conversion பற்றி அறிவோம்'
+description: 'In this post we will see about - 093: Data Type Conversion'
 categories:
   - Dot Net
 tags:

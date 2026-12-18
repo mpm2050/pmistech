@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 02 Installing Visual Studio 2005
 subtitle: '029: Installing Internet Information Server (IIS)'
-description: 'இங்கு நாம் 029: Installing Internet Information Server (IIS) பற்றி அறிவோம்'
+description: 'In this post we will see about - 029: Installing Internet Information Server (IIS)'
 categories:
   - Dot Net
 tags:

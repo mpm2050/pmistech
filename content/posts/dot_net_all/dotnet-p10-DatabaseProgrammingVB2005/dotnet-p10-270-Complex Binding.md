@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '270: Complex Binding'
-description: 'இங்கு நாம் 270: Complex Binding பற்றி அறிவோம்'
+description: 'In this post we will see about - 270: Complex Binding'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '010: Class Library Overview'
-description: 'இங்கு நாம் 010: Class Library Overview பற்றி அறிவோம்'
+description: 'In this post we will see about - 010: Class Library Overview'
 categories:
   - Dot Net
 tags:

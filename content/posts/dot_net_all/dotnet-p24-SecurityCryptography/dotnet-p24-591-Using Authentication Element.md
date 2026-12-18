@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '591: Using Authentication Element'
-description: 'இங்கு நாம் 591: Using Authentication Element பற்றி அறிவோம்'
+description: 'In this post we will see about - 591: Using Authentication Element'
 categories:
   - Dot Net
 tags:

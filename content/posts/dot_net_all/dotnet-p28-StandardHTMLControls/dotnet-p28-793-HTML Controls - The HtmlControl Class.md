@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '793: HTML Controls - The HtmlControl Class'
-description: 'இங்கு நாம் 793: HTML Controls - The HtmlControl Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 793: HTML Controls - The HtmlControl Class'
 categories:
   - Dot Net
 tags:

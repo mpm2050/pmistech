@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '288: Setting up Development Environment'
-description: 'இங்கு நாம் 288: Setting up Development Environment பற்றி அறிவோம்'
+description: 'In this post we will see about - 288: Setting up Development Environment'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 13 Directory Services and Network Programming
 subtitle: '303: Architecture of Active Directory'
-description: 'இங்கு நாம் 303: Architecture of Active Directory பற்றி அறிவோம்'
+description: 'In this post we will see about - 303: Architecture of Active Directory'
 categories:
   - Dot Net
 tags:

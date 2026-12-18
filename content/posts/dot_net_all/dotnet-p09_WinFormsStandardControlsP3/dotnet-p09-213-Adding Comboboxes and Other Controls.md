@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '213: Adding Comboboxes and Other Controls'
-description: 'இங்கு நாம் 213: Adding Comboboxes and Other Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 213: Adding Comboboxes and Other Controls'
 categories:
   - Dot Net
 tags:

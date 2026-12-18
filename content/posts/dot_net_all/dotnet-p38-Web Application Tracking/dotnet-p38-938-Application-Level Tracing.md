@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '938: Application-Level Tracing'
-description: 'இங்கு நாம் 938: Application-Level Tracing பற்றி அறிவோம்'
+description: 'In this post we will see about - 938: Application-Level Tracing'
 categories:
   - Dot Net
 tags:

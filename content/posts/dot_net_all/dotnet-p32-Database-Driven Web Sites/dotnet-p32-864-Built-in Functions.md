@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '864: Built-in Functions'
-description: 'இங்கு நாம் 864: Built-in Functions பற்றி அறிவோம்'
+description: 'In this post we will see about - 864: Built-in Functions'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 33 Master Pages and Themes in ASP Dot Net 2 0
 subtitle: '882: '
-description: 'இங்கு நாம் 882:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 882: '
 categories:
   - Dot Net
 tags:

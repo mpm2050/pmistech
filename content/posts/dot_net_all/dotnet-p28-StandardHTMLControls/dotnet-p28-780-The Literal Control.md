@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '780: The Literal Control'
-description: 'இங்கு நாம் 780: The Literal Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 780: The Literal Control'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '464: Reading Binary Data with BinaryReader'
-description: 'இங்கு நாம் 464: Reading Binary Data with BinaryReader பற்றி அறிவோம்'
+description: 'In this post we will see about - 464: Reading Binary Data with BinaryReader'
 categories:
   - Dot Net
 tags:

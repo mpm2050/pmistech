@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '416: ProgressBar Control'
-description: 'இங்கு நாம் 416: ProgressBar Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 416: ProgressBar Control'
 categories:
   - Dot Net
 tags:

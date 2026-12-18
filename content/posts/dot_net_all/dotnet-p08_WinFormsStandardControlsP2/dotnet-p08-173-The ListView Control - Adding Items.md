@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '173: The ListView Control - Adding Items'
-description: 'இங்கு நாம் 173: The ListView Control - Adding Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 173: The ListView Control - Adding Items'
 categories:
   - Dot Net
 tags:

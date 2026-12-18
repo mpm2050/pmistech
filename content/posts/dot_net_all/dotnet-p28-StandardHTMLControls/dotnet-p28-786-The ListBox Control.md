@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '786: The ListBox Control'
-description: 'இங்கு நாம் 786: The ListBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 786: The ListBox Control'
 categories:
   - Dot Net
 tags:

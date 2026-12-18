@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '143: Multiple Document Interface (MDI) Form'
-description: 'இங்கு நாம் 143: Multiple Document Interface (MDI) Form பற்றி அறிவோம்'
+description: 'In this post we will see about - 143: Multiple Document Interface (MDI) Form'
 categories:
   - Dot Net
 tags:

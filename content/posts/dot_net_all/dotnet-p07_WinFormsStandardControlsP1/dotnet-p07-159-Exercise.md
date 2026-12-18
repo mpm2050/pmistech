@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '159: Exercise'
-description: 'இங்கு நாம் 159: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 159: Exercise'
 categories:
   - Dot Net
 tags:

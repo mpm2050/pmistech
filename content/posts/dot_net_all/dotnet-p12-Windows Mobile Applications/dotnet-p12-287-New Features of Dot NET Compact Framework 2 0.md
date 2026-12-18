@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '287: New Features of Dot NET Compact Framework 2 0'
-description: 'இங்கு நாம் 287: New Features of Dot NET Compact Framework 2 0 பற்றி அறிவோம்'
+description: 'In this post we will see about - 287: New Features of Dot NET Compact Framework 2 0'
 categories:
   - Dot Net
 tags:

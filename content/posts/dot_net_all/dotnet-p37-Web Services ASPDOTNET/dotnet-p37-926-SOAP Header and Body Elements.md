@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '926: SOAP Header and Body Elements'
-description: 'இங்கு நாம் 926: SOAP Header and Body Elements பற்றி அறிவோம்'
+description: 'In this post we will see about - 926: SOAP Header and Body Elements'
 categories:
   - Dot Net
 tags:

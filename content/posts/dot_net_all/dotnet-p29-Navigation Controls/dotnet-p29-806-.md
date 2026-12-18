@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '806: '
-description: 'இங்கு நாம் 806:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 806: '
 categories:
   - Dot Net
 tags:

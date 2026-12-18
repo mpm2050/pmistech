@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '289: Creating Smart Device Application'
-description: 'இங்கு நாம் 289: Creating Smart Device Application பற்றி அறிவோம்'
+description: 'In this post we will see about - 289: Creating Smart Device Application'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '215: Toolstrip Containers'
-description: 'இங்கு நாம் 215: Toolstrip Containers பற்றி அறிவோம்'
+description: 'In this post we will see about - 215: Toolstrip Containers'
 categories:
   - Dot Net
 tags:

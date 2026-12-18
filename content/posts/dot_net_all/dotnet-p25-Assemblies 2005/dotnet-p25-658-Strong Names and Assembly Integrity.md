@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '658: Strong Names and Assembly Integrity'
-description: 'இங்கு நாம் 658: Strong Names and Assembly Integrity பற்றி அறிவோம்'
+description: 'In this post we will see about - 658: Strong Names and Assembly Integrity'
 categories:
   - Dot Net
 tags:

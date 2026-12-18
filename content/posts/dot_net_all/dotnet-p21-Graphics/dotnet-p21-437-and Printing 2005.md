@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '437: and Printing 2005'
-description: 'இங்கு நாம் 437: and Printing 2005 பற்றி அறிவோம்'
+description: 'In this post we will see about - 437: and Printing 2005'
 categories:
   - Dot Net
 tags:

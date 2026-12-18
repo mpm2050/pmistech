@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '872: SQLDataSource Control'
-description: 'இங்கு நாம் 872: SQLDataSource Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 872: SQLDataSource Control'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '946: Using Provider Tab'
-description: 'இங்கு நாம் 946: Using Provider Tab பற்றி அறிவோம்'
+description: 'In this post we will see about - 946: Using Provider Tab'
 categories:
   - Dot Net
 tags:

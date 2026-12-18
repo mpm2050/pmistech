@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '203: Adding Images to Menu Items'
-description: 'இங்கு நாம் 203: Adding Images to Menu Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 203: Adding Images to Menu Items'
 categories:
   - Dot Net
 tags:

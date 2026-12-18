@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '421: '
-description: 'இங்கு நாம் 421:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 421: '
 categories:
   - Dot Net
 tags:

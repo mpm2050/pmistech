@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '104: Fixing information leakage'
-description: 'இங்கு நாம் 104: Fixing information leakage பற்றி அறிவோம்'
+description: 'In this post we will see about - 104: Fixing information leakage'
 categories:
   - Message Broker
   - RabbitMQ

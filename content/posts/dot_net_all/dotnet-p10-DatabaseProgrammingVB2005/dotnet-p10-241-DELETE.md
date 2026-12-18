@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '241: DELETE'
-description: 'இங்கு நாம் 241: DELETE பற்றி அறிவோம்'
+description: 'In this post we will see about - 241: DELETE'
 categories:
   - Dot Net
 tags:

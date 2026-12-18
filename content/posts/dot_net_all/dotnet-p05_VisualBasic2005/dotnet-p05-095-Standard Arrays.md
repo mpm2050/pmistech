@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '095: Standard Arrays'
-description: 'இங்கு நாம் 095: Standard Arrays பற்றி அறிவோம்'
+description: 'In this post we will see about - 095: Standard Arrays'
 categories:
   - Dot Net
 tags:

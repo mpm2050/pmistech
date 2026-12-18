@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '730: Setting Background with CSS'
-description: 'இங்கு நாம் 730: Setting Background with CSS பற்றி அறிவோம்'
+description: 'In this post we will see about - 730: Setting Background with CSS'
 categories:
   - Dot Net
 tags:

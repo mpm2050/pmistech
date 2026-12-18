@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '942: Introduction to Application Management'
-description: 'இங்கு நாம் 942: Introduction to Application Management பற்றி அறிவோம்'
+description: 'In this post we will see about - 942: Introduction to Application Management'
 categories:
   - Dot Net
 tags:

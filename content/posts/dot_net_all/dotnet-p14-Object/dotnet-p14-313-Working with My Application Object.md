@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 14 Working with My Object
 subtitle: '313: Working with My Application Object'
-description: 'இங்கு நாம் 313: Working with My Application Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 313: Working with My Application Object'
 categories:
   - Dot Net
 tags:

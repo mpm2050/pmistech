@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '326: Using Windows Installer'
-description: 'இங்கு நாம் 326: Using Windows Installer பற்றி அறிவோம்'
+description: 'In this post we will see about - 326: Using Windows Installer'
 categories:
   - Dot Net
 tags:

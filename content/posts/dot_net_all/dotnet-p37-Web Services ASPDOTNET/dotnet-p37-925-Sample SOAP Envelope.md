@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '925: Sample SOAP Envelope'
-description: 'இங்கு நாம் 925: Sample SOAP Envelope பற்றி அறிவோம்'
+description: 'In this post we will see about - 925: Sample SOAP Envelope'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '447: Drawing Figures with Pen'
-description: 'இங்கு நாம் 447: Drawing Figures with Pen பற்றி அறிவோம்'
+description: 'In this post we will see about - 447: Drawing Figures with Pen'
 categories:
   - Dot Net
 tags:

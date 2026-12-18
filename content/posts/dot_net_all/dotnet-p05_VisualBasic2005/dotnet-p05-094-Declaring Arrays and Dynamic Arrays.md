@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '094: Declaring Arrays and Dynamic Arrays'
-description: 'இங்கு நாம் 094: Declaring Arrays and Dynamic Arrays பற்றி அறிவோம்'
+description: 'In this post we will see about - 094: Declaring Arrays and Dynamic Arrays'
 categories:
   - Dot Net
 tags:

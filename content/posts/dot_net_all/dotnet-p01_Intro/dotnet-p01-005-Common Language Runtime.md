@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '005: Common Language Runtime'
-description: 'இங்கு நாம் 005: Common Language Runtime பற்றி அறிவோம்'
+description: 'In this post we will see about - 005: Common Language Runtime'
 categories:
   - Dot Net
 tags:

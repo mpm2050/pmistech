@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '076: Conditionals'
-description: 'இங்கு நாம் 076: Conditionals பற்றி அறிவோம்'
+description: 'In this post we will see about - 076: Conditionals'
 categories:
   - Message Broker
   - RabbitMQ

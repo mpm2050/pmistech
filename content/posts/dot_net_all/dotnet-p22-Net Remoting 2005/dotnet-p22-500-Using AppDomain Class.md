@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '500: Using AppDomain Class'
-description: 'இங்கு நாம் 500: Using AppDomain Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 500: Using AppDomain Class'
 categories:
   - Dot Net
 tags:

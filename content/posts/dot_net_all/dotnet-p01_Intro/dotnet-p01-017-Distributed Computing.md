@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '017: Distributed Computing'
-description: 'இங்கு நாம் 017: Distributed Computing பற்றி அறிவோம்'
+description: 'In this post we will see about - 017: Distributed Computing'
 categories:
   - Dot Net
 tags:

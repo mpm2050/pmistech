@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '816: Creating Static Menus'
-description: 'இங்கு நாம் 816: Creating Static Menus பற்றி அறிவோம்'
+description: 'In this post we will see about - 816: Creating Static Menus'
 categories:
   - Dot Net
 tags:

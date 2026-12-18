@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '580: Exercise'
-description: 'இங்கு நாம் 580: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 580: Exercise'
 categories:
   - Dot Net
 tags:

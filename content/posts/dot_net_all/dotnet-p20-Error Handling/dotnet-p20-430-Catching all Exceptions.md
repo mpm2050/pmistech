@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '430: Catching all Exceptions'
-description: 'இங்கு நாம் 430: Catching all Exceptions பற்றி அறிவோம்'
+description: 'In this post we will see about - 430: Catching all Exceptions'
 categories:
   - Dot Net
 tags:

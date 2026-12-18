@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '738: ASP Dot Net 2 0 Coding Models - Inline Code Model'
-description: 'இங்கு நாம் 738: ASP Dot Net 2 0 Coding Models - Inline Code Model பற்றி அறிவோம்'
+description: 'In this post we will see about - 738: ASP Dot Net 2 0 Coding Models - Inline Code Model'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '432: The finally Block'
-description: 'இங்கு நாம் 432: The finally Block பற்றி அறிவோம்'
+description: 'In this post we will see about - 432: The finally Block'
 categories:
   - Dot Net
 tags:

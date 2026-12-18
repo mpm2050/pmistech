@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '546: Adding Nodes'
-description: 'இங்கு நாம் 546: Adding Nodes பற்றி அறிவோம்'
+description: 'In this post we will see about - 546: Adding Nodes'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '936: Using System Diagnostics Trace Class'
-description: 'இங்கு நாம் 936: Using System Diagnostics Trace Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 936: Using System Diagnostics Trace Class'
 categories:
   - Dot Net
 tags:

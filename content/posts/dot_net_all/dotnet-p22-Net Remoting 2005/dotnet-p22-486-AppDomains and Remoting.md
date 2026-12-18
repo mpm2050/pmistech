@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '486: AppDomains and Remoting'
-description: 'இங்கு நாம் 486: AppDomains and Remoting பற்றி அறிவோம்'
+description: 'In this post we will see about - 486: AppDomains and Remoting'
 categories:
   - Dot Net
 tags:

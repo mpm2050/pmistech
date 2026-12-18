@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '697: Forms'
-description: 'இங்கு நாம் 697: Forms பற்றி அறிவோம்'
+description: 'In this post we will see about - 697: Forms'
 categories:
   - Dot Net
 tags:

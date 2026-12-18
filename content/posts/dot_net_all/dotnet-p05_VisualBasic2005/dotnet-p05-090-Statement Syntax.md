@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '090: Statement Syntax'
-description: 'இங்கு நாம் 090: Statement Syntax பற்றி அறிவோம்'
+description: 'In this post we will see about - 090: Statement Syntax'
 categories:
   - Dot Net
 tags:

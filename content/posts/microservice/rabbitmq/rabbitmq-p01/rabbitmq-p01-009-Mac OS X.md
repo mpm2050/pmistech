@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '009: Mac OS X'
-description: 'இங்கு நாம் 009: Mac OS X பற்றி அறிவோம்'
+description: 'In this post we will see about - 009: Mac OS X'
 categories:
   - Message Broker
   - RabbitMQ

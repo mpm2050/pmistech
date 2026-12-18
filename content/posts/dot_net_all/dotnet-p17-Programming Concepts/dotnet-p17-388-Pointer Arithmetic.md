@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '388: Pointer Arithmetic'
-description: 'இங்கு நாம் 388: Pointer Arithmetic பற்றி அறிவோம்'
+description: 'In this post we will see about - 388: Pointer Arithmetic'
 categories:
   - Dot Net
 tags:

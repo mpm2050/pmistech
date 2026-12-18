@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '019: Globalization'
-description: 'இங்கு நாம் 019: Globalization பற்றி அறிவோம்'
+description: 'In this post we will see about - 019: Globalization'
 categories:
   - Dot Net
 tags:

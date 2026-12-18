@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '045: Message flow'
-description: 'இங்கு நாம் 045: Message flow பற்றி அறிவோம்'
+description: 'In this post we will see about - 045: Message flow'
 categories:
   - Message Broker
   - RabbitMQ

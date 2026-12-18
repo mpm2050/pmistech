@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '875: Introduction to Data Bound Controls - GridView Control'
-description: 'இங்கு நாம் 875: Introduction to Data Bound Controls - GridView Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 875: Introduction to Data Bound Controls - GridView Control'
 categories:
   - Dot Net
 tags:

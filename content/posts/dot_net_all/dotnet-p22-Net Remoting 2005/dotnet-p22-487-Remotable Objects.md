@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '487: Remotable Objects'
-description: 'இங்கு நாம் 487: Remotable Objects பற்றி அறிவோம்'
+description: 'In this post we will see about - 487: Remotable Objects'
 categories:
   - Dot Net
 tags:

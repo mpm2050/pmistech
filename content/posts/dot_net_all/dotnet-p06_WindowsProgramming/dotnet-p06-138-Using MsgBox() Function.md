@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '138: Using MsgBox() Function'
-description: 'இங்கு நாம் 138: Using MsgBox() Function பற்றி அறிவோம்'
+description: 'In this post we will see about - 138: Using MsgBox() Function'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '071: Custom plugin development'
-description: 'இங்கு நாம் 071: Custom plugin development பற்றி அறிவோம்'
+description: 'In this post we will see about - 071: Custom plugin development'
 categories:
   - Message Broker
   - RabbitMQ

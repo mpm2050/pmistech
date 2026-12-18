@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '042: Solution Explorer'
-description: 'இங்கு நாம் 042: Solution Explorer பற்றி அறிவோம்'
+description: 'In this post we will see about - 042: Solution Explorer'
 categories:
   - Dot Net
 tags:

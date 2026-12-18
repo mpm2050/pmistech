@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '634: RijndaelManaged Class'
-description: 'இங்கு நாம் 634: RijndaelManaged Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 634: RijndaelManaged Class'
 categories:
   - Dot Net
 tags:

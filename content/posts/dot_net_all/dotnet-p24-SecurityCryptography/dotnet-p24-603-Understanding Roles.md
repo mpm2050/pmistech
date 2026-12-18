@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '603: Understanding Roles'
-description: 'இங்கு நாம் 603: Understanding Roles பற்றி அறிவோம்'
+description: 'In this post we will see about - 603: Understanding Roles'
 categories:
   - Dot Net
 tags:

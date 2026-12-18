@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '067: Enabling and disabling plugins'
-description: 'இங்கு நாம் 067: Enabling and disabling plugins பற்றி அறிவோம்'
+description: 'In this post we will see about - 067: Enabling and disabling plugins'
 categories:
   - Message Broker
   - RabbitMQ

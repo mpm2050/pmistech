@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '723: XHTML Syntax'
-description: 'இங்கு நாம் 723: XHTML Syntax பற்றி அறிவோம்'
+description: 'In this post we will see about - 723: XHTML Syntax'
 categories:
   - Dot Net
 tags:

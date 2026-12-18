@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '010: Ubuntu'
-description: 'இங்கு நாம் 010: Ubuntu பற்றி அறிவோம்'
+description: 'In this post we will see about - 010: Ubuntu'
 categories:
   - Message Broker
   - RabbitMQ

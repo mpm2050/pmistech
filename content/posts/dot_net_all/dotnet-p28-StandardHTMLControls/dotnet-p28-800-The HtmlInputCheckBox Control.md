@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '800: The HtmlInputCheckBox Control'
-description: 'இங்கு நாம் 800: The HtmlInputCheckBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 800: The HtmlInputCheckBox Control'
 categories:
   - Dot Net
 tags:

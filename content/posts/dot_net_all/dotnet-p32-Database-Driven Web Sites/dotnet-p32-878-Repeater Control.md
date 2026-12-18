@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '878: Repeater Control'
-description: 'இங்கு நாம் 878: Repeater Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 878: Repeater Control'
 categories:
   - Dot Net
 tags:

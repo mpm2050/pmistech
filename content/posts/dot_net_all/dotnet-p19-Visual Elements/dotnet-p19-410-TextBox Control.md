@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '410: TextBox Control'
-description: 'இங்கு நாம் 410: TextBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 410: TextBox Control'
 categories:
   - Dot Net
 tags:

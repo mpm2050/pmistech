@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '040: Toolbox'
-description: 'இங்கு நாம் 040: Toolbox பற்றி அறிவோம்'
+description: 'In this post we will see about - 040: Toolbox'
 categories:
   - Dot Net
 tags:

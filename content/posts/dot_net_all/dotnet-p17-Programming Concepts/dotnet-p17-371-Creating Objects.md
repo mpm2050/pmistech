@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '371: Creating Objects'
-description: 'இங்கு நாம் 371: Creating Objects பற்றி அறிவோம்'
+description: 'In this post we will see about - 371: Creating Objects'
 categories:
   - Dot Net
 tags:

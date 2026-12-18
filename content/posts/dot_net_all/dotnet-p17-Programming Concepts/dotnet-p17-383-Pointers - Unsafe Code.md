@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '383: Pointers - Unsafe Code'
-description: 'இங்கு நாம் 383: Pointers - Unsafe Code பற்றி அறிவோம்'
+description: 'In this post we will see about - 383: Pointers - Unsafe Code'
 categories:
   - Dot Net
 tags:

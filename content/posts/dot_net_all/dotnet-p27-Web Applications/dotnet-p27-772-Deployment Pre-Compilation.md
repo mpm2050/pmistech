@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '772: Deployment Pre-Compilation'
-description: 'இங்கு நாம் 772: Deployment Pre-Compilation பற்றி அறிவோம்'
+description: 'In this post we will see about - 772: Deployment Pre-Compilation'
 categories:
   - Dot Net
 tags:

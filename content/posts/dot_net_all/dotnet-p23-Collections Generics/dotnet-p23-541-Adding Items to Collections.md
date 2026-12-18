@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '541: Adding Items to Collections'
-description: 'இங்கு நாம் 541: Adding Items to Collections பற்றி அறிவோம்'
+description: 'In this post we will see about - 541: Adding Items to Collections'
 categories:
   - Dot Net
 tags:

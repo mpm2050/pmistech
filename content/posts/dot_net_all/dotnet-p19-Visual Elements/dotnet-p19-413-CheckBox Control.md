@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '413: CheckBox Control'
-description: 'இங்கு நாம் 413: CheckBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 413: CheckBox Control'
 categories:
   - Dot Net
 tags:

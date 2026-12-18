@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '819: Data Retrieval using SiteMapPath Control'
-description: 'இங்கு நாம் 819: Data Retrieval using SiteMapPath Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 819: Data Retrieval using SiteMapPath Control'
 categories:
   - Dot Net
 tags:

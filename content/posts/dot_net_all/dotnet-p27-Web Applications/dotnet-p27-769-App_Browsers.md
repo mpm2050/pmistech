@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '769: App_Browsers'
-description: 'இங்கு நாம் 769: App_Browsers பற்றி அறிவோம்'
+description: 'In this post we will see about - 769: App_Browsers'
 categories:
   - Dot Net
 tags:

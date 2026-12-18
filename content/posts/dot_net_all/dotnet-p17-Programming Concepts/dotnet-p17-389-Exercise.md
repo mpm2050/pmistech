@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '389: Exercise'
-description: 'இங்கு நாம் 389: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 389: Exercise'
 categories:
   - Dot Net
 tags:

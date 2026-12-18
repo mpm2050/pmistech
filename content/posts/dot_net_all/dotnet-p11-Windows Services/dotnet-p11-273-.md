@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 11 Writing Windows Services
 subtitle: '273: '
-description: 'இங்கு நாம் 273:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 273: '
 categories:
   - Dot Net
 tags:

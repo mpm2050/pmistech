@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '450: Using the Pens and Brushes Classes'
-description: 'இங்கு நாம் 450: Using the Pens and Brushes Classes பற்றி அறிவோம்'
+description: 'In this post we will see about - 450: Using the Pens and Brushes Classes'
 categories:
   - Dot Net
 tags:

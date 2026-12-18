@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '384: Declaring Pointers'
-description: 'இங்கு நாம் 384: Declaring Pointers பற்றி அறிவோம்'
+description: 'In this post we will see about - 384: Declaring Pointers'
 categories:
   - Dot Net
 tags:

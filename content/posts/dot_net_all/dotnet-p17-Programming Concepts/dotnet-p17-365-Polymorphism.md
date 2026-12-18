@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '365: Polymorphism'
-description: 'இங்கு நாம் 365: Polymorphism பற்றி அறிவோம்'
+description: 'In this post we will see about - 365: Polymorphism'
 categories:
   - Dot Net
 tags:

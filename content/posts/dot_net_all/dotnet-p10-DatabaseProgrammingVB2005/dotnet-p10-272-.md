@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '272: '
-description: 'இங்கு நாம் 272:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 272: '
 categories:
   - Dot Net
 tags:

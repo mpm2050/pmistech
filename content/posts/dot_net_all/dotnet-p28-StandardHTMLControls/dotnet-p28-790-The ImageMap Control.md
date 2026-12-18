@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '790: The ImageMap Control'
-description: 'இங்கு நாம் 790: The ImageMap Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 790: The ImageMap Control'
 categories:
   - Dot Net
 tags:

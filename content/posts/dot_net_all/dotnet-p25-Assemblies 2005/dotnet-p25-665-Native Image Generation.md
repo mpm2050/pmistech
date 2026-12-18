@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '665: Native Image Generation'
-description: 'இங்கு நாம் 665: Native Image Generation பற்றி அறிவோம்'
+description: 'In this post we will see about - 665: Native Image Generation'
 categories:
   - Dot Net
 tags:

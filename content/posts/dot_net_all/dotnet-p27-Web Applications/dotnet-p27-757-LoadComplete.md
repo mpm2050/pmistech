@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '757: LoadComplete'
-description: 'இங்கு நாம் 757: LoadComplete பற்றி அறிவோம்'
+description: 'In this post we will see about - 757: LoadComplete'
 categories:
   - Dot Net
 tags:

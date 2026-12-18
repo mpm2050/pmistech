@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '102: Control Statements - If   Then   Else'
-description: 'இங்கு நாம் 102: Control Statements - If   Then   Else பற்றி அறிவோம்'
+description: 'In this post we will see about - 102: Control Statements - If   Then   Else'
 categories:
   - Dot Net
 tags:

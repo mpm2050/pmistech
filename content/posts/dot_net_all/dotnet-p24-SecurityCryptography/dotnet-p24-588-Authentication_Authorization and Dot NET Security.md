@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '588: Authentication/Authorization and Dot NET Security'
-description: 'இங்கு நாம் 588: Authentication/Authorization and Dot NET Security பற்றி அறிவோம்'
+description: 'In this post we will see about - 588: Authentication/Authorization and Dot NET Security'
 categories:
   - Dot Net
 tags:

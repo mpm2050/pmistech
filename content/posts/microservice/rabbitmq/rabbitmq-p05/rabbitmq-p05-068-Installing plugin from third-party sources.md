@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '068: Installing plugin from third-party sources'
-description: 'இங்கு நாம் 068: Installing plugin from third-party sources பற்றி அறிவோம்'
+description: 'In this post we will see about - 068: Installing plugin from third-party sources'
 categories:
   - Message Broker
   - RabbitMQ

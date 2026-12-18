@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '106: Loops - For   Next'
-description: 'இங்கு நாம் 106: Loops - For   Next பற்றி அறிவோம்'
+description: 'In this post we will see about - 106: Loops - For   Next'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Monitoring
 subtitle: '093: Nagios'
-description: 'இங்கு நாம் 093: Nagios பற்றி அறிவோம்'
+description: 'In this post we will see about - 093: Nagios'
 categories:
   - Message Broker
   - RabbitMQ

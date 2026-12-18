@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '461: BinaryWriter Class'
-description: 'இங்கு நாம் 461: BinaryWriter Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 461: BinaryWriter Class'
 categories:
   - Dot Net
 tags:

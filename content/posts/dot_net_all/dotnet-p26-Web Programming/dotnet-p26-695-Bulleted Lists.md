@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '695: Bulleted Lists'
-description: 'இங்கு நாம் 695: Bulleted Lists பற்றி அறிவோம்'
+description: 'In this post we will see about - 695: Bulleted Lists'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '770: App_Themes'
-description: 'இங்கு நாம் 770: App_Themes பற்றி அறிவோம்'
+description: 'In this post we will see about - 770: App_Themes'
 categories:
   - Dot Net
 tags:

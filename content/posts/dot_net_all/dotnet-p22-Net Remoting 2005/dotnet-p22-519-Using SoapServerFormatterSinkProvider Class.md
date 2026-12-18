@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '519: Using SoapServerFormatterSinkProvider Class'
-description: 'இங்கு நாம் 519: Using SoapServerFormatterSinkProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 519: Using SoapServerFormatterSinkProvider Class'
 categories:
   - Dot Net
 tags:

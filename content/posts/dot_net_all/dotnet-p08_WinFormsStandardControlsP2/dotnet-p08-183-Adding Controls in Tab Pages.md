@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '183: Adding Controls in Tab Pages'
-description: 'இங்கு நாம் 183: Adding Controls in Tab Pages பற்றி அறிவோம்'
+description: 'In this post we will see about - 183: Adding Controls in Tab Pages'
 categories:
   - Dot Net
 tags:

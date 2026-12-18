@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '162: The Panel Control'
-description: 'இங்கு நாம் 162: The Panel Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 162: The Panel Control'
 categories:
   - Dot Net
 tags:

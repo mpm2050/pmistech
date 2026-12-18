@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '137: Creating a Message Box'
-description: 'இங்கு நாம் 137: Creating a Message Box பற்றி அறிவோம்'
+description: 'In this post we will see about - 137: Creating a Message Box'
 categories:
   - Dot Net
 tags:

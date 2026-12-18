@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '142: Creating MDI Applications'
-description: 'இங்கு நாம் 142: Creating MDI Applications பற்றி அறிவோம்'
+description: 'In this post we will see about - 142: Creating MDI Applications'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '328: Building Windows Installer-based Setups'
-description: 'இங்கு நாம் 328: Building Windows Installer-based Setups பற்றி அறிவோம்'
+description: 'In this post we will see about - 328: Building Windows Installer-based Setups'
 categories:
   - Dot Net
 tags:

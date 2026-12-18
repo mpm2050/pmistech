@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '655: Benefits of Assemblies over its Predecessors'
-description: 'இங்கு நாம் 655: Benefits of Assemblies over its Predecessors பற்றி அறிவோம்'
+description: 'In this post we will see about - 655: Benefits of Assemblies over its Predecessors'
 categories:
   - Dot Net
 tags:

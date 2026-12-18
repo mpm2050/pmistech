@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '358: Attribute Targets'
-description: 'இங்கு நாம் 358: Attribute Targets பற்றி அறிவோம்'
+description: 'In this post we will see about - 358: Attribute Targets'
 categories:
   - Dot Net
 tags:

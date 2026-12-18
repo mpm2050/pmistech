@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '150: The Control Class'
-description: 'இங்கு நாம் 150: The Control Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 150: The Control Class'
 categories:
   - Dot Net
 tags:

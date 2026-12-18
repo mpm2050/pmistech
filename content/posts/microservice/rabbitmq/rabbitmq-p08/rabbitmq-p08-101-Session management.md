@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '101: Session management'
-description: 'இங்கு நாம் 101: Session management பற்றி அறிவோம்'
+description: 'In this post we will see about - 101: Session management'
 categories:
   - Message Broker
   - RabbitMQ

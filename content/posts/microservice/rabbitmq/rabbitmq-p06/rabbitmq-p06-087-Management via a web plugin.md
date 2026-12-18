@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '087: Management via a web plugin'
-description: 'இங்கு நாம் 087: Management via a web plugin பற்றி அறிவோம்'
+description: 'In this post we will see about - 087: Management via a web plugin'
 categories:
   - Message Broker
   - RabbitMQ

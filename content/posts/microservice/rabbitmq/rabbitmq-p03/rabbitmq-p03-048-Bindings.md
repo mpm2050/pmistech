@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '048: Bindings'
-description: 'இங்கு நாம் 048: Bindings பற்றி அறிவோம்'
+description: 'In this post we will see about - 048: Bindings'
 categories:
   - Message Broker
   - RabbitMQ

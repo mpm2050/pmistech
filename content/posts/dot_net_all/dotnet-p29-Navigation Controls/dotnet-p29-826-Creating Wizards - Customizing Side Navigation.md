@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '826: Creating Wizards - Customizing Side Navigation'
-description: 'இங்கு நாம் 826: Creating Wizards - Customizing Side Navigation பற்றி அறிவோம்'
+description: 'In this post we will see about - 826: Creating Wizards - Customizing Side Navigation'
 categories:
   - Dot Net
 tags:

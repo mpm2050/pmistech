@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '796: The HtmlInputText Control'
-description: 'இங்கு நாம் 796: The HtmlInputText Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 796: The HtmlInputText Control'
 categories:
   - Dot Net
 tags:

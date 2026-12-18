@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '636: DSACryptoServiceProvider Class'
-description: 'இங்கு நாம் 636: DSACryptoServiceProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 636: DSACryptoServiceProvider Class'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 35 Developing Multilingual Applications
 subtitle: '905: Resources - Global Resources'
-description: 'இங்கு நாம் 905: Resources - Global Resources பற்றி அறிவோம்'
+description: 'In this post we will see about - 905: Resources - Global Resources'
 categories:
   - Dot Net
 tags:

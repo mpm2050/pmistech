@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '469: File Class'
-description: 'இங்கு நாம் 469: File Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 469: File Class'
 categories:
   - Dot Net
 tags:

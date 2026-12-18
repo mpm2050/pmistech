@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '840: Login and LoginView Controls'
-description: 'இங்கு நாம் 840: Login and LoginView Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 840: Login and LoginView Controls'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '708: Introduction to XML'
-description: 'இங்கு நாம் 708: Introduction to XML பற்றி அறிவோம்'
+description: 'In this post we will see about - 708: Introduction to XML'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '473: PrintDocument and PrinterSettings Classes'
-description: 'இங்கு நாம் 473: PrintDocument and PrinterSettings Classes பற்றி அறிவோம்'
+description: 'In this post we will see about - 473: PrintDocument and PrinterSettings Classes'
 categories:
   - Dot Net
 tags:

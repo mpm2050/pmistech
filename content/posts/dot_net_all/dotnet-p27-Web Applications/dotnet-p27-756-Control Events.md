@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '756: Control Events'
-description: 'இங்கு நாம் 756: Control Events பற்றி அறிவோம்'
+description: 'In this post we will see about - 756: Control Events'
 categories:
   - Dot Net
 tags:

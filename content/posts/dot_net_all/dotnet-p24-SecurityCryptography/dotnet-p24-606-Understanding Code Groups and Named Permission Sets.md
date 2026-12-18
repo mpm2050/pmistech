@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '606: Understanding Code Groups and Named Permission Sets'
-description: 'இங்கு நாம் 606: Understanding Code Groups and Named Permission Sets பற்றி அறிவோம்'
+description: 'In this post we will see about - 606: Understanding Code Groups and Named Permission Sets'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '488: Publishing an Object'
-description: 'இங்கு நாம் 488: Publishing an Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 488: Publishing an Object'
 categories:
   - Dot Net
 tags:

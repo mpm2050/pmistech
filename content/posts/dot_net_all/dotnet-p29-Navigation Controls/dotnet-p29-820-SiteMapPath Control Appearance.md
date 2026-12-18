@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '820: SiteMapPath Control Appearance'
-description: 'இங்கு நாம் 820: SiteMapPath Control Appearance பற்றி அறிவோம்'
+description: 'In this post we will see about - 820: SiteMapPath Control Appearance'
 categories:
   - Dot Net
 tags:

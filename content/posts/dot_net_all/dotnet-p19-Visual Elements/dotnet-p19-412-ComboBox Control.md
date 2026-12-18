@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '412: ComboBox Control'
-description: 'இங்கு நாம் 412: ComboBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 412: ComboBox Control'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '644: SHA512Managed Class'
-description: 'இங்கு நாம் 644: SHA512Managed Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 644: SHA512Managed Class'
 categories:
   - Dot Net
 tags:

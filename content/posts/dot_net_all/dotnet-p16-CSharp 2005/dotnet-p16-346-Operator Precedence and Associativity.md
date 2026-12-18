@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '346: Operator Precedence and Associativity'
-description: 'இங்கு நாம் 346: Operator Precedence and Associativity பற்றி அறிவோம்'
+description: 'In this post we will see about - 346: Operator Precedence and Associativity'
 categories:
   - Dot Net
 tags:

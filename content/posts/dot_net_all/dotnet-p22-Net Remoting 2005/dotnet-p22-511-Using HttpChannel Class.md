@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '511: Using HttpChannel Class'
-description: 'இங்கு நாம் 511: Using HttpChannel Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 511: Using HttpChannel Class'
 categories:
   - Dot Net
 tags:

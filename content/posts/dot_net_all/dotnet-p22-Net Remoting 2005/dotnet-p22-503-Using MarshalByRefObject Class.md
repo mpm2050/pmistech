@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '503: Using MarshalByRefObject Class'
-description: 'இங்கு நாம் 503: Using MarshalByRefObject Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 503: Using MarshalByRefObject Class'
 categories:
   - Dot Net
 tags:

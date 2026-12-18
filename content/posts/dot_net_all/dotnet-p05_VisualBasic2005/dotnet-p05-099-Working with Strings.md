@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '099: Working with Strings'
-description: 'இங்கு நாம் 099: Working with Strings பற்றி அறிவோம்'
+description: 'In this post we will see about - 099: Working with Strings'
 categories:
   - Dot Net
 tags:

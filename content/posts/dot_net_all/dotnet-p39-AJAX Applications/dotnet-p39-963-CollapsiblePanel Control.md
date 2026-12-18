@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 39 Building AJAX Applications in ASP Dot Net 2 0
 subtitle: '963: CollapsiblePanel Control'
-description: 'இங்கு நாம் 963: CollapsiblePanel Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 963: CollapsiblePanel Control'
 categories:
   - Dot Net
 tags:

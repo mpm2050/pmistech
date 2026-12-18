@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '208: The ContextMenuStrip Control'
-description: 'இங்கு நாம் 208: The ContextMenuStrip Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 208: The ContextMenuStrip Control'
 categories:
   - Dot Net
 tags:

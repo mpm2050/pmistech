@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '042: Messages'
-description: 'இங்கு நாம் 042: Messages பற்றி அறிவோம்'
+description: 'In this post we will see about - 042: Messages'
 categories:
   - Message Broker
   - RabbitMQ

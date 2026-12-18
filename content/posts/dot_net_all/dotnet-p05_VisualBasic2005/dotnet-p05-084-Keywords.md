@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '084: Keywords'
-description: 'இங்கு நாம் 084: Keywords பற்றி அறிவோம்'
+description: 'In this post we will see about - 084: Keywords'
 categories:
   - Dot Net
 tags:

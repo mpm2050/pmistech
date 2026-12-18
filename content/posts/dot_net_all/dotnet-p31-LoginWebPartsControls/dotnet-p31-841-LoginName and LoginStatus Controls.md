@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '841: LoginName and LoginStatus Controls'
-description: 'இங்கு நாம் 841: LoginName and LoginStatus Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 841: LoginName and LoginStatus Controls'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 36 Caching in ASP Dot Net 2 0
 subtitle: '913: The VaryByParam Attribute'
-description: 'இங்கு நாம் 913: The VaryByParam Attribute பற்றி அறிவோம்'
+description: 'In this post we will see about - 913: The VaryByParam Attribute'
 categories:
   - Dot Net
 tags:

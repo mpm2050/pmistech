@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '596: Understanding Delegation'
-description: 'இங்கு நாம் 596: Understanding Delegation பற்றி அறிவோம்'
+description: 'In this post we will see about - 596: Understanding Delegation'
 categories:
   - Dot Net
 tags:

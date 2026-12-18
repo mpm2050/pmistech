@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '339: Creating Console Applications'
-description: 'இங்கு நாம் 339: Creating Console Applications பற்றி அறிவோம்'
+description: 'In this post we will see about - 339: Creating Console Applications'
 categories:
   - Dot Net
 tags:

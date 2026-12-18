@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '209: Creating Toolstrips'
-description: 'இங்கு நாம் 209: Creating Toolstrips பற்றி அறிவோம்'
+description: 'In this post we will see about - 209: Creating Toolstrips'
 categories:
   - Dot Net
 tags:

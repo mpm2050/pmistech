@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '871: ObjectDataSource Control'
-description: 'இங்கு நாம் 871: ObjectDataSource Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 871: ObjectDataSource Control'
 categories:
   - Dot Net
 tags:

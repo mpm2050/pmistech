@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '443: Drawing 2D Figures with Graphics Methods'
-description: 'இங்கு நாம் 443: Drawing 2D Figures with Graphics Methods பற்றி அறிவோம்'
+description: 'In this post we will see about - 443: Drawing 2D Figures with Graphics Methods'
 categories:
   - Dot Net
 tags:

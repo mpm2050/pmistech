@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '112: With Statement'
-description: 'இங்கு நாம் 112: With Statement பற்றி அறிவோம்'
+description: 'In this post we will see about - 112: With Statement'
 categories:
   - Dot Net
 tags:

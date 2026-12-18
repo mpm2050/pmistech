@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '652: Creating a New Version of SharedObject'
-description: 'இங்கு நாம் 652: Creating a New Version of SharedObject பற்றி அறிவோம்'
+description: 'In this post we will see about - 652: Creating a New Version of SharedObject'
 categories:
   - Dot Net
 tags:

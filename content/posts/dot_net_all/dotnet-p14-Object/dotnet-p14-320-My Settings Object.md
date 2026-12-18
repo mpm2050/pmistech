@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 14 Working with My Object
 subtitle: '320: My Settings Object'
-description: 'இங்கு நாம் 320: My Settings Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 320: My Settings Object'
 categories:
   - Dot Net
 tags:

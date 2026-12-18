@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '617: Understanding Stack Walk'
-description: 'இங்கு நாம் 617: Understanding Stack Walk பற்றி அறிவோம்'
+description: 'In this post we will see about - 617: Understanding Stack Walk'
 categories:
   - Dot Net
 tags:

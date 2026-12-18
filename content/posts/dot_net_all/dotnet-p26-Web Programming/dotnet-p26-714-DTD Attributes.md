@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '714: DTD Attributes'
-description: 'இங்கு நாம் 714: DTD Attributes பற்றி அறிவோம்'
+description: 'In this post we will see about - 714: DTD Attributes'
 categories:
   - Dot Net
 tags:

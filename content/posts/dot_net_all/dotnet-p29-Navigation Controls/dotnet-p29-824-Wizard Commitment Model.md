@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '824: Wizard Commitment Model'
-description: 'இங்கு நாம் 824: Wizard Commitment Model பற்றி அறிவோம்'
+description: 'In this post we will see about - 824: Wizard Commitment Model'
 categories:
   - Dot Net
 tags:

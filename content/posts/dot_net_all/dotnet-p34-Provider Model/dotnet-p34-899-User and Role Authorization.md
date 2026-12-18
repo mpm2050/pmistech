@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 34 Provider Model
 subtitle: '899: User and Role Authorization'
-description: 'இங்கு நாம் 899: User and Role Authorization பற்றி அறிவோம்'
+description: 'In this post we will see about - 899: User and Role Authorization'
 categories:
   - Dot Net
 tags:

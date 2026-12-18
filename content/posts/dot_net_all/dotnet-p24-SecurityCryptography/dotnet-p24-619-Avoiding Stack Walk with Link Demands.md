@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '619: Avoiding Stack Walk with Link Demands'
-description: 'இங்கு நாம் 619: Avoiding Stack Walk with Link Demands பற்றி அறிவோம்'
+description: 'In this post we will see about - 619: Avoiding Stack Walk with Link Demands'
 categories:
   - Dot Net
 tags:

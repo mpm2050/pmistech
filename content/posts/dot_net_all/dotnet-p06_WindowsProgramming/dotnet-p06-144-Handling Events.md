@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '144: Handling Events'
-description: 'இங்கு நாம் 144: Handling Events பற்றி அறிவோம்'
+description: 'In this post we will see about - 144: Handling Events'
 categories:
   - Dot Net
 tags:

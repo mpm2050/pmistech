@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '110: Keys certificates and CA certificates'
-description: 'இங்கு நாம் 110: Keys certificates and CA certificates பற்றி அறிவோம்'
+description: 'In this post we will see about - 110: Keys certificates and CA certificates'
 categories:
   - Message Broker
   - RabbitMQ

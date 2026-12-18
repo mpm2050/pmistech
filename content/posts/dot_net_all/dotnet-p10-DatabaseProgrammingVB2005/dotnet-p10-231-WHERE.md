@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '231: WHERE'
-description: 'இங்கு நாம் 231: WHERE பற்றி அறிவோம்'
+description: 'In this post we will see about - 231: WHERE'
 categories:
   - Dot Net
 tags:

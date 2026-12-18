@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 14 Working with My Object
 subtitle: '322: Exercise'
-description: 'இங்கு நாம் 322: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 322: Exercise'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '605: Understanding Evidence'
-description: 'இங்கு நாம் 605: Understanding Evidence பற்றி அறிவோம்'
+description: 'In this post we will see about - 605: Understanding Evidence'
 categories:
   - Dot Net
 tags:

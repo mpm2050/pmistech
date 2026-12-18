@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '670: Version Format'
-description: 'இங்கு நாம் 670: Version Format பற்றி அறிவோம்'
+description: 'In this post we will see about - 670: Version Format'
 categories:
   - Dot Net
 tags:

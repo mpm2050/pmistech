@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '354: Namespaces'
-description: 'இங்கு நாம் 354: Namespaces பற்றி அறிவோம்'
+description: 'In this post we will see about - 354: Namespaces'
 categories:
   - Dot Net
 tags:

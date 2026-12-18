@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '597: Understanding ASPDOTNET Application Identities'
-description: 'இங்கு நாம் 597: Understanding ASPDOTNET Application Identities பற்றி அறிவோம்'
+description: 'In this post we will see about - 597: Understanding ASPDOTNET Application Identities'
 categories:
   - Dot Net
 tags:

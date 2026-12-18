@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '232: BETWEEN'
-description: 'இங்கு நாம் 232: BETWEEN பற்றி அறிவோம்'
+description: 'In this post we will see about - 232: BETWEEN'
 categories:
   - Dot Net
 tags:

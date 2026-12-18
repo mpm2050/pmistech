@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '939: Error Handling - Tracing Errors using Debug Mode'
-description: 'இங்கு நாம் 939: Error Handling - Tracing Errors using Debug Mode பற்றி அறிவோம்'
+description: 'In this post we will see about - 939: Error Handling - Tracing Errors using Debug Mode'
 categories:
   - Dot Net
 tags:

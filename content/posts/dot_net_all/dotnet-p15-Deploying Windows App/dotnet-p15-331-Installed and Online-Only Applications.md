@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '331: Installed and Online-Only Applications'
-description: 'இங்கு நாம் 331: Installed and Online-Only Applications பற்றி அறிவோம்'
+description: 'In this post we will see about - 331: Installed and Online-Only Applications'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '069: Default plugin list'
-description: 'இங்கு நாம் 069: Default plugin list பற்றி அறிவோம்'
+description: 'In this post we will see about - 069: Default plugin list'
 categories:
   - Message Broker
   - RabbitMQ

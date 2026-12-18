@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '711: Sample XML Document'
-description: 'இங்கு நாம் 711: Sample XML Document பற்றி அறிவோம்'
+description: 'In this post we will see about - 711: Sample XML Document'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '220: The FontDialog Control'
-description: 'இங்கு நாம் 220: The FontDialog Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 220: The FontDialog Control'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '337: Creating a Simple C# Application'
-description: 'இங்கு நாம் 337: Creating a Simple C# Application பற்றி அறிவோம்'
+description: 'In this post we will see about - 337: Creating a Simple C# Application'
 categories:
   - Dot Net
 tags:

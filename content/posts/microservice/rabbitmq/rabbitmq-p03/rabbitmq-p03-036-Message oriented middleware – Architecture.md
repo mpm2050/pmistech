@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '036: Message oriented middleware – Architecture'
-description: 'இங்கு நாம் 036: Message oriented middleware – Architecture பற்றி அறிவோம்'
+description: 'In this post we will see about - 036: Message oriented middleware – Architecture'
 categories:
   - Message Broker
   - RabbitMQ

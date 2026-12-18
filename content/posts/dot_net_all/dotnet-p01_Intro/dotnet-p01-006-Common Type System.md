@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '006: Common Type System'
-description: 'இங்கு நாம் 006: Common Type System பற்றி அறிவோம்'
+description: 'In this post we will see about - 006: Common Type System'
 categories:
   - Dot Net
 tags:

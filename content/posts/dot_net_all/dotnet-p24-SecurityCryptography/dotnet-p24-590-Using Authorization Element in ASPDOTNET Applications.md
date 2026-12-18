@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '590: Using Authorization Element in ASPDOTNET Applications'
-description: 'இங்கு நாம் 590: Using Authorization Element in ASPDOTNET Applications பற்றி அறிவோம்'
+description: 'In this post we will see about - 590: Using Authorization Element in ASPDOTNET Applications'
 categories:
   - Dot Net
 tags:

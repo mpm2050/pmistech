@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '609: Modifying Code Groups'
-description: 'இங்கு நாம் 609: Modifying Code Groups பற்றி அறிவோம்'
+description: 'In this post we will see about - 609: Modifying Code Groups'
 categories:
   - Dot Net
 tags:

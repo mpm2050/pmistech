@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '846: Display Modes of Web Parts'
-description: 'இங்கு நாம் 846: Display Modes of Web Parts பற்றி அறிவோம்'
+description: 'In this post we will see about - 846: Display Modes of Web Parts'
 categories:
   - Dot Net
 tags:

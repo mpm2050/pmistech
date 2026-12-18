@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '638: Implementing Hash Algorithms'
-description: 'இங்கு நாம் 638: Implementing Hash Algorithms பற்றி அறிவோம்'
+description: 'In this post we will see about - 638: Implementing Hash Algorithms'
 categories:
   - Dot Net
 tags:

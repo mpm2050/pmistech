@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 34 Provider Model
 subtitle: '901: '
-description: 'இங்கு நாம் 901:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 901: '
 categories:
   - Dot Net
 tags:

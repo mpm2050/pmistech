@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '687: HEAD Section'
-description: 'இங்கு நாம் 687: HEAD Section பற்றி அறிவோம்'
+description: 'In this post we will see about - 687: HEAD Section'
 categories:
   - Dot Net
 tags:

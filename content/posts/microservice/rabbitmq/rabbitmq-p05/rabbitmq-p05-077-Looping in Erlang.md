@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '077: Looping in Erlang'
-description: 'இங்கு நாம் 077: Looping in Erlang பற்றி அறிவோம்'
+description: 'In this post we will see about - 077: Looping in Erlang'
 categories:
   - Message Broker
   - RabbitMQ

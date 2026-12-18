@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '482: Creating Page Setup Dialogs'
-description: 'இங்கு நாம் 482: Creating Page Setup Dialogs பற்றி அறிவோம்'
+description: 'In this post we will see about - 482: Creating Page Setup Dialogs'
 categories:
   - Dot Net
 tags:

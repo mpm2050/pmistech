@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '174: Different Views'
-description: 'இங்கு நாம் 174: Different Views பற்றி அறிவோம்'
+description: 'In this post we will see about - 174: Different Views'
 categories:
   - Dot Net
 tags:

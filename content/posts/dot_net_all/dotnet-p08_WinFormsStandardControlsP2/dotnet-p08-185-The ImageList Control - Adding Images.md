@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '185: The ImageList Control - Adding Images'
-description: 'இங்கு நாம் 185: The ImageList Control - Adding Images பற்றி அறிவோம்'
+description: 'In this post we will see about - 185: The ImageList Control - Adding Images'
 categories:
   - Dot Net
 tags:

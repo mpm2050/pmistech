@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '058: Creating clusters'
-description: 'இங்கு நாம் 058: Creating clusters பற்றி அறிவோம்'
+description: 'In this post we will see about - 058: Creating clusters'
 categories:
   - Message Broker
   - RabbitMQ

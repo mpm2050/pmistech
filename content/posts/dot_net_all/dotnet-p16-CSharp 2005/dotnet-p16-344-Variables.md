@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '344: Variables'
-description: 'இங்கு நாம் 344: Variables பற்றி அறிவோம்'
+description: 'In this post we will see about - 344: Variables'
 categories:
   - Dot Net
 tags:

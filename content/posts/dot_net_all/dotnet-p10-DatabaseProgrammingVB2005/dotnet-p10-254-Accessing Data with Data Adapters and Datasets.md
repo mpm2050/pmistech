@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '254: Accessing Data with Data Adapters and Datasets'
-description: 'இங்கு நாம் 254: Accessing Data with Data Adapters and Datasets பற்றி அறிவோம்'
+description: 'In this post we will see about - 254: Accessing Data with Data Adapters and Datasets'
 categories:
   - Dot Net
 tags:

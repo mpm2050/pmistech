@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '741: @ Control'
-description: 'இங்கு நாம் 741: @ Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 741: @ Control'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 30 Validation Controls in ASP Dot Net 2 0
 subtitle: '832: The RegularExpressionValidator Control'
-description: 'இங்கு நாம் 832: The RegularExpressionValidator Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 832: The RegularExpressionValidator Control'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '651: Creating a Shared Assembly'
-description: 'இங்கு நாம் 651: Creating a Shared Assembly பற்றி அறிவோம்'
+description: 'In this post we will see about - 651: Creating a Shared Assembly'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '639: MD5CryptoServiceProvider Class'
-description: 'இங்கு நாம் 639: MD5CryptoServiceProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 639: MD5CryptoServiceProvider Class'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '065: Toolbars and Commands Options'
-description: 'இங்கு நாம் 065: Toolbars and Commands Options பற்றி அறிவோம்'
+description: 'In this post we will see about - 065: Toolbars and Commands Options'
 categories:
   - Dot Net
 tags:

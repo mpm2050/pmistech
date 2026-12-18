@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '145: Handling Mouse Events'
-description: 'இங்கு நாம் 145: Handling Mouse Events பற்றி அறிவோம்'
+description: 'In this post we will see about - 145: Handling Mouse Events'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 35 Developing Multilingual Applications
 subtitle: '906: Local Resources'
-description: 'இங்கு நாம் 906: Local Resources பற்றி அறிவோம்'
+description: 'In this post we will see about - 906: Local Resources'
 categories:
   - Dot Net
 tags:

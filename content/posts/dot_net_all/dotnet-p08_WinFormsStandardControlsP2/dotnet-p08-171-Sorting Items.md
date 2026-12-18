@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '171: Sorting Items'
-description: 'இங்கு நாம் 171: Sorting Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 171: Sorting Items'
 categories:
   - Dot Net
 tags:

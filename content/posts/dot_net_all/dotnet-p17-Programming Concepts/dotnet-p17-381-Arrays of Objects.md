@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '381: Arrays of Objects'
-description: 'இங்கு நாம் 381: Arrays of Objects பற்றி அறிவோம்'
+description: 'In this post we will see about - 381: Arrays of Objects'
 categories:
   - Dot Net
 tags:

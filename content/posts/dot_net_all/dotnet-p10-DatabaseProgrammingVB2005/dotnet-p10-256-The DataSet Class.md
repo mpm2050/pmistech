@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '256: The DataSet Class'
-description: 'இங்கு நாம் 256: The DataSet Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 256: The DataSet Class'
 categories:
   - Dot Net
 tags:

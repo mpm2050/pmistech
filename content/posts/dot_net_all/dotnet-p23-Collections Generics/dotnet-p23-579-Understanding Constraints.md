@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '579: Understanding Constraints'
-description: 'இங்கு நாம் 579: Understanding Constraints பற்றி அறிவோம்'
+description: 'In this post we will see about - 579: Understanding Constraints'
 categories:
   - Dot Net
 tags:

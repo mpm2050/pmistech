@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '586: Metadata Verification'
-description: 'இங்கு நாம் 586: Metadata Verification பற்றி அறிவோம்'
+description: 'In this post we will see about - 586: Metadata Verification'
 categories:
   - Dot Net
 tags:

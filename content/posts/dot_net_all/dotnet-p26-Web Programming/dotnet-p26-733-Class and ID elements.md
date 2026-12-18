@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '733: Class and ID elements'
-description: 'இங்கு நாம் 733: Class and ID elements பற்றி அறிவோம்'
+description: 'In this post we will see about - 733: Class and ID elements'
 categories:
   - Dot Net
 tags:

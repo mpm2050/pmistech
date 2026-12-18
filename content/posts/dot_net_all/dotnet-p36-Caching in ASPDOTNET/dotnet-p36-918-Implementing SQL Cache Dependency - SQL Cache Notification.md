@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 36 Caching in ASP Dot Net 2 0
 subtitle: '918: Implementing SQL Cache Dependency - SQL Cache Notification'
-description: 'இங்கு நாம் 918: Implementing SQL Cache Dependency - SQL Cache Notification பற்றி அறிவோம்'
+description: 'In this post we will see about - 918: Implementing SQL Cache Dependency - SQL Cache Notification'
 categories:
   - Dot Net
 tags:

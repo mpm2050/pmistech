@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '807: The TreeView Control'
-description: 'இங்கு நாம் 807: The TreeView Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 807: The TreeView Control'
 categories:
   - Dot Net
 tags:

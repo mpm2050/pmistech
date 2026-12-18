@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '724: DTDs in XHTML'
-description: 'இங்கு நாம் 724: DTDs in XHTML பற்றி அறிவோம்'
+description: 'In this post we will see about - 724: DTDs in XHTML'
 categories:
   - Dot Net
 tags:

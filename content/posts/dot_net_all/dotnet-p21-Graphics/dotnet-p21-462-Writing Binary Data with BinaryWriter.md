@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '462: Writing Binary Data with BinaryWriter'
-description: 'இங்கு நாம் 462: Writing Binary Data with BinaryWriter பற்றி அறிவோம்'
+description: 'In this post we will see about - 462: Writing Binary Data with BinaryWriter'
 categories:
   - Dot Net
 tags:

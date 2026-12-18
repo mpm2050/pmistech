@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '476: PrintPreviewDialog Class'
-description: 'இங்கு நாம் 476: PrintPreviewDialog Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 476: PrintPreviewDialog Class'
 categories:
   - Dot Net
 tags:

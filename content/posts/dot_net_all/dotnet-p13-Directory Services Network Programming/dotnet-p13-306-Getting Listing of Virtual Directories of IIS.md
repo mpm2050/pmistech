@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 13 Directory Services and Network Programming
 subtitle: '306: Getting Listing of Virtual Directories of IIS'
-description: 'இங்கு நாம் 306: Getting Listing of Virtual Directories of IIS பற்றி அறிவோம்'
+description: 'In this post we will see about - 306: Getting Listing of Virtual Directories of IIS'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '417: Timer Control'
-description: 'இங்கு நாம் 417: Timer Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 417: Timer Control'
 categories:
   - Dot Net
 tags:

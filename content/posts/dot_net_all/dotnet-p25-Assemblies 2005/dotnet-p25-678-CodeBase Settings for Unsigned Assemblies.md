@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '678: CodeBase Settings for Unsigned Assemblies'
-description: 'இங்கு நாம் 678: CodeBase Settings for Unsigned Assemblies பற்றி அறிவோம்'
+description: 'In this post we will see about - 678: CodeBase Settings for Unsigned Assemblies'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '083: Cluster commands'
-description: 'இங்கு நாம் 083: Cluster commands பற்றி அறிவோம்'
+description: 'In this post we will see about - 083: Cluster commands'
 categories:
   - Message Broker
   - RabbitMQ

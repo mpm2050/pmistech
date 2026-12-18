@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '777: ASP Dot Net Server Controls - The Control Class'
-description: 'இங்கு நாம் 777: ASP Dot Net Server Controls - The Control Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 777: ASP Dot Net Server Controls - The Control Class'
 categories:
   - Dot Net
 tags:

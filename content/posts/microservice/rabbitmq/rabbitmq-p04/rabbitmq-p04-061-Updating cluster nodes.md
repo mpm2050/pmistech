@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '061: Updating cluster nodes'
-description: 'இங்கு நாம் 061: Updating cluster nodes பற்றி அறிவோம்'
+description: 'In this post we will see about - 061: Updating cluster nodes'
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '604: Understanding Code Access Security'
-description: 'இங்கு நாம் 604: Understanding Code Access Security பற்றி அறிவோம்'
+description: 'In this post we will see about - 604: Understanding Code Access Security'
 categories:
   - Dot Net
 tags:

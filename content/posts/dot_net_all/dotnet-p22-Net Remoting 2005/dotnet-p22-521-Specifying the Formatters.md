@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '521: Specifying the Formatters'
-description: 'இங்கு நாம் 521: Specifying the Formatters பற்றி அறிவோம்'
+description: 'In this post we will see about - 521: Specifying the Formatters'
 categories:
   - Dot Net
 tags:

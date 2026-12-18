@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '103: Solutions to the vulnerabilities'
-description: 'இங்கு நாம் 103: Solutions to the vulnerabilities பற்றி அறிவோம்'
+description: 'In this post we will see about - 103: Solutions to the vulnerabilities'
 categories:
   - Message Broker
   - RabbitMQ

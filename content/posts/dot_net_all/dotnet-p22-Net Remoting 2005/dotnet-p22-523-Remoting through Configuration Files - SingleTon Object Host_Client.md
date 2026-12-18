@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '523: Remoting through Configuration Files - SingleTon Object Host/Client'
-description: 'இங்கு நாம் 523: Remoting through Configuration Files - SingleTon Object Host/Client பற்றி அறிவோம்'
+description: 'In this post we will see about - 523: Remoting through Configuration Files - SingleTon Object Host/Client'
 categories:
   - Dot Net
 tags:

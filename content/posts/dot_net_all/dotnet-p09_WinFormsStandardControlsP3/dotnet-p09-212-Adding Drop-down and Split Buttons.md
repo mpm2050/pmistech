@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '212: Adding Drop-down and Split Buttons'
-description: 'இங்கு நாம் 212: Adding Drop-down and Split Buttons பற்றி அறிவோம்'
+description: 'In this post we will see about - 212: Adding Drop-down and Split Buttons'
 categories:
   - Dot Net
 tags:

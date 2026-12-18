@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '011: New Features in Dot NET 2 0 - 64-bit Platform Support'
-description: 'இங்கு நாம் 011: New Features in Dot NET 2 0 - 64-bit Platform Support பற்றி அறிவோம்'
+description: 'In this post we will see about - 011: New Features in Dot NET 2 0 - 64-bit Platform Support'
 categories:
   - Dot Net
 tags:

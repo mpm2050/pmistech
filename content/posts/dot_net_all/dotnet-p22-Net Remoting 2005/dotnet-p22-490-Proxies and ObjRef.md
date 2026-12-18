@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '490: Proxies and ObjRef'
-description: 'இங்கு நாம் 490: Proxies and ObjRef பற்றி அறிவோம்'
+description: 'In this post we will see about - 490: Proxies and ObjRef'
 categories:
   - Dot Net
 tags:

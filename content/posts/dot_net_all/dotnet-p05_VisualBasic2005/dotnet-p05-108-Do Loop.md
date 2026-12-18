@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '108: Do Loop'
-description: 'இங்கு நாம் 108: Do Loop பற்றி அறிவோம்'
+description: 'In this post we will see about - 108: Do Loop'
 categories:
   - Dot Net
 tags:

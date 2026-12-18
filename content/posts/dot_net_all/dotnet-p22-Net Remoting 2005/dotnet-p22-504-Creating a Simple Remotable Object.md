@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '504: Creating a Simple Remotable Object'
-description: 'இங்கு நாம் 504: Creating a Simple Remotable Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 504: Creating a Simple Remotable Object'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '679: Exercise'
-description: 'இங்கு நாம் 679: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 679: Exercise'
 categories:
   - Dot Net
 tags:

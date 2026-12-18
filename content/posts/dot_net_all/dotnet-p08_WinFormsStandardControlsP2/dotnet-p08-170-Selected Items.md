@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '170: Selected Items'
-description: 'இங்கு நாம் 170: Selected Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 170: Selected Items'
 categories:
   - Dot Net
 tags:

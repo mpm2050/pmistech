@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '568: Enqueuing Items'
-description: 'இங்கு நாம் 568: Enqueuing Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 568: Enqueuing Items'
 categories:
   - Dot Net
 tags:

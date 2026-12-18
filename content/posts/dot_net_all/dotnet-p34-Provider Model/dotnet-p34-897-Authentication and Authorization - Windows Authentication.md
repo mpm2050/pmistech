@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 34 Provider Model
 subtitle: '897: Authentication and Authorization - Windows Authentication'
-description: 'இங்கு நாம் 897: Authentication and Authorization - Windows Authentication பற்றி அறிவோம்'
+description: 'In this post we will see about - 897: Authentication and Authorization - Windows Authentication'
 categories:
   - Dot Net
 tags:

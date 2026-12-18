@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 36 Caching in ASP Dot Net 2 0
 subtitle: '920: Configuring Cache by Adding Profiles'
-description: 'இங்கு நாம் 920: Configuring Cache by Adding Profiles பற்றி அறிவோம்'
+description: 'In this post we will see about - 920: Configuring Cache by Adding Profiles'
 categories:
   - Dot Net
 tags:

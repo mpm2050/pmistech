@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '109: While Loop'
-description: 'இங்கு நாம் 109: While Loop பற்றி அறிவோம்'
+description: 'In this post we will see about - 109: While Loop'
 categories:
   - Dot Net
 tags:

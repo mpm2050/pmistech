@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '823: Wizard Control Templates'
-description: 'இங்கு நாம் 823: Wizard Control Templates பற்றி அறிவோம்'
+description: 'In this post we will see about - 823: Wizard Control Templates'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '118: Exercise'
-description: 'இங்கு நாம் 118: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 118: Exercise'
 categories:
   - Dot Net
 tags:

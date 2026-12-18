@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '442: Graphics Class'
-description: 'இங்கு நாம் 442: Graphics Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 442: Graphics Class'
 categories:
   - Dot Net
 tags:

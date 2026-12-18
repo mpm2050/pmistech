@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '554: Understanding Key/Value Pair Collections'
-description: 'இங்கு நாம் 554: Understanding Key/Value Pair Collections பற்றி அறிவோம்'
+description: 'In this post we will see about - 554: Understanding Key/Value Pair Collections'
 categories:
   - Dot Net
 tags:

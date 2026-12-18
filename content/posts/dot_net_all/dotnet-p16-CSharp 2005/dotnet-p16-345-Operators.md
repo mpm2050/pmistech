@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '345: Operators'
-description: 'இங்கு நாம் 345: Operators பற்றி அறிவோம்'
+description: 'In this post we will see about - 345: Operators'
 categories:
   - Dot Net
 tags:

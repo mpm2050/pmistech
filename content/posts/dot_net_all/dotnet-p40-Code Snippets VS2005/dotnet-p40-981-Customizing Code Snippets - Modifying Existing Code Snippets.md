@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 40 Code Snippets in Visual Studio 2005
 subtitle: '981: Customizing Code Snippets - Modifying Existing Code Snippets'
-description: 'இங்கு நாம் 981: Customizing Code Snippets - Modifying Existing Code Snippets பற்றி அறிவோம்'
+description: 'In this post we will see about - 981: Customizing Code Snippets - Modifying Existing Code Snippets'
 categories:
   - Dot Net
 tags:

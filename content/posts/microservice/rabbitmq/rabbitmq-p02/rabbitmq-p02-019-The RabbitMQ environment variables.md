@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '019: The RabbitMQ environment variables'
-description: 'இங்கு நாம் 019: The RabbitMQ environment variables பற்றி அறிவோம்'
+description: 'In this post we will see about - 019: The RabbitMQ environment variables'
 categories:
   - Message Broker
   - RabbitMQ

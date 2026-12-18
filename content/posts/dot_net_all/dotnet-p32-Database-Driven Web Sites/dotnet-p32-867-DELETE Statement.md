@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '867: DELETE Statement'
-description: 'இங்கு நாம் 867: DELETE Statement பற்றி அறிவோம்'
+description: 'In this post we will see about - 867: DELETE Statement'
 categories:
   - Dot Net
 tags:

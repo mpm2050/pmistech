@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '201: Creating Menu Separators'
-description: 'இங்கு நாம் 201: Creating Menu Separators பற்றி அறிவோம்'
+description: 'In this post we will see about - 201: Creating Menu Separators'
 categories:
   - Dot Net
 tags:

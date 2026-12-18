@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '332: ClickOnce Deployment Prerequisites'
-description: 'இங்கு நாம் 332: ClickOnce Deployment Prerequisites பற்றி அறிவோம்'
+description: 'In this post we will see about - 332: ClickOnce Deployment Prerequisites'
 categories:
   - Dot Net
 tags:

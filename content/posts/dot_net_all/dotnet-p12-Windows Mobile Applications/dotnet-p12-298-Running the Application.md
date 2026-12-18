@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '298: Running the Application'
-description: 'இங்கு நாம் 298: Running the Application பற்றி அறிவோம்'
+description: 'In this post we will see about - 298: Running the Application'
 categories:
   - Dot Net
 tags:

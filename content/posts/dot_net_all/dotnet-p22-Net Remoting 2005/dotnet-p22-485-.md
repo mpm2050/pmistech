@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '485: '
-description: 'இங்கு நாம் 485:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 485: '
 categories:
   - Dot Net
 tags:

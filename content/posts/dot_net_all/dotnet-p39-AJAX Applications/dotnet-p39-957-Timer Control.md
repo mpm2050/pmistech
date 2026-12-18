@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 39 Building AJAX Applications in ASP Dot Net 2 0
 subtitle: '957: Timer Control'
-description: 'இங்கு நாம் 957: Timer Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 957: Timer Control'
 categories:
   - Dot Net
 tags:

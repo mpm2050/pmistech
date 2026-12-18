@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '039: Customizing Toolbars'
-description: 'இங்கு நாம் 039: Customizing Toolbars பற்றி அறிவோம்'
+description: 'In this post we will see about - 039: Customizing Toolbars'
 categories:
   - Dot Net
 tags:

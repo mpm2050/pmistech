@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '107: Applying access control'
-description: 'இங்கு நாம் 107: Applying access control பற்றி அறிவோம்'
+description: 'In this post we will see about - 107: Applying access control'
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '562: Pushing Items'
-description: 'இங்கு நாம் 562: Pushing Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 562: Pushing Items'
 categories:
   - Dot Net
 tags:

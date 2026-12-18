@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Monitoring
 subtitle: '095: Zabbix'
-description: 'இங்கு நாம் 095: Zabbix பற்றி அறிவோம்'
+description: 'In this post we will see about - 095: Zabbix'
 categories:
   - Message Broker
   - RabbitMQ

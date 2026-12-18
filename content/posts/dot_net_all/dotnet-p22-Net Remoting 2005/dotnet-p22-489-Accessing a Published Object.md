@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '489: Accessing a Published Object'
-description: 'இங்கு நாம் 489: Accessing a Published Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 489: Accessing a Published Object'
 categories:
   - Dot Net
 tags:

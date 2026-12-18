@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '022: Changes from Dot NET 1 1 Version'
-description: 'இங்கு நாம் 022: Changes from Dot NET 1 1 Version பற்றி அறிவோம்'
+description: 'In this post we will see about - 022: Changes from Dot NET 1 1 Version'
 categories:
   - Dot Net
 tags:

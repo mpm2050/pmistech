@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '817: Creating Dynamic Menus'
-description: 'இங்கு நாம் 817: Creating Dynamic Menus பற்றி அறிவோம்'
+description: 'In this post we will see about - 817: Creating Dynamic Menus'
 categories:
   - Dot Net
 tags:

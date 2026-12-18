@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 14 Working with My Object
 subtitle: '315: Working with My Computer Object'
-description: 'இங்கு நாம் 315: Working with My Computer Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 315: Working with My Computer Object'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '382: Structures'
-description: 'இங்கு நாம் 382: Structures பற்றி அறிவோம்'
+description: 'In this post we will see about - 382: Structures'
 categories:
   - Dot Net
 tags:

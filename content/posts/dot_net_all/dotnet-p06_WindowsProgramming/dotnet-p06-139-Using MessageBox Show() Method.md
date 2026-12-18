@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '139: Using MessageBox Show() Method'
-description: 'இங்கு நாம் 139: Using MessageBox Show() Method பற்றி அறிவோம்'
+description: 'In this post we will see about - 139: Using MessageBox Show() Method'
 categories:
   - Dot Net
 tags:

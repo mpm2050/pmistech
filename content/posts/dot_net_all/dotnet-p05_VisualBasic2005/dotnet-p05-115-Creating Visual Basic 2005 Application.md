@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '115: Creating Visual Basic 2005 Application'
-description: 'இங்கு நாம் 115: Creating Visual Basic 2005 Application பற்றி அறிவோம்'
+description: 'In this post we will see about - 115: Creating Visual Basic 2005 Application'
 categories:
   - Dot Net
 tags:

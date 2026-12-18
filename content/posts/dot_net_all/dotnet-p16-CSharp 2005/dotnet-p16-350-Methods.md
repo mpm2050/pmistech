@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '350: Methods'
-description: 'இங்கு நாம் 350: Methods பற்றி அறிவோம்'
+description: 'In this post we will see about - 350: Methods'
 categories:
   - Dot Net
 tags:

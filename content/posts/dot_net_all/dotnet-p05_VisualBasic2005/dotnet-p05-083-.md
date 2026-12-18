@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '083: '
-description: 'இங்கு நாம் 083:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 083: '
 categories:
   - Dot Net
 tags:

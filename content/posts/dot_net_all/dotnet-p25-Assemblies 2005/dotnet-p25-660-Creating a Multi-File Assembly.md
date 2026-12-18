@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '660: Creating a Multi-File Assembly'
-description: 'இங்கு நாம் 660: Creating a Multi-File Assembly பற்றி அறிவோம்'
+description: 'In this post we will see about - 660: Creating a Multi-File Assembly'
 categories:
   - Dot Net
 tags:

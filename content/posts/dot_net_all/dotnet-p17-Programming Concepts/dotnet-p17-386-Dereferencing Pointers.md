@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '386: Dereferencing Pointers'
-description: 'இங்கு நாம் 386: Dereferencing Pointers பற்றி அறிவோம்'
+description: 'In this post we will see about - 386: Dereferencing Pointers'
 categories:
   - Dot Net
 tags:

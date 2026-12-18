@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '002: Message brokers and message queue'
-description: 'இங்கு நாம் 002: Message brokers and message queue பற்றி அறிவோம்'
+description: 'In this post we will see about - 002: Message brokers and message queue'
 categories:
   - Message Broker
   - RabbitMQ

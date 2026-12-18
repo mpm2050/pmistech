@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '466: Putting XmlTextReader to Work'
-description: 'இங்கு நாம் 466: Putting XmlTextReader to Work பற்றி அறிவோம்'
+description: 'In this post we will see about - 466: Putting XmlTextReader to Work'
 categories:
   - Dot Net
 tags:

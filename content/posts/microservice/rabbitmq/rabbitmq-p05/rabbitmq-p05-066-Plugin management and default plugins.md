@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '066: Plugin management and default plugins'
-description: 'இங்கு நாம் 066: Plugin management and default plugins பற்றி அறிவோம்'
+description: 'In this post we will see about - 066: Plugin management and default plugins'
 categories:
   - Message Broker
   - RabbitMQ

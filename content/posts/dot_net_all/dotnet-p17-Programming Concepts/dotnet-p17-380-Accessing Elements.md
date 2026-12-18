@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '380: Accessing Elements'
-description: 'இங்கு நாம் 380: Accessing Elements பற்றி அறிவோம்'
+description: 'In this post we will see about - 380: Accessing Elements'
 categories:
   - Dot Net
 tags:

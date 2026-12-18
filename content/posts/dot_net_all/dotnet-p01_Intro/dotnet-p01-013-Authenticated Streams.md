@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '013: Authenticated Streams'
-description: 'இங்கு நாம் 013: Authenticated Streams பற்றி அறிவோம்'
+description: 'In this post we will see about - 013: Authenticated Streams'
 categories:
   - Dot Net
 tags:

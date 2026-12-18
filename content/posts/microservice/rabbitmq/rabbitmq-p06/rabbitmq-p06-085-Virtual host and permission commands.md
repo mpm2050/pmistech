@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '085: Virtual host and permission commands'
-description: 'இங்கு நாம் 085: Virtual host and permission commands பற்றி அறிவோம்'
+description: 'In this post we will see about - 085: Virtual host and permission commands'
 categories:
   - Message Broker
   - RabbitMQ

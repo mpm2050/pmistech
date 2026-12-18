@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '121: Introduction to Windows Form'
-description: 'இங்கு நாம் 121: Introduction to Windows Form பற்றி அறிவோம்'
+description: 'In this post we will see about - 121: Introduction to Windows Form'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '376: Static Members'
-description: 'இங்கு நாம் 376: Static Members பற்றி அறிவோம்'
+description: 'In this post we will see about - 376: Static Members'
 categories:
   - Dot Net
 tags:

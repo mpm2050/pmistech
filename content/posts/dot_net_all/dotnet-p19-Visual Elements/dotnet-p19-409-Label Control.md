@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '409: Label Control'
-description: 'இங்கு நாம் 409: Label Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 409: Label Control'
 categories:
   - Dot Net
 tags:

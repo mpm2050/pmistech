@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '692: Images in HTML'
-description: 'இங்கு நாம் 692: Images in HTML பற்றி அறிவோம்'
+description: 'In this post we will see about - 692: Images in HTML'
 categories:
   - Dot Net
 tags:

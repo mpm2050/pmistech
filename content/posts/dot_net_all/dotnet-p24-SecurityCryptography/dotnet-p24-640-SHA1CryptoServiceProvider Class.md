@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '640: SHA1CryptoServiceProvider Class'
-description: 'இங்கு நாம் 640: SHA1CryptoServiceProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 640: SHA1CryptoServiceProvider Class'
 categories:
   - Dot Net
 tags:

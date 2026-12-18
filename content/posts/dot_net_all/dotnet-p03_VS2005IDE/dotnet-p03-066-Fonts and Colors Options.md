@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '066: Fonts and Colors Options'
-description: 'இங்கு நாம் 066: Fonts and Colors Options பற்றி அறிவோம்'
+description: 'In this post we will see about - 066: Fonts and Colors Options'
 categories:
   - Dot Net
 tags:

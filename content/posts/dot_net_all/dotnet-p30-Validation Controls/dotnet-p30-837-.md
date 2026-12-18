@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 30 Validation Controls in ASP Dot Net 2 0
 subtitle: '837: '
-description: 'இங்கு நாம் 837:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 837: '
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '456: FileShare Enumeration'
-description: 'இங்கு நாம் 456: FileShare Enumeration பற்றி அறிவோம்'
+description: 'In this post we will see about - 456: FileShare Enumeration'
 categories:
   - Dot Net
 tags:

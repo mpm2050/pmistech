@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '398: Anonymous Methods'
-description: 'இங்கு நாம் 398: Anonymous Methods பற்றி அறிவோம்'
+description: 'In this post we will see about - 398: Anonymous Methods'
 categories:
   - Dot Net
 tags:

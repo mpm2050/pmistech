@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '717: Validating XML Document against a DTD'
-description: 'இங்கு நாம் 717: Validating XML Document against a DTD பற்றி அறிவோம்'
+description: 'In this post we will see about - 717: Validating XML Document against a DTD'
 categories:
   - Dot Net
 tags:

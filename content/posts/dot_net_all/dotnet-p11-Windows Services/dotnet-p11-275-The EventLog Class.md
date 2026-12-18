@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 11 Writing Windows Services
 subtitle: '275: The EventLog Class'
-description: 'இங்கு நாம் 275: The EventLog Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 275: The EventLog Class'
 categories:
   - Dot Net
 tags:

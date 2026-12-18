@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 04 Solutions and Projects in Visual Studio 2005
 subtitle: '073: Projects'
-description: 'இங்கு நாம் 073: Projects பற்றி அறிவோம்'
+description: 'In this post we will see about - 073: Projects'
 categories:
   - Dot Net
 tags:

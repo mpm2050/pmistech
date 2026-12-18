@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '547: Removing Nodes'
-description: 'இங்கு நாம் 547: Removing Nodes பற்றி அறிவோம்'
+description: 'In this post we will see about - 547: Removing Nodes'
 categories:
   - Dot Net
 tags:

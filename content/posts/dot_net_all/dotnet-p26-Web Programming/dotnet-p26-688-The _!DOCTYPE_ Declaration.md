@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '688: The <!DOCTYPE> Declaration'
-description: 'இங்கு நாம் 688: The <!DOCTYPE> Declaration பற்றி அறிவோம்'
+description: 'In this post we will see about - 688: The <!DOCTYPE> Declaration'
 categories:
   - Dot Net
 tags:

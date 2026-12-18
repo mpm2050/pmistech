@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '850: CatalogZone Control'
-description: 'இங்கு நாம் 850: CatalogZone Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 850: CatalogZone Control'
 categories:
   - Dot Net
 tags:

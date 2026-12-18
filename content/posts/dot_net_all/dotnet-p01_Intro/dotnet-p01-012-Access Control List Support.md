@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '012: Access Control List Support'
-description: 'இங்கு நாம் 012: Access Control List Support பற்றி அறிவோம்'
+description: 'In this post we will see about - 012: Access Control List Support'
 categories:
   - Dot Net
 tags:

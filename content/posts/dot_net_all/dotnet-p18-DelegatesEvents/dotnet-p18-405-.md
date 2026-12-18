@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '405: '
-description: 'இங்கு நாம் 405:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 405: '
 categories:
   - Dot Net
 tags:

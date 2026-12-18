@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '342: Value Types'
-description: 'இங்கு நாம் 342: Value Types பற்றி அறிவோம்'
+description: 'In this post we will see about - 342: Value Types'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '839: Introduction to Login Controls'
-description: 'இங்கு நாம் 839: Introduction to Login Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 839: Introduction to Login Controls'
 categories:
   - Dot Net
 tags:

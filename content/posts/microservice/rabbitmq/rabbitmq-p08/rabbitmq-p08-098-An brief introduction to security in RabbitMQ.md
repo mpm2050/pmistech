@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '098: An brief introduction to security in RabbitMQ'
-description: 'இங்கு நாம் 098: An brief introduction to security in RabbitMQ பற்றி அறிவோம்'
+description: 'In this post we will see about - 098: An brief introduction to security in RabbitMQ'
 categories:
   - Message Broker
   - RabbitMQ

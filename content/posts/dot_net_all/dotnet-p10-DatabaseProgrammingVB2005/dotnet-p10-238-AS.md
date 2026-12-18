@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '238: AS'
-description: 'இங்கு நாம் 238: AS பற்றி அறிவோம்'
+description: 'In this post we will see about - 238: AS'
 categories:
   - Dot Net
 tags:

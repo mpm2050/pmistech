@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '292: Installing SQL Server 2005 Compact Edition Developer SDK'
-description: 'இங்கு நாம் 292: Installing SQL Server 2005 Compact Edition Developer SDK பற்றி அறிவோம்'
+description: 'In this post we will see about - 292: Installing SQL Server 2005 Compact Edition Developer SDK'
 categories:
   - Dot Net
 tags:

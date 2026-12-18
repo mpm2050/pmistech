@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '613: Calculation of Permission Grant'
-description: 'இங்கு நாம் 613: Calculation of Permission Grant பற்றி அறிவோம்'
+description: 'In this post we will see about - 613: Calculation of Permission Grant'
 categories:
   - Dot Net
 tags:

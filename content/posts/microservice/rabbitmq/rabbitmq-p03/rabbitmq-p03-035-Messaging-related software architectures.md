@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '035: Messaging-related software architectures'
-description: 'இங்கு நாம் 035: Messaging-related software architectures பற்றி அறிவோம்'
+description: 'In this post we will see about - 035: Messaging-related software architectures'
 categories:
   - Message Broker
   - RabbitMQ

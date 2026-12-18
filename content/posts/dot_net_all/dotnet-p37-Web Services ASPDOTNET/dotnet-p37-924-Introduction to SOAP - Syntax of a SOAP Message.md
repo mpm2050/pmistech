@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '924: Introduction to SOAP - Syntax of a SOAP Message'
-description: 'இங்கு நாம் 924: Introduction to SOAP - Syntax of a SOAP Message பற்றி அறிவோம்'
+description: 'In this post we will see about - 924: Introduction to SOAP - Syntax of a SOAP Message'
 categories:
   - Dot Net
 tags:

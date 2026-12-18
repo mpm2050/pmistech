@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '152: The TextBox Control'
-description: 'இங்கு நாம் 152: The TextBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 152: The TextBox Control'
 categories:
   - Dot Net
 tags:

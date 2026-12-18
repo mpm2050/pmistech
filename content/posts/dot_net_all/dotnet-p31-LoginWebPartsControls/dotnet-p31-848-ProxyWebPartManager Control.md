@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '848: ProxyWebPartManager Control'
-description: 'இங்கு நாம் 848: ProxyWebPartManager Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 848: ProxyWebPartManager Control'
 categories:
   - Dot Net
 tags:

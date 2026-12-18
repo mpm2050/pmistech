@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '123: Adding/Removing Min/Max Buttons and Setting the Form Border'
-description: 'இங்கு நாம் 123: Adding/Removing Min/Max Buttons and Setting the Form Border பற்றி அறிவோம்'
+description: 'In this post we will see about - 123: Adding/Removing Min/Max Buttons and Setting the Form Border'
 categories:
   - Dot Net
 tags:

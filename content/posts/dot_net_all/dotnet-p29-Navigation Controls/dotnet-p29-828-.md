@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '828: '
-description: 'இங்கு நாம் 828:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 828: '
 categories:
   - Dot Net
 tags:

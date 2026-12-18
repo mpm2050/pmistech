@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '947: Exercise'
-description: 'இங்கு நாம் 947: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 947: Exercise'
 categories:
   - Dot Net
 tags:

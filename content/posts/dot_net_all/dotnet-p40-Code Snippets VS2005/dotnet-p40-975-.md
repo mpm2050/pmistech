@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 40 Code Snippets in Visual Studio 2005
 subtitle: '975: '
-description: 'இங்கு நாம் 975:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 975: '
 categories:
   - Dot Net
 tags:

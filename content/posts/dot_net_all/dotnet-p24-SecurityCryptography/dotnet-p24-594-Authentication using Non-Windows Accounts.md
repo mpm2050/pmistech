@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '594: Authentication using Non-Windows Accounts'
-description: 'இங்கு நாம் 594: Authentication using Non-Windows Accounts பற்றி அறிவோம்'
+description: 'In this post we will see about - 594: Authentication using Non-Windows Accounts'
 categories:
   - Dot Net
 tags:

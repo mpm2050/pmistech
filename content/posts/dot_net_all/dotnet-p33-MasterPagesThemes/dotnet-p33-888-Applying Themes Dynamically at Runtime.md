@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 33 Master Pages and Themes in ASP Dot Net 2 0
 subtitle: '888: Applying Themes Dynamically at Runtime'
-description: 'இங்கு நாம் 888: Applying Themes Dynamically at Runtime பற்றி அறிவோம்'
+description: 'In this post we will see about - 888: Applying Themes Dynamically at Runtime'
 categories:
   - Dot Net
 tags:

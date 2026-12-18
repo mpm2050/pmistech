@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 33 Master Pages and Themes in ASP Dot Net 2 0
 subtitle: '889: Exercise'
-description: 'இங்கு நாம் 889: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 889: Exercise'
 categories:
   - Dot Net
 tags:

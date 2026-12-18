@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '599: Authentication using Login Control'
-description: 'இங்கு நாம் 599: Authentication using Login Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 599: Authentication using Login Control'
 categories:
   - Dot Net
 tags:

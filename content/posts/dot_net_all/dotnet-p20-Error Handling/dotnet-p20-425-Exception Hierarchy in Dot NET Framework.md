@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '425: Exception Hierarchy in Dot NET Framework'
-description: 'இங்கு நாம் 425: Exception Hierarchy in Dot NET Framework பற்றி அறிவோம்'
+description: 'In this post we will see about - 425: Exception Hierarchy in Dot NET Framework'
 categories:
   - Dot Net
 tags:

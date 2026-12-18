@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '403: Multiple Event Handlers'
-description: 'இங்கு நாம் 403: Multiple Event Handlers பற்றி அறிவோம்'
+description: 'In this post we will see about - 403: Multiple Event Handlers'
 categories:
   - Dot Net
 tags:

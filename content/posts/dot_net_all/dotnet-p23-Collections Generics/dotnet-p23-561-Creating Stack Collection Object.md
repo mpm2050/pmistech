@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '561: Creating Stack Collection Object'
-description: 'இங்கு நாம் 561: Creating Stack Collection Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 561: Creating Stack Collection Object'
 categories:
   - Dot Net
 tags:

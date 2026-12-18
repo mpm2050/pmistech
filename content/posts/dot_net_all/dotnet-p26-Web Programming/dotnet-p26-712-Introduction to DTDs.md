@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '712: Introduction to DTDs'
-description: 'இங்கு நாம் 712: Introduction to DTDs பற்றி அறிவோம்'
+description: 'In this post we will see about - 712: Introduction to DTDs'
 categories:
   - Dot Net
 tags:

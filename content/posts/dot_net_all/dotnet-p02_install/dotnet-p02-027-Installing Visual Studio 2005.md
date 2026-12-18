@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 02 Installing Visual Studio 2005
 subtitle: '027: Installing Visual Studio 2005'
-description: 'இங்கு நாம் 027: Installing Visual Studio 2005 பற்றி அறிவோம்'
+description: 'In this post we will see about - 027: Installing Visual Studio 2005'
 categories:
   - Dot Net
 tags:

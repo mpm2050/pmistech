@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '085: Data Types'
-description: 'இங்கு நாம் 085: Data Types பற்றி அறிவோம்'
+description: 'In this post we will see about - 085: Data Types'
 categories:
   - Dot Net
 tags:

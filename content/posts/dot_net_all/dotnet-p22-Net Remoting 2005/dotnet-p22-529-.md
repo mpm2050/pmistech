@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '529: '
-description: 'இங்கு நாம் 529:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 529: '
 categories:
   - Dot Net
 tags:

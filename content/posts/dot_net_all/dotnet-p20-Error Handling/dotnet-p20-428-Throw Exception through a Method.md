@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '428: Throw Exception through a Method'
-description: 'இங்கு நாம் 428: Throw Exception through a Method பற்றி அறிவோம்'
+description: 'In this post we will see about - 428: Throw Exception through a Method'
 categories:
   - Dot Net
 tags:

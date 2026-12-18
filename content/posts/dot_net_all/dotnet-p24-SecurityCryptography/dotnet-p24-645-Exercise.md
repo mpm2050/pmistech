@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '645: Exercise'
-description: 'இங்கு நாம் 645: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 645: Exercise'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 39 Building AJAX Applications in ASP Dot Net 2 0
 subtitle: '960: AlwaysVisibleControl Control'
-description: 'இங்கு நாம் 960: AlwaysVisibleControl Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 960: AlwaysVisibleControl Control'
 categories:
   - Dot Net
 tags:

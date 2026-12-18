@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '114: Creating Properties'
-description: 'இங்கு நாம் 114: Creating Properties பற்றி அறிவோம்'
+description: 'In this post we will see about - 114: Creating Properties'
 categories:
   - Dot Net
 tags:

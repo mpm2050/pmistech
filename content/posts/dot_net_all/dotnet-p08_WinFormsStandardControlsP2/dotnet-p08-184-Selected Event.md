@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '184: Selected Event'
-description: 'இங்கு நாம் 184: Selected Event பற்றி அறிவோம்'
+description: 'In this post we will see about - 184: Selected Event'
 categories:
   - Dot Net
 tags:

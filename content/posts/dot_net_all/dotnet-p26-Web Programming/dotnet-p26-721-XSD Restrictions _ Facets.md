@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '721: XSD Restrictions / Facets'
-description: 'இங்கு நாம் 721: XSD Restrictions / Facets பற்றி அறிவோம்'
+description: 'In this post we will see about - 721: XSD Restrictions / Facets'
 categories:
   - Dot Net
 tags:

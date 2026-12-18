@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '528: Exercise'
-description: 'இங்கு நாம் 528: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 528: Exercise'
 categories:
   - Dot Net
 tags:

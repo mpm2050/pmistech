@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '368: Abstraction'
-description: 'இங்கு நாம் 368: Abstraction பற்றி அறிவோம்'
+description: 'In this post we will see about - 368: Abstraction'
 categories:
   - Dot Net
 tags:

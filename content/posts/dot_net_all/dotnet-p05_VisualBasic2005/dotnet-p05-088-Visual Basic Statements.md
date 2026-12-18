@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '088: Visual Basic Statements'
-description: 'இங்கு நாம் 088: Visual Basic Statements பற்றி அறிவோம்'
+description: 'In this post we will see about - 088: Visual Basic Statements'
 categories:
   - Dot Net
 tags:

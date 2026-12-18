@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '944: ASP Dot Net Web Site Administration Tool - Using Security Tab'
-description: 'இங்கு நாம் 944: ASP Dot Net Web Site Administration Tool - Using Security Tab பற்றி அறிவோம்'
+description: 'In this post we will see about - 944: ASP Dot Net Web Site Administration Tool - Using Security Tab'
 categories:
   - Dot Net
 tags:

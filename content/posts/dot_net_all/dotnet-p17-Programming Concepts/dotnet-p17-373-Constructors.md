@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '373: Constructors'
-description: 'இங்கு நாம் 373: Constructors பற்றி அறிவோம்'
+description: 'In this post we will see about - 373: Constructors'
 categories:
   - Dot Net
 tags:

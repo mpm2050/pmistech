@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '134: Showing and Hiding Controls and Forms'
-description: 'இங்கு நாம் 134: Showing and Hiding Controls and Forms பற்றி அறிவோம்'
+description: 'In this post we will see about - 134: Showing and Hiding Controls and Forms'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 02 Installing Visual Studio 2005
 subtitle: '031: Summary'
-description: 'இங்கு நாம் 031: Summary பற்றி அறிவோம்'
+description: 'In this post we will see about - 031: Summary'
 categories:
   - Dot Net
 tags:

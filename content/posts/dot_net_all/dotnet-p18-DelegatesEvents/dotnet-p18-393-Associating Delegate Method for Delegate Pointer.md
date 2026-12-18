@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '393: Associating Delegate Method for Delegate Pointer'
-description: 'இங்கு நாம் 393: Associating Delegate Method for Delegate Pointer பற்றி அறிவோம்'
+description: 'In this post we will see about - 393: Associating Delegate Method for Delegate Pointer'
 categories:
   - Dot Net
 tags:

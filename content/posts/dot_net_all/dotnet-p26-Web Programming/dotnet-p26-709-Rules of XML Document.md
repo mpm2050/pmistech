@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '709: Rules of XML Document'
-description: 'இங்கு நாம் 709: Rules of XML Document பற்றி அறிவோம்'
+description: 'In this post we will see about - 709: Rules of XML Document'
 categories:
   - Dot Net
 tags:

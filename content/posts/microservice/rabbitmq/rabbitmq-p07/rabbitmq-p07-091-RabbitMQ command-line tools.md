@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Monitoring
 subtitle: '091: RabbitMQ command-line tools'
-description: 'இங்கு நாம் 091: RabbitMQ command-line tools பற்றி அறிவோம்'
+description: 'In this post we will see about - 091: RabbitMQ command-line tools'
 categories:
   - Message Broker
   - RabbitMQ

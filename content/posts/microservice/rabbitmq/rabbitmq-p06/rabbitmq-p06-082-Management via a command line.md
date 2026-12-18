@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '082: Management via a command line'
-description: 'இங்கு நாம் 082: Management via a command line பற்றி அறிவோம்'
+description: 'In this post we will see about - 082: Management via a command line'
 categories:
   - Message Broker
   - RabbitMQ

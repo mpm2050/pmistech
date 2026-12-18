@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 04 Solutions and Projects in Visual Studio 2005
 subtitle: '076: Miscellaneous Files'
-description: 'இங்கு நாம் 076: Miscellaneous Files பற்றி அறிவோம்'
+description: 'In this post we will see about - 076: Miscellaneous Files'
 categories:
   - Dot Net
 tags:

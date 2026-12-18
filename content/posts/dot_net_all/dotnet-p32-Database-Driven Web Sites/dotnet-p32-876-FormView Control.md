@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '876: FormView Control'
-description: 'இங்கு நாம் 876: FormView Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 876: FormView Control'
 categories:
   - Dot Net
 tags:

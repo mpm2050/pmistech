@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '492: Synchronous and Asynchronous Calls'
-description: 'இங்கு நாம் 492: Synchronous and Asynchronous Calls பற்றி அறிவோம்'
+description: 'In this post we will see about - 492: Synchronous and Asynchronous Calls'
 categories:
   - Dot Net
 tags:

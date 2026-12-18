@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '538: Using Generic List Class'
-description: 'இங்கு நாம் 538: Using Generic List Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 538: Using Generic List Class'
 categories:
   - Dot Net
 tags:

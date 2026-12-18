@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '626: Public-Key Encryption (Asymmetric Algorithms)'
-description: 'இங்கு நாம் 626: Public-Key Encryption (Asymmetric Algorithms) பற்றி அறிவோம்'
+description: 'In this post we will see about - 626: Public-Key Encryption (Asymmetric Algorithms)'
 categories:
   - Dot Net
 tags:

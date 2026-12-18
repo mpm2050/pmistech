@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 02 Installing Visual Studio 2005
 subtitle: '028: Upgrading from Previous Releases'
-description: 'இங்கு நாம் 028: Upgrading from Previous Releases பற்றி அறிவோம்'
+description: 'In this post we will see about - 028: Upgrading from Previous Releases'
 categories:
   - Dot Net
 tags:

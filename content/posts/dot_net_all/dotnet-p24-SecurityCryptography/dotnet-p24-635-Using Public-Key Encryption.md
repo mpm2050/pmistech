@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '635: Using Public-Key Encryption'
-description: 'இங்கு நாம் 635: Using Public-Key Encryption பற்றி அறிவோம்'
+description: 'In this post we will see about - 635: Using Public-Key Encryption'
 categories:
   - Dot Net
 tags:

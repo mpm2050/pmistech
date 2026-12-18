@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '509: Registering Objects'
-description: 'இங்கு நாம் 509: Registering Objects பற்றி அறிவோம்'
+description: 'In this post we will see about - 509: Registering Objects'
 categories:
   - Dot Net
 tags:

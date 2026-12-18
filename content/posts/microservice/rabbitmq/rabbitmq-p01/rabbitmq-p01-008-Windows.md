@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '008: Windows'
-description: 'இங்கு நாம் 008: Windows பற்றி அறிவோம்'
+description: 'In this post we will see about - 008: Windows'
 categories:
   - Message Broker
   - RabbitMQ

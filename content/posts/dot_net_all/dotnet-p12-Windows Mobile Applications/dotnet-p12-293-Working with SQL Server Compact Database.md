@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '293: Working with SQL Server Compact Database'
-description: 'இங்கு நாம் 293: Working with SQL Server Compact Database பற்றி அறிவோம்'
+description: 'In this post we will see about - 293: Working with SQL Server Compact Database'
 categories:
   - Dot Net
 tags:

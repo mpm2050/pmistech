@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '675: Configuring Assembly Lookup'
-description: 'இங்கு நாம் 675: Configuring Assembly Lookup பற்றி அறிவோம்'
+description: 'In this post we will see about - 675: Configuring Assembly Lookup'
 categories:
   - Dot Net
 tags:

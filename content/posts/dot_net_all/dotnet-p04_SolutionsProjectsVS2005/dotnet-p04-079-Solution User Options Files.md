@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 04 Solutions and Projects in Visual Studio 2005
 subtitle: '079: Solution User Options Files'
-description: 'இங்கு நாம் 079: Solution User Options Files பற்றி அறிவோம்'
+description: 'In this post we will see about - 079: Solution User Options Files'
 categories:
   - Dot Net
 tags:

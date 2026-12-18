@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '434: '
-description: 'இங்கு நாம் 434:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 434: '
 categories:
   - Dot Net
 tags:

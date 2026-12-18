@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '106: Authentication and authorization'
-description: 'இங்கு நாம் 106: Authentication and authorization பற்றி அறிவோம்'
+description: 'In this post we will see about - 106: Authentication and authorization'
 categories:
   - Message Broker
   - RabbitMQ

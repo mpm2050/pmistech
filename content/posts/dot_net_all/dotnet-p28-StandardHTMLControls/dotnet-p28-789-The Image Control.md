@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '789: The Image Control'
-description: 'இங்கு நாம் 789: The Image Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 789: The Image Control'
 categories:
   - Dot Net
 tags:

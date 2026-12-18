@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '378: Static Constructors'
-description: 'இங்கு நாம் 378: Static Constructors பற்றி அறிவோம்'
+description: 'In this post we will see about - 378: Static Constructors'
 categories:
   - Dot Net
 tags:

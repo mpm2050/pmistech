@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '686: How Tags and Attributes Work'
-description: 'இங்கு நாம் 686: How Tags and Attributes Work பற்றி அறிவோம்'
+description: 'In this post we will see about - 686: How Tags and Attributes Work'
 categories:
   - Dot Net
 tags:

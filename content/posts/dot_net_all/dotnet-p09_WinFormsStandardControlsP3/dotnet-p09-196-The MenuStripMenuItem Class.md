@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '196: The MenuStripMenuItem Class'
-description: 'இங்கு நாம் 196: The MenuStripMenuItem Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 196: The MenuStripMenuItem Class'
 categories:
   - Dot Net
 tags:

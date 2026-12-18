@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '032: Heterogeneous integration'
-description: 'இங்கு நாம் 032: Heterogeneous integration பற்றி அறிவோம்'
+description: 'In this post we will see about - 032: Heterogeneous integration'
 categories:
   - Message Broker
   - RabbitMQ

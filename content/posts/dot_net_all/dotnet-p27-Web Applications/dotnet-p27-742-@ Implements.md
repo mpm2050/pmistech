@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '742: @ Implements'
-description: 'இங்கு நாம் 742: @ Implements பற்றி அறிவோம்'
+description: 'In this post we will see about - 742: @ Implements'
 categories:
   - Dot Net
 tags:

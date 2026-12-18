@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 04 Solutions and Projects in Visual Studio 2005
 subtitle: '078: Solution File Formats'
-description: 'இங்கு நாம் 078: Solution File Formats பற்றி அறிவோம்'
+description: 'In this post we will see about - 078: Solution File Formats'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '471: Putting File and Directory Classes to Work'
-description: 'இங்கு நாம் 471: Putting File and Directory Classes to Work பற்றி அறிவோம்'
+description: 'In this post we will see about - 471: Putting File and Directory Classes to Work'
 categories:
   - Dot Net
 tags:

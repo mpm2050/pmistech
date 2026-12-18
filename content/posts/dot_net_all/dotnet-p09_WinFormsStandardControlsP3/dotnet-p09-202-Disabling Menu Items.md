@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '202: Disabling Menu Items'
-description: 'இங்கு நாம் 202: Disabling Menu Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 202: Disabling Menu Items'
 categories:
   - Dot Net
 tags:

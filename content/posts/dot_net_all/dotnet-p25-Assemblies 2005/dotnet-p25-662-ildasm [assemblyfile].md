@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '662: ildasm [assemblyfile]'
-description: 'இங்கு நாம் 662: ildasm [assemblyfile] பற்றி அறிவோம்'
+description: 'In this post we will see about - 662: ildasm [assemblyfile]'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '600: Understanding Role-Based Security'
-description: 'இங்கு நாம் 600: Understanding Role-Based Security பற்றி அறிவோம்'
+description: 'In this post we will see about - 600: Understanding Role-Based Security'
 categories:
   - Dot Net
 tags:

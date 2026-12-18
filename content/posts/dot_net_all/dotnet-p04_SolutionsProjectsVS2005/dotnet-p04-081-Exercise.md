@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 04 Solutions and Projects in Visual Studio 2005
 subtitle: '081: Exercise'
-description: 'இங்கு நாம் 081: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 081: Exercise'
 categories:
   - Dot Net
 tags:

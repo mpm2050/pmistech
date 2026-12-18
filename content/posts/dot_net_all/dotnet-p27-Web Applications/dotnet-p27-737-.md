@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '737: '
-description: 'இங்கு நாம் 737:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 737: '
 categories:
   - Dot Net
 tags:

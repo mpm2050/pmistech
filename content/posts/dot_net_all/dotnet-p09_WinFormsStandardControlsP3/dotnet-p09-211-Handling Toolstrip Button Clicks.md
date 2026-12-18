@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '211: Handling Toolstrip Button Clicks'
-description: 'இங்கு நாம் 211: Handling Toolstrip Button Clicks பற்றி அறிவோம்'
+description: 'In this post we will see about - 211: Handling Toolstrip Button Clicks'
 categories:
   - Dot Net
 tags:

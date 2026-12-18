@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '870: Introduction to Data Source Controls - AccessDataSource Control'
-description: 'இங்கு நாம் 870: Introduction to Data Source Controls - AccessDataSource Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 870: Introduction to Data Source Controls - AccessDataSource Control'
 categories:
   - Dot Net
 tags:

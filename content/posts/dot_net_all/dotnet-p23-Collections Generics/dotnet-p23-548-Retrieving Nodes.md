@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '548: Retrieving Nodes'
-description: 'இங்கு நாம் 548: Retrieving Nodes பற்றி அறிவோம்'
+description: 'In this post we will see about - 548: Retrieving Nodes'
 categories:
   - Dot Net
 tags:

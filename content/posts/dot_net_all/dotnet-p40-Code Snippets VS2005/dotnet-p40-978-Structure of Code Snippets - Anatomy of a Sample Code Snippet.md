@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 40 Code Snippets in Visual Studio 2005
 subtitle: '978: Structure of Code Snippets - Anatomy of a Sample Code Snippet'
-description: 'இங்கு நாம் 978: Structure of Code Snippets - Anatomy of a Sample Code Snippet பற்றி அறிவோம்'
+description: 'In this post we will see about - 978: Structure of Code Snippets - Anatomy of a Sample Code Snippet'
 categories:
   - Dot Net
 tags:

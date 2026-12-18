@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 34 Provider Model
 subtitle: '892: Profiles'
-description: 'இங்கு நாம் 892: Profiles பற்றி அறிவோம்'
+description: 'In this post we will see about - 892: Profiles'
 categories:
   - Dot Net
 tags:

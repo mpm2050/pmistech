@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Plugins and Plugin Development
 subtitle: '073: Variables and expressions'
-description: 'இங்கு நாம் 073: Variables and expressions பற்றி அறிவோம்'
+description: 'In this post we will see about - 073: Variables and expressions'
 categories:
   - Message Broker
   - RabbitMQ

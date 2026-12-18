@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '146: Handling Keyboard Events'
-description: 'இங்கு நாம் 146: Handling Keyboard Events பற்றி அறிவோம்'
+description: 'In this post we will see about - 146: Handling Keyboard Events'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '052: Exchange types'
-description: 'இங்கு நாம் 052: Exchange types பற்றி அறிவோம்'
+description: 'In this post we will see about - 052: Exchange types'
 categories:
   - Message Broker
   - RabbitMQ

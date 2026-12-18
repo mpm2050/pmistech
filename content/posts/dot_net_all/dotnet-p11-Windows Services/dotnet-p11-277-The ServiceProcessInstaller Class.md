@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 11 Writing Windows Services
 subtitle: '277: The ServiceProcessInstaller Class'
-description: 'இங்கு நாம் 277: The ServiceProcessInstaller Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 277: The ServiceProcessInstaller Class'
 categories:
   - Dot Net
 tags:

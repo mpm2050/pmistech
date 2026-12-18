@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '439: 2D Vector Graphics'
-description: 'இங்கு நாம் 439: 2D Vector Graphics பற்றி அறிவோம்'
+description: 'In this post we will see about - 439: 2D Vector Graphics'
 categories:
   - Dot Net
 tags:

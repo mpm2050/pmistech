@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '525: CAO Host/Client'
-description: 'இங்கு நாம் 525: CAO Host/Client பற்றி அறிவோம்'
+description: 'In this post we will see about - 525: CAO Host/Client'
 categories:
   - Dot Net
 tags:

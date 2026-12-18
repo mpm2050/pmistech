@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '125: Working with Multiple Forms'
-description: 'இங்கு நாம் 125: Working with Multiple Forms பற்றி அறிவோம்'
+description: 'In this post we will see about - 125: Working with Multiple Forms'
 categories:
   - Dot Net
 tags:

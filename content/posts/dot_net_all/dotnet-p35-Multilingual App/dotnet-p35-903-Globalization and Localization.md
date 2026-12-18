@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 35 Developing Multilingual Applications
 subtitle: '903: Globalization and Localization'
-description: 'இங்கு நாம் 903: Globalization and Localization பற்றி அறிவோம்'
+description: 'In this post we will see about - 903: Globalization and Localization'
 categories:
   - Dot Net
 tags:

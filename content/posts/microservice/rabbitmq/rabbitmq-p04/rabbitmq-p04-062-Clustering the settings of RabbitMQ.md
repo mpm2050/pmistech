@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '062: Clustering the settings of RabbitMQ'
-description: 'இங்கு நாம் 062: Clustering the settings of RabbitMQ பற்றி அறிவோம்'
+description: 'In this post we will see about - 062: Clustering the settings of RabbitMQ'
 categories:
   - Message Broker
   - RabbitMQ

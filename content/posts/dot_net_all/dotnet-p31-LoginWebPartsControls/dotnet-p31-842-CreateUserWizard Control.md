@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '842: CreateUserWizard Control'
-description: 'இங்கு நாம் 842: CreateUserWizard Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 842: CreateUserWizard Control'
 categories:
   - Dot Net
 tags:

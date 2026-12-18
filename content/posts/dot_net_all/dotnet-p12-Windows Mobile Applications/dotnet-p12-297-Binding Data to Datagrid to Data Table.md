@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '297: Binding Data to Datagrid to Data Table'
-description: 'இங்கு நாம் 297: Binding Data to Datagrid to Data Table பற்றி அறிவோம்'
+description: 'In this post we will see about - 297: Binding Data to Datagrid to Data Table'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '045: Additional Windows - Code Designer Window'
-description: 'இங்கு நாம் 045: Additional Windows - Code Designer Window பற்றி அறிவோம்'
+description: 'In this post we will see about - 045: Additional Windows - Code Designer Window'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '623: Understanding Sandboxing'
-description: 'இங்கு நாம் 623: Understanding Sandboxing பற்றி அறிவோம்'
+description: 'In this post we will see about - 623: Understanding Sandboxing'
 categories:
   - Dot Net
 tags:

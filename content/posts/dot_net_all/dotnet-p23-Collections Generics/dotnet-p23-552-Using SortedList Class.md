@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '552: Using SortedList Class'
-description: 'இங்கு நாம் 552: Using SortedList Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 552: Using SortedList Class'
 categories:
   - Dot Net
 tags:

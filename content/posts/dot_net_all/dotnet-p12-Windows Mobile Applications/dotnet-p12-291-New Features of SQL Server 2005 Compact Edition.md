@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '291: New Features of SQL Server 2005 Compact Edition'
-description: 'இங்கு நாம் 291: New Features of SQL Server 2005 Compact Edition பற்றி அறிவோம்'
+description: 'In this post we will see about - 291: New Features of SQL Server 2005 Compact Edition'
 categories:
   - Dot Net
 tags:

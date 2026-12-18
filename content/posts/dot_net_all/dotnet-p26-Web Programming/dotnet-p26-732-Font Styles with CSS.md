@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '732: Font Styles with CSS'
-description: 'இங்கு நாம் 732: Font Styles with CSS பற்றி அறிவோம்'
+description: 'In this post we will see about - 732: Font Styles with CSS'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 04 Solutions and Projects in Visual Studio 2005
 subtitle: '077: Creating Solutions and Projects'
-description: 'இங்கு நாம் 077: Creating Solutions and Projects பற்றி அறிவோம்'
+description: 'In this post we will see about - 077: Creating Solutions and Projects'
 categories:
   - Dot Net
 tags:

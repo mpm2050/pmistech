@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '703: Data Types in VBScript'
-description: 'இங்கு நாம் 703: Data Types in VBScript பற்றி அறிவோம்'
+description: 'In this post we will see about - 703: Data Types in VBScript'
 categories:
   - Dot Net
 tags:

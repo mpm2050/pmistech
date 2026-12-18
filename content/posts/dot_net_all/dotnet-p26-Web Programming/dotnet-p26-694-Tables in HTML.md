@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '694: Tables in HTML'
-description: 'இங்கு நாம் 694: Tables in HTML பற்றி அறிவோம்'
+description: 'In this post we will see about - 694: Tables in HTML'
 categories:
   - Dot Net
 tags:

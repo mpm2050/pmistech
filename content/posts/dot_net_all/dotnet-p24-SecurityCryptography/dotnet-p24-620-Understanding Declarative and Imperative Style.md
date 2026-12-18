@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '620: Understanding Declarative and Imperative Style'
-description: 'இங்கு நாம் 620: Understanding Declarative and Imperative Style பற்றி அறிவோம்'
+description: 'In this post we will see about - 620: Understanding Declarative and Imperative Style'
 categories:
   - Dot Net
 tags:

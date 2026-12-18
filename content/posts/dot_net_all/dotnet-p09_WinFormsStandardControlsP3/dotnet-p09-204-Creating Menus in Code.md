@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '204: Creating Menus in Code'
-description: 'இங்கு நாம் 204: Creating Menus in Code பற்றி அறிவோம்'
+description: 'In this post we will see about - 204: Creating Menus in Code'
 categories:
   - Dot Net
 tags:

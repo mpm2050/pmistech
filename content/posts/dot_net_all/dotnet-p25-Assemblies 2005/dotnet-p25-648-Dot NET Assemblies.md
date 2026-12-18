@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '648: Dot NET Assemblies'
-description: 'இங்கு நாம் 648: Dot NET Assemblies பற்றி அறிவோம்'
+description: 'In this post we will see about - 648: Dot NET Assemblies'
 categories:
   - Dot Net
 tags:

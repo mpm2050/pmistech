@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '845: Introduction to Web Parts in ASP Dot Net 2 0'
-description: 'இங்கு நாம் 845: Introduction to Web Parts in ASP Dot Net 2 0 பற்றி அறிவோம்'
+description: 'In this post we will see about - 845: Introduction to Web Parts in ASP Dot Net 2 0'
 categories:
   - Dot Net
 tags:

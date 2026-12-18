@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '720: XSD Attributes'
-description: 'இங்கு நாம் 720: XSD Attributes பற்றி அறிவோம்'
+description: 'In this post we will see about - 720: XSD Attributes'
 categories:
   - Dot Net
 tags:

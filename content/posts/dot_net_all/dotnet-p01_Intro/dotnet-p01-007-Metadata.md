@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '007: Metadata'
-description: 'இங்கு நாம் 007: Metadata பற்றி அறிவோம்'
+description: 'In this post we will see about - 007: Metadata'
 categories:
   - Dot Net
 tags:

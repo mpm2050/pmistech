@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 12 Developing Windows Mobile Applications
 subtitle: '285: '
-description: 'இங்கு நாம் 285:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 285: '
 categories:
   - Dot Net
 tags:

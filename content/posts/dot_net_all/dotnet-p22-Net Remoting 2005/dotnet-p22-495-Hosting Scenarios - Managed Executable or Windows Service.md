@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '495: Hosting Scenarios - Managed Executable or Windows Service'
-description: 'இங்கு நாம் 495: Hosting Scenarios - Managed Executable or Windows Service பற்றி அறிவோம்'
+description: 'In this post we will see about - 495: Hosting Scenarios - Managed Executable or Windows Service'
 categories:
   - Dot Net
 tags:

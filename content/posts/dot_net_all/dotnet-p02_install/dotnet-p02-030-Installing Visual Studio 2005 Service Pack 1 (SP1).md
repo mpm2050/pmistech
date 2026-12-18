@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 02 Installing Visual Studio 2005
 subtitle: '030: Installing Visual Studio 2005 Service Pack 1 (SP1)'
-description: 'இங்கு நாம் 030: Installing Visual Studio 2005 Service Pack 1 (SP1) பற்றி அறிவோம்'
+description: 'In this post we will see about - 030: Installing Visual Studio 2005 Service Pack 1 (SP1)'
 categories:
   - Dot Net
 tags:

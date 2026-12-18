@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '475: Print Dialogs'
-description: 'இங்கு நாம் 475: Print Dialogs பற்றி அறிவோம்'
+description: 'In this post we will see about - 475: Print Dialogs'
 categories:
   - Dot Net
 tags:

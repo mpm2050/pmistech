@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '637: RSACryptoServiceProvider Class'
-description: 'இங்கு நாம் 637: RSACryptoServiceProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 637: RSACryptoServiceProvider Class'
 categories:
   - Dot Net
 tags:

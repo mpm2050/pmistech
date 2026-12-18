@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '155: The ListBox Control'
-description: 'இங்கு நாம் 155: The ListBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 155: The ListBox Control'
 categories:
   - Dot Net
 tags:

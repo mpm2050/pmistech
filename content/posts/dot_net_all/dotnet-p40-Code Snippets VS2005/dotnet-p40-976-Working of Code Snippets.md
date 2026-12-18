@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 40 Code Snippets in Visual Studio 2005
 subtitle: '976: Working of Code Snippets'
-description: 'இங்கு நாம் 976: Working of Code Snippets பற்றி அறிவோம்'
+description: 'In this post we will see about - 976: Working of Code Snippets'
 categories:
   - Dot Net
 tags:

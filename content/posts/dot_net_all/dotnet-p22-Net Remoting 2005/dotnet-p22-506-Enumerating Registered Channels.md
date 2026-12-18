@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '506: Enumerating Registered Channels'
-description: 'இங்கு நாம் 506: Enumerating Registered Channels பற்றி அறிவோம்'
+description: 'In this post we will see about - 506: Enumerating Registered Channels'
 categories:
   - Dot Net
 tags:

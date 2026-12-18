@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '533: What Collection Classes Lack'
-description: 'இங்கு நாம் 533: What Collection Classes Lack பற்றி அறிவோம்'
+description: 'In this post we will see about - 533: What Collection Classes Lack'
 categories:
   - Dot Net
 tags:

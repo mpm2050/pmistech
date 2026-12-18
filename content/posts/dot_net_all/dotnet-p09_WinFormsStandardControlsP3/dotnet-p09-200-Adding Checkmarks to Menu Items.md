@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '200: Adding Checkmarks to Menu Items'
-description: 'இங்கு நாம் 200: Adding Checkmarks to Menu Items பற்றி அறிவோம்'
+description: 'In this post we will see about - 200: Adding Checkmarks to Menu Items'
 categories:
   - Dot Net
 tags:

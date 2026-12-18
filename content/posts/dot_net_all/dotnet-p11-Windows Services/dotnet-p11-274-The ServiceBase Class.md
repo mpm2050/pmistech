@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 11 Writing Windows Services
 subtitle: '274: The ServiceBase Class'
-description: 'இங்கு நாம் 274: The ServiceBase Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 274: The ServiceBase Class'
 categories:
   - Dot Net
 tags:

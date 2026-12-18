@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 36 Caching in ASP Dot Net 2 0
 subtitle: '911: The Shared Attribute'
-description: 'இங்கு நாம் 911: The Shared Attribute பற்றி அறிவோம்'
+description: 'In this post we will see about - 911: The Shared Attribute'
 categories:
   - Dot Net
 tags:

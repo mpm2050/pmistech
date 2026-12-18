@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '618: Modifying Stack Walk'
-description: 'இங்கு நாம் 618: Modifying Stack Walk பற்றி அறிவோம்'
+description: 'In this post we will see about - 618: Modifying Stack Walk'
 categories:
   - Dot Net
 tags:

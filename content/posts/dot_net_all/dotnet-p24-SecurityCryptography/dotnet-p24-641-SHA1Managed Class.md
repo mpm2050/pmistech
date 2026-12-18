@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '641: SHA1Managed Class'
-description: 'இங்கு நாம் 641: SHA1Managed Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 641: SHA1Managed Class'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '715: DTD Entities'
-description: 'இங்கு நாம் 715: DTD Entities பற்றி அறிவோம்'
+description: 'In this post we will see about - 715: DTD Entities'
 categories:
   - Dot Net
 tags:

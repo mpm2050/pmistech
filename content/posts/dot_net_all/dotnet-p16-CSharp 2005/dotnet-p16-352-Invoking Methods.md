@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '352: Invoking Methods'
-description: 'இங்கு நாம் 352: Invoking Methods பற்றி அறிவோம்'
+description: 'In this post we will see about - 352: Invoking Methods'
 categories:
   - Dot Net
 tags:

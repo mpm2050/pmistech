@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '018: Overall configuration of RabbitMQ'
-description: 'இங்கு நாம் 018: Overall configuration of RabbitMQ பற்றி அறிவோம்'
+description: 'In this post we will see about - 018: Overall configuration of RabbitMQ'
 categories:
   - Message Broker
   - RabbitMQ

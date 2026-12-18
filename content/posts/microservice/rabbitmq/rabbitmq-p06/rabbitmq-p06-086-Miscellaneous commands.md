@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '086: Miscellaneous commands'
-description: 'இங்கு நாம் 086: Miscellaneous commands பற்றி அறிவோம்'
+description: 'In this post we will see about - 086: Miscellaneous commands'
 categories:
   - Message Broker
   - RabbitMQ

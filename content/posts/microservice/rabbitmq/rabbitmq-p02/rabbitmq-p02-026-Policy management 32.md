@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '026: Policy management 32'
-description: 'இங்கு நாம் 026: Policy management 32 பற்றி அறிவோம்'
+description: 'In this post we will see about - 026: Policy management 32'
 categories:
   - Message Broker
   - RabbitMQ

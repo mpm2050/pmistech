@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '148: '
-description: 'இங்கு நாம் 148:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 148: '
 categories:
   - Dot Net
 tags:

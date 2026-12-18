@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '023: The configuration file'
-description: 'இங்கு நாம் 023: The configuration file பற்றி அறிவோம்'
+description: 'In this post we will see about - 023: The configuration file'
 categories:
   - Message Broker
   - RabbitMQ

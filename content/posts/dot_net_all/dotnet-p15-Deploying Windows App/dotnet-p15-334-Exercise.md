@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '334: Exercise'
-description: 'இங்கு நாம் 334: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 334: Exercise'
 categories:
   - Dot Net
 tags:

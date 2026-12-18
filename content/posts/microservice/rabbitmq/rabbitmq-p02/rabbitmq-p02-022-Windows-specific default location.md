@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '022: Windows-specific default location'
-description: 'இங்கு நாம் 022: Windows-specific default location பற்றி அறிவோம்'
+description: 'In this post we will see about - 022: Windows-specific default location'
 categories:
   - Message Broker
   - RabbitMQ

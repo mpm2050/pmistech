@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '357: Attributes'
-description: 'இங்கு நாம் 357: Attributes பற்றி அறிவோம்'
+description: 'In this post we will see about - 357: Attributes'
 categories:
   - Dot Net
 tags:

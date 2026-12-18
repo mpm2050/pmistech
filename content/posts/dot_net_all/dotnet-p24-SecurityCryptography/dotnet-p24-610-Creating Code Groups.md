@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '610: Creating Code Groups'
-description: 'இங்கு நாம் 610: Creating Code Groups பற்றி அறிவோம்'
+description: 'In this post we will see about - 610: Creating Code Groups'
 categories:
   - Dot Net
 tags:

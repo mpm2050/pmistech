@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '063: Load balancing for high availability of queues'
-description: 'இங்கு நாம் 063: Load balancing for high availability of queues பற்றி அறிவோம்'
+description: 'In this post we will see about - 063: Load balancing for high availability of queues'
 categories:
   - Message Broker
   - RabbitMQ

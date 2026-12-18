@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '050: Bookmark Window'
-description: 'இங்கு நாம் 050: Bookmark Window பற்றி அறிவோம்'
+description: 'In this post we will see about - 050: Bookmark Window'
 categories:
   - Dot Net
 tags:

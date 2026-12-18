@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '787: The CheckBox Control'
-description: 'இங்கு நாம் 787: The CheckBox Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 787: The CheckBox Control'
 categories:
   - Dot Net
 tags:

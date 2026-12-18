@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '587: Determining if Code is Verifiable Type Safe'
-description: 'இங்கு நாம் 587: Determining if Code is Verifiable Type Safe பற்றி அறிவோம்'
+description: 'In this post we will see about - 587: Determining if Code is Verifiable Type Safe'
 categories:
   - Dot Net
 tags:

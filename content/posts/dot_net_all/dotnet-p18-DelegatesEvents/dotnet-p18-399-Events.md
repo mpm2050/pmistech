@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 18 Delegates and Events
 subtitle: '399: Events'
-description: 'இங்கு நாம் 399: Events பற்றி அறிவோம்'
+description: 'In this post we will see about - 399: Events'
 categories:
   - Dot Net
 tags:

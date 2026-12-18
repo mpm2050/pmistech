@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Monitoring
 subtitle: '096: Summary'
-description: 'இங்கு நாம் 096: Summary பற்றி அறிவோம்'
+description: 'In this post we will see about - 096: Summary'
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '099: Vulnerabilities'
-description: 'இங்கு நாம் 099: Vulnerabilities பற்றி அறிவோம்'
+description: 'In this post we will see about - 099: Vulnerabilities'
 categories:
   - Message Broker
   - RabbitMQ

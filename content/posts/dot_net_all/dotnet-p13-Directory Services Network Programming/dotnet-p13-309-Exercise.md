@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 13 Directory Services and Network Programming
 subtitle: '309: Exercise'
-description: 'இங்கு நாம் 309: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 309: Exercise'
 categories:
   - Dot Net
 tags:

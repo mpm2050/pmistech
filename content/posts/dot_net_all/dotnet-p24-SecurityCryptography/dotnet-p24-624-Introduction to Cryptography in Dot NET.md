@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '624: Introduction to Cryptography in Dot NET'
-description: 'இங்கு நாம் 624: Introduction to Cryptography in Dot NET பற்றி அறிவோம்'
+description: 'In this post we will see about - 624: Introduction to Cryptography in Dot NET'
 categories:
   - Dot Net
 tags:

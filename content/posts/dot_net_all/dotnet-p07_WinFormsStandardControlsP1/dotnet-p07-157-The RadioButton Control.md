@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '157: The RadioButton Control'
-description: 'இங்கு நாம் 157: The RadioButton Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 157: The RadioButton Control'
 categories:
   - Dot Net
 tags:

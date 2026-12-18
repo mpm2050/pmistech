@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '132: Setting Properties at Design Time'
-description: 'இங்கு நாம் 132: Setting Properties at Design Time பற்றி அறிவோம்'
+description: 'In this post we will see about - 132: Setting Properties at Design Time'
 categories:
   - Dot Net
 tags:

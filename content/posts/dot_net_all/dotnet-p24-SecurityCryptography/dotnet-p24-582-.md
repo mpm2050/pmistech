@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '582: '
-description: 'இங்கு நாம் 582:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 582: '
 categories:
   - Dot Net
 tags:

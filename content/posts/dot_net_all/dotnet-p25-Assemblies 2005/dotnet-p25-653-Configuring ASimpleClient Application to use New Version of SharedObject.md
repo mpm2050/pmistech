@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 25 Dot NET Assemblies 2005
 subtitle: '653: Configuring ASimpleClient Application to use New Version of SharedObject'
-description: 'இங்கு நாம் 653: Configuring ASimpleClient Application to use New Version of SharedObject பற்றி அறிவோம்'
+description: 'In this post we will see about - 653: Configuring ASimpleClient Application to use New Version of SharedObject'
 categories:
   - Dot Net
 tags:

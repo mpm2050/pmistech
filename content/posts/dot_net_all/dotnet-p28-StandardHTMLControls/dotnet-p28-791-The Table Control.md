@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 28 Standard and HTML Controls
 subtitle: '791: The Table Control'
-description: 'இங்கு நாம் 791: The Table Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 791: The Table Control'
 categories:
   - Dot Net
 tags:

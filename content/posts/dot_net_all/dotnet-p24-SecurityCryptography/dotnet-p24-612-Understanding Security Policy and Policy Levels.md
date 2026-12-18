@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '612: Understanding Security Policy and Policy Levels'
-description: 'இங்கு நாம் 612: Understanding Security Policy and Policy Levels பற்றி அறிவோம்'
+description: 'In this post we will see about - 612: Understanding Security Policy and Policy Levels'
 categories:
   - Dot Net
 tags:

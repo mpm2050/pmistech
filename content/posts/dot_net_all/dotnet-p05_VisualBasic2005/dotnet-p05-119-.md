@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '119: '
-description: 'இங்கு நாம் 119:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 119: '
 categories:
   - Dot Net
 tags:

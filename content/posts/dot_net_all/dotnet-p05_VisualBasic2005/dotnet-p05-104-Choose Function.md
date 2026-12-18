@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 05 Introduction to Visual Basic 2005
 subtitle: '104: Choose Function'
-description: 'இங்கு நாம் 104: Choose Function பற்றி அறிவோம்'
+description: 'In this post we will see about - 104: Choose Function'
 categories:
   - Dot Net
 tags:

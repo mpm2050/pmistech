@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '355: The using Directive'
-description: 'இங்கு நாம் 355: The using Directive பற்றி அறிவோம்'
+description: 'In this post we will see about - 355: The using Directive'
 categories:
   - Dot Net
 tags:

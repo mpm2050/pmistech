@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '136: Adding and Removing Controls at Runtime'
-description: 'இங்கு நாம் 136: Adding and Removing Controls at Runtime பற்றி அறிவோம்'
+description: 'In this post we will see about - 136: Adding and Removing Controls at Runtime'
 categories:
   - Dot Net
 tags:

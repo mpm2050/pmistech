@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '418: StatusStrip Control'
-description: 'இங்கு நாம் 418: StatusStrip Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 418: StatusStrip Control'
 categories:
   - Dot Net
 tags:

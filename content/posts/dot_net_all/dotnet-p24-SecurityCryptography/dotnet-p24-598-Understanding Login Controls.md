@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '598: Understanding Login Controls'
-description: 'இங்கு நாம் 598: Understanding Login Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 598: Understanding Login Controls'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '335: '
-description: 'இங்கு நாம் 335:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 335: '
 categories:
   - Dot Net
 tags:

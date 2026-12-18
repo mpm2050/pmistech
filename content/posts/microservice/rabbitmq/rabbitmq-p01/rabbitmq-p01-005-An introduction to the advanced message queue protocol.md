@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 01 Getting Started
 subtitle: '005: An introduction to the advanced message queue protocol'
-description: 'இங்கு நாம் 005: An introduction to the advanced message queue protocol பற்றி அறிவோம்'
+description: 'In this post we will see about - 005: An introduction to the advanced message queue protocol'
 categories:
   - Message Broker
   - RabbitMQ

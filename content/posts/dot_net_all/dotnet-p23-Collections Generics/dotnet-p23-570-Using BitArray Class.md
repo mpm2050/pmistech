@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '570: Using BitArray Class'
-description: 'இங்கு நாம் 570: Using BitArray Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 570: Using BitArray Class'
 categories:
   - Dot Net
 tags:

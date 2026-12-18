@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '163: The CheckedListBox Control - Populating'
-description: 'இங்கு நாம் 163: The CheckedListBox Control - Populating பற்றி அறிவோம்'
+description: 'In this post we will see about - 163: The CheckedListBox Control - Populating'
 categories:
   - Dot Net
 tags:

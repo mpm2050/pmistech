@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '843: PasswordRecovery and ChangePassword Control'
-description: 'இங்கு நாம் 843: PasswordRecovery and ChangePassword Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 843: PasswordRecovery and ChangePassword Control'
 categories:
   - Dot Net
 tags:

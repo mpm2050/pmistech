@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '167: Populating'
-description: 'இங்கு நாம் 167: Populating பற்றி அறிவோம்'
+description: 'In this post we will see about - 167: Populating'
 categories:
   - Dot Net
 tags:

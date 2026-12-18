@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '040: Message brokers'
-description: 'இங்கு நாம் 040: Message brokers பற்றி அறிவோம்'
+description: 'In this post we will see about - 040: Message brokers'
 categories:
   - Message Broker
   - RabbitMQ

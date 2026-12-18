@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '191: Customizing Appearance of Panels'
-description: 'இங்கு நாம் 191: Customizing Appearance of Panels பற்றி அறிவோம்'
+description: 'In this post we will see about - 191: Customizing Appearance of Panels'
 categories:
   - Dot Net
 tags:

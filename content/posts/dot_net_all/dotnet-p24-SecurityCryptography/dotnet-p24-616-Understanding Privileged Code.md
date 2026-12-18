@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '616: Understanding Privileged Code'
-description: 'இங்கு நாம் 616: Understanding Privileged Code பற்றி அறிவோம்'
+description: 'In this post we will see about - 616: Understanding Privileged Code'
 categories:
   - Dot Net
 tags:

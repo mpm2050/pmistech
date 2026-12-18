@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '429: Multiple Catch Blocks'
-description: 'இங்கு நாம் 429: Multiple Catch Blocks பற்றி அறிவோம்'
+description: 'In this post we will see about - 429: Multiple Catch Blocks'
 categories:
   - Dot Net
 tags:

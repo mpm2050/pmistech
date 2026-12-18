@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '749: @ Register'
-description: 'இங்கு நாம் 749: @ Register பற்றி அறிவோம்'
+description: 'In this post we will see about - 749: @ Register'
 categories:
   - Dot Net
 tags:

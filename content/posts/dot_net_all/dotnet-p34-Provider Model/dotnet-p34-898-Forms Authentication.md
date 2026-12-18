@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 34 Provider Model
 subtitle: '898: Forms Authentication'
-description: 'இங்கு நாம் 898: Forms Authentication பற்றி அறிவோம்'
+description: 'In this post we will see about - 898: Forms Authentication'
 categories:
   - Dot Net
 tags:

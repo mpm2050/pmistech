@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '702: Variables in VBScript'
-description: 'இங்கு நாம் 702: Variables in VBScript பற்றி அறிவோம்'
+description: 'In this post we will see about - 702: Variables in VBScript'
 categories:
   - Dot Net
 tags:

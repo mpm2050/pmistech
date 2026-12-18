@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 15 Deploying Windows Applications
 subtitle: '333: ClickOnce Deployment Strategies'
-description: 'இங்கு நாம் 333: ClickOnce Deployment Strategies பற்றி அறிவோம்'
+description: 'In this post we will see about - 333: ClickOnce Deployment Strategies'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 39 Building AJAX Applications in ASP Dot Net 2 0
 subtitle: '954: Configuring ASP Dot Net AJAX'
-description: 'இங்கு நாம் 954: Configuring ASP Dot Net AJAX பற்றி அறிவோம்'
+description: 'In this post we will see about - 954: Configuring ASP Dot Net AJAX'
 categories:
   - Dot Net
 tags:

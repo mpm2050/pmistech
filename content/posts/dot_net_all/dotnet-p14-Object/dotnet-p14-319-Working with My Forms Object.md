@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 14 Working with My Object
 subtitle: '319: Working with My Forms Object'
-description: 'இங்கு நாம் 319: Working with My Forms Object பற்றி அறிவோம்'
+description: 'In this post we will see about - 319: Working with My Forms Object'
 categories:
   - Dot Net
 tags:

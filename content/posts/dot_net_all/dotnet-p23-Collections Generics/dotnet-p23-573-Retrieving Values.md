@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '573: Retrieving Values'
-description: 'இங்கு நாம் 573: Retrieving Values பற்றி அறிவோம்'
+description: 'In this post we will see about - 573: Retrieving Values'
 categories:
   - Dot Net
 tags:

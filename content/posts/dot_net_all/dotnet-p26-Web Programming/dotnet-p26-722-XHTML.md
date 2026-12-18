@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '722: XHTML'
-description: 'இங்கு நாம் 722: XHTML பற்றி அறிவோம்'
+description: 'In this post we will see about - 722: XHTML'
 categories:
   - Dot Net
 tags:

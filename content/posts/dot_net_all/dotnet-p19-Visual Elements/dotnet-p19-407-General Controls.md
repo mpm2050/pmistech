@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 19 Visual Elements
 subtitle: '407: General Controls'
-description: 'இங்கு நாம் 407: General Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 407: General Controls'
 categories:
   - Dot Net
 tags:

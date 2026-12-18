@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '366: Compile Time Polymorphism'
-description: 'இங்கு நாம் 366: Compile Time Polymorphism பற்றி அறிவோம்'
+description: 'In this post we will see about - 366: Compile Time Polymorphism'
 categories:
   - Dot Net
 tags:

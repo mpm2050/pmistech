@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '935: Application Tracing in ASP Dot Net - Using Methods of TraceContext Class'
-description: 'இங்கு நாம் 935: Application Tracing in ASP Dot Net - Using Methods of TraceContext Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 935: Application Tracing in ASP Dot Net - Using Methods of TraceContext Class'
 categories:
   - Dot Net
 tags:

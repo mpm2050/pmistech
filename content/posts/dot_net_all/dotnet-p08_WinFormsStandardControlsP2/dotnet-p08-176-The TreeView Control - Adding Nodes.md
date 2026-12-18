@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '176: The TreeView Control - Adding Nodes'
-description: 'இங்கு நாம் 176: The TreeView Control - Adding Nodes பற்றி அறிவோம்'
+description: 'In this post we will see about - 176: The TreeView Control - Adding Nodes'
 categories:
   - Dot Net
 tags:

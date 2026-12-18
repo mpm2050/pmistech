@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '257: The DataTable Class'
-description: 'இங்கு நாம் 257: The DataTable Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 257: The DataTable Class'
 categories:
   - Dot Net
 tags:

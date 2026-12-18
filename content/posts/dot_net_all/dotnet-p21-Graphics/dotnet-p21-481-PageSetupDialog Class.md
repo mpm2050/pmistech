@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '481: PageSetupDialog Class'
-description: 'இங்கு நாம் 481: PageSetupDialog Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 481: PageSetupDialog Class'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 29 Navigation Controls in ASP Dot Net 2 0
 subtitle: '809: Adding Nodes using DataSourceID Property'
-description: 'இங்கு நாம் 809: Adding Nodes using DataSourceID Property பற்றி அறிவோம்'
+description: 'In this post we will see about - 809: Adding Nodes using DataSourceID Property'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '020: Common environment variables'
-description: 'இங்கு நாம் 020: Common environment variables பற்றி அறிவோம்'
+description: 'In this post we will see about - 020: Common environment variables'
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '002: Evolution of Microsoft Dot NET'
-description: 'இங்கு நாம் 002: Evolution of Microsoft Dot NET பற்றி அறிவோம்'
+description: 'In this post we will see about - 002: Evolution of Microsoft Dot NET'
 categories:
   - Dot Net
 tags:

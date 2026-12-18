@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '264: The SqlConnection Class'
-description: 'இங்கு நாம் 264: The SqlConnection Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 264: The SqlConnection Class'
 categories:
   - Dot Net
 tags:

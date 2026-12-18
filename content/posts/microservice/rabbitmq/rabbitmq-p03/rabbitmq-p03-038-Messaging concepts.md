@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '038: Messaging concepts'
-description: 'இங்கு நாம் 038: Messaging concepts பற்றி அறிவோம்'
+description: 'In this post we will see about - 038: Messaging concepts'
 categories:
   - Message Broker
   - RabbitMQ

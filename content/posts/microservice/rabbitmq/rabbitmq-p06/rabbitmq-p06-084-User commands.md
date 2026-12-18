@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '084: User commands'
-description: 'இங்கு நாம் 084: User commands பற்றி அறிவோம்'
+description: 'In this post we will see about - 084: User commands'
 categories:
   - Message Broker
   - RabbitMQ

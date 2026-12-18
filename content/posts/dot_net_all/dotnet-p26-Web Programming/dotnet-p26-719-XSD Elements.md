@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '719: XSD Elements'
-description: 'இங்கு நாம் 719: XSD Elements பற்றி அறிவோம்'
+description: 'In this post we will see about - 719: XSD Elements'
 categories:
   - Dot Net
 tags:

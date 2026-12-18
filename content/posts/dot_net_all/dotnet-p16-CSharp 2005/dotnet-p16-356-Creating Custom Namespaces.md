@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '356: Creating Custom Namespaces'
-description: 'இங்கு நாம் 356: Creating Custom Namespaces பற்றி அறிவோம்'
+description: 'In this post we will see about - 356: Creating Custom Namespaces'
 categories:
   - Dot Net
 tags:

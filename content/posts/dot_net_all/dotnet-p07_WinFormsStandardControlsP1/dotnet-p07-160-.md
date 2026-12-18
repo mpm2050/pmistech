@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '160: '
-description: 'இங்கு நாம் 160:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 160: '
 categories:
   - Dot Net
 tags:

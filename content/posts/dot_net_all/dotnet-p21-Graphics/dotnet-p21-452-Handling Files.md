@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '452: Handling Files'
-description: 'இங்கு நாம் 452: Handling Files பற்றி அறிவோம்'
+description: 'In this post we will see about - 452: Handling Files'
 categories:
   - Dot Net
 tags:

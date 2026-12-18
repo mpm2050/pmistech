@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '127: Creating Owned Forms'
-description: 'இங்கு நாம் 127: Creating Owned Forms பற்றி அறிவோம்'
+description: 'In this post we will see about - 127: Creating Owned Forms'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '593: Authentication using Windows Accounts'
-description: 'இங்கு நாம் 593: Authentication using Windows Accounts பற்றி அறிவோம்'
+description: 'In this post we will see about - 593: Authentication using Windows Accounts'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '558: Using Stack Class'
-description: 'இங்கு நாம் 558: Using Stack Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 558: Using Stack Class'
 categories:
   - Dot Net
 tags:

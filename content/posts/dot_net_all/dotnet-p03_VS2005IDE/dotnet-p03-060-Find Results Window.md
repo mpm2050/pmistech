@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 03 Visual Studio 2005 IDE
 subtitle: '060: Find Results Window'
-description: 'இங்கு நாம் 060: Find Results Window பற்றி அறிவோம்'
+description: 'In this post we will see about - 060: Find Results Window'
 categories:
   - Dot Net
 tags:

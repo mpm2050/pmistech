@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 09 Windows Forms - Standard Controls Part III
 subtitle: '210: The ToolStrip Control'
-description: 'இங்கு நாம் 210: The ToolStrip Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 210: The ToolStrip Control'
 categories:
   - Dot Net
 tags:

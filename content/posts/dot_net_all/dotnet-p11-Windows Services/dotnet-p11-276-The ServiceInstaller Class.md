@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 11 Writing Windows Services
 subtitle: '276: The ServiceInstaller Class'
-description: 'இங்கு நாம் 276: The ServiceInstaller Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 276: The ServiceInstaller Class'
 categories:
   - Dot Net
 tags:

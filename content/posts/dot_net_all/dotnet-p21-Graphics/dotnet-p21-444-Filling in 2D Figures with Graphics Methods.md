@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '444: Filling in 2D Figures with Graphics Methods'
-description: 'இங்கு நாம் 444: Filling in 2D Figures with Graphics Methods பற்றி அறிவோம்'
+description: 'In this post we will see about - 444: Filling in 2D Figures with Graphics Methods'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 40 Code Snippets in Visual Studio 2005
 subtitle: '979: Using Code Snippets in VB 2005'
-description: 'இங்கு நாம் 979: Using Code Snippets in VB 2005 பற்றி அறிவோம்'
+description: 'In this post we will see about - 979: Using Code Snippets in VB 2005'
 categories:
   - Dot Net
 tags:

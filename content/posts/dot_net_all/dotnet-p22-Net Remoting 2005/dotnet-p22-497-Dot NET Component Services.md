@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '497: Dot NET Component Services'
-description: 'இங்கு நாம் 497: Dot NET Component Services பற்றி அறிவோம்'
+description: 'In this post we will see about - 497: Dot NET Component Services'
 categories:
   - Dot Net
 tags:

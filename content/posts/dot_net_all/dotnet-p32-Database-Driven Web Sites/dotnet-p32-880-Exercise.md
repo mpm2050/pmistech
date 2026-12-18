@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '880: Exercise'
-description: 'இங்கு நாம் 880: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 880: Exercise'
 categories:
   - Dot Net
 tags:

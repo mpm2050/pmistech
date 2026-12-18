@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 13 Directory Services and Network Programming
 subtitle: '305: Using Directory Services with IIS'
-description: 'இங்கு நாம் 305: Using Directory Services with IIS பற்றி அறிவோம்'
+description: 'In this post we will see about - 305: Using Directory Services with IIS'
 categories:
   - Dot Net
 tags:

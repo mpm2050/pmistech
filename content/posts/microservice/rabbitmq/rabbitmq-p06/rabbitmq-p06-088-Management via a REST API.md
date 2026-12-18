@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Managing Your RabbitMQ Server
 subtitle: '088: Management via a REST API'
-description: 'இங்கு நாம் 088: Management via a REST API பற்றி அறிவோம்'
+description: 'In this post we will see about - 088: Management via a REST API'
 categories:
   - Message Broker
   - RabbitMQ

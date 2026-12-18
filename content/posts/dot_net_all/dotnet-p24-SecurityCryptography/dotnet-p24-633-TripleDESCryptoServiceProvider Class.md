@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '633: TripleDESCryptoServiceProvider Class'
-description: 'இங்கு நாம் 633: TripleDESCryptoServiceProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 633: TripleDESCryptoServiceProvider Class'
 categories:
   - Dot Net
 tags:

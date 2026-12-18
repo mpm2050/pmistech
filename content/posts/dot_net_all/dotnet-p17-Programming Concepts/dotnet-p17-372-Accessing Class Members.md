@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '372: Accessing Class Members'
-description: 'இங்கு நாம் 372: Accessing Class Members பற்றி அறிவோம்'
+description: 'In this post we will see about - 372: Accessing Class Members'
 categories:
   - Dot Net
 tags:

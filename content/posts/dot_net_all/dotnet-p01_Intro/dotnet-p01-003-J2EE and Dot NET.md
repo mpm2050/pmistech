@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 01 Introducing Dot NET
 subtitle: '003: J2EE and Dot NET'
-description: 'இங்கு நாம் 003: J2EE and Dot NET பற்றி அறிவோம்'
+description: 'In this post we will see about - 003: J2EE and Dot NET'
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 40 Code Snippets in Visual Studio 2005
 subtitle: '977: Inserting Code Snippets'
-description: 'இங்கு நாம் 977: Inserting Code Snippets பற்றி அறிவோம்'
+description: 'In this post we will see about - 977: Inserting Code Snippets'
 categories:
   - Dot Net
 tags:

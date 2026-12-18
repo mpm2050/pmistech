@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '141: Creating a Dialog Box'
-description: 'இங்கு நாம் 141: Creating a Dialog Box பற்றி அறிவோம்'
+description: 'In this post we will see about - 141: Creating a Dialog Box'
 categories:
   - Dot Net
 tags:

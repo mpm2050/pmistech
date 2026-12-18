@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '601: Principal and Identity Objects'
-description: 'இங்கு நாம் 601: Principal and Identity Objects பற்றி அறிவோம்'
+description: 'In this post we will see about - 601: Principal and Identity Objects'
 categories:
   - Dot Net
 tags:

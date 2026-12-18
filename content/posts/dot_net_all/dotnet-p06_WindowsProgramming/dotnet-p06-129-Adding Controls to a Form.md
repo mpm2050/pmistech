@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: '129: Adding Controls to a Form'
-description: 'இங்கு நாம் 129: Adding Controls to a Form பற்றி அறிவோம்'
+description: 'In this post we will see about - 129: Adding Controls to a Form'
 categories:
   - Dot Net
 tags:

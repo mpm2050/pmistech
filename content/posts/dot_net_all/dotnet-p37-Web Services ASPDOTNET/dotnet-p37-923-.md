@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '923: '
-description: 'இங்கு நாம் 923:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 923: '
 categories:
   - Dot Net
 tags:

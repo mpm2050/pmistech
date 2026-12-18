@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '934: '
-description: 'இங்கு நாம் 934:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 934: '
 categories:
   - Dot Net
 tags:

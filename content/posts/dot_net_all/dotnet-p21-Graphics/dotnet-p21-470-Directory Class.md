@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 21 Graphics
 subtitle: '470: Directory Class'
-description: 'இங்கு நாம் 470: Directory Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 470: Directory Class'
 categories:
   - Dot Net
 tags:

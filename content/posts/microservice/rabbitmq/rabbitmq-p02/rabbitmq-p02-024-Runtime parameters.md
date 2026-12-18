@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 02 Configuring RabbitMQ
 subtitle: '024: Runtime parameters'
-description: 'இங்கு நாம் 024: Runtime parameters பற்றி அறிவோம்'
+description: 'In this post we will see about - 024: Runtime parameters'
 categories:
   - Message Broker
   - RabbitMQ

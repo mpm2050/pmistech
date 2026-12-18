@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 32 Building Database-Driven Web Sites with Database Controls
 subtitle: '860: DISTINCT Clause'
-description: 'இங்கு நாம் 860: DISTINCT Clause பற்றி அறிவோம்'
+description: 'In this post we will see about - 860: DISTINCT Clause'
 categories:
   - Dot Net
 tags:

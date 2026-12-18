@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Security in RabbitMQ
 subtitle: '111: Enabling SSL support'
-description: 'இங்கு நாம் 111: Enabling SSL support பற்றி அறிவோம்'
+description: 'In this post we will see about - 111: Enabling SSL support'
 categories:
   - Message Broker
   - RabbitMQ

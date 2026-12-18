@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '508: Using RemotingConfiguration Class'
-description: 'இங்கு நாம் 508: Using RemotingConfiguration Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 508: Using RemotingConfiguration Class'
 categories:
   - Dot Net
 tags:

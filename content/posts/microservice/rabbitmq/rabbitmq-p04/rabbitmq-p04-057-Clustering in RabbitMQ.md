@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '057: Clustering in RabbitMQ'
-description: 'இங்கு நாம் 057: Clustering in RabbitMQ பற்றி அறிவோம்'
+description: 'In this post we will see about - 057: Clustering in RabbitMQ'
 categories:
   - Message Broker
   - RabbitMQ

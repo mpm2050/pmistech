@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 14 Working with My Object
 subtitle: '311: '
-description: 'இங்கு நாம் 311:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 311: '
 categories:
   - Dot Net
 tags:

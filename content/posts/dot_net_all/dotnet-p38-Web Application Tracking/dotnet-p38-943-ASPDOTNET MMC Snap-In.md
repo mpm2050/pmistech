@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 38 Web Application Tracking and Management
 subtitle: '943: ASP Dot Net MMC Snap-In'
-description: 'இங்கு நாம் 943: ASP Dot Net MMC Snap-In பற்றி அறிவோம்'
+description: 'In this post we will see about - 943: ASP Dot Net MMC Snap-In'
 categories:
   - Dot Net
 tags:

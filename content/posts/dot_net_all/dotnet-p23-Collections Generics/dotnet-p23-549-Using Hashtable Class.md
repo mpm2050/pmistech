@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '549: Using Hashtable Class'
-description: 'இங்கு நாம் 549: Using Hashtable Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 549: Using Hashtable Class'
 categories:
   - Dot Net
 tags:

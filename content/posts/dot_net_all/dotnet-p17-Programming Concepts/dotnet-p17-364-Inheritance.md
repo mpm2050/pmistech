@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 17 Understanding Programming Concepts
 subtitle: '364: Inheritance'
-description: 'இங்கு நாம் 364: Inheritance பற்றி அறிவோம்'
+description: 'In this post we will see about - 364: Inheritance'
 categories:
   - Dot Net
 tags:

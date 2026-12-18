@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '716: Writing a DTD'
-description: 'இங்கு நாம் 716: Writing a DTD பற்றி அறிவோம்'
+description: 'In this post we will see about - 716: Writing a DTD'
 categories:
   - Dot Net
 tags:

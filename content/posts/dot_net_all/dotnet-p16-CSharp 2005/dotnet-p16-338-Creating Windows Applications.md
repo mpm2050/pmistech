@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '338: Creating Windows Applications'
-description: 'இங்கு நாம் 338: Creating Windows Applications பற்றி அறிவோம்'
+description: 'In this post we will see about - 338: Creating Windows Applications'
 categories:
   - Dot Net
 tags:

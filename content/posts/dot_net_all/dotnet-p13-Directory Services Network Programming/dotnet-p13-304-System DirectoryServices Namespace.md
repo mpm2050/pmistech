@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 13 Directory Services and Network Programming
 subtitle: '304: System DirectoryServices Namespace'
-description: 'இங்கு நாம் 304: System DirectoryServices Namespace பற்றி அறிவோம்'
+description: 'In this post we will see about - 304: System DirectoryServices Namespace'
 categories:
   - Dot Net
 tags:

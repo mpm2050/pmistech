@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '044: AMQ elements'
-description: 'இங்கு நாம் 044: AMQ elements பற்றி அறிவோம்'
+description: 'In this post we will see about - 044: AMQ elements'
 categories:
   - Message Broker
   - RabbitMQ

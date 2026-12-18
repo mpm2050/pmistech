@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '726: Attributes'
-description: 'இங்கு நாம் 726: Attributes பற்றி அறிவோம்'
+description: 'In this post we will see about - 726: Attributes'
 categories:
   - Dot Net
 tags:

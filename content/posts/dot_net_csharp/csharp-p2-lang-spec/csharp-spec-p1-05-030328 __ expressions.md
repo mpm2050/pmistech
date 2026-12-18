@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: '05-030328 ?: expressions'
-description: 'இங்கு நாம் 05-030328 ?: expressions பற்றி அறிவோம்'
+description: 'In this post we will see about - 05-030328 ?: expressions'
 categories:
   - Dot Net
 tags:

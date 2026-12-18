@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '059: Checking the cluster status'
-description: 'இங்கு நாம் 059: Checking the cluster status பற்றி அறிவோம்'
+description: 'In this post we will see about - 059: Checking the cluster status'
 categories:
   - Message Broker
   - RabbitMQ

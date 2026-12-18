@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 08 Windows Forms - Standard Controls Part II
 subtitle: '186: Using ImageList with Other Controls'
-description: 'இங்கு நாம் 186: Using ImageList with Other Controls பற்றி அறிவோம்'
+description: 'In this post we will see about - 186: Using ImageList with Other Controls'
 categories:
   - Dot Net
 tags:

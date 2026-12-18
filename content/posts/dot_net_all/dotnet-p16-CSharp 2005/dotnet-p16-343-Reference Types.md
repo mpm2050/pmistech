@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 16 Introduction to CSharp 2005
 subtitle: '343: Reference Types'
-description: 'இங்கு நாம் 343: Reference Types பற்றி அறிவோம்'
+description: 'In this post we will see about - 343: Reference Types'
 categories:
   - Dot Net
 tags:

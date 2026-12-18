@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '240: HAVING'
-description: 'இங்கு நாம் 240: HAVING பற்றி அறிவோம்'
+description: 'In this post we will see about - 240: HAVING'
 categories:
   - Dot Net
 tags:

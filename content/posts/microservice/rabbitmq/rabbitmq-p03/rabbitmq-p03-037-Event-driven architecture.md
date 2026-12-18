@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '037: Event-driven architecture'
-description: 'இங்கு நாம் 037: Event-driven architecture பற்றி அறிவோம்'
+description: 'In this post we will see about - 037: Event-driven architecture'
 categories:
   - Message Broker
   - RabbitMQ

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 10 Database Programming in Visual Basic 2005
 subtitle: '242: UPDATE'
-description: 'இங்கு நாம் 242: UPDATE பற்றி அறிவோம்'
+description: 'In this post we will see about - 242: UPDATE'
 categories:
   - Dot Net
 tags:

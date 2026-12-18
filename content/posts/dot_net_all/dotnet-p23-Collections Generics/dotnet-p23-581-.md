@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: '581: '
-description: 'இங்கு நாம் 581:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 581: '
 categories:
   - Dot Net
 tags:

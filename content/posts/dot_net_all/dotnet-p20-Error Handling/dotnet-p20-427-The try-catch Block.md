@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 20 Error Handling
 subtitle: '427: The try-catch Block'
-description: 'இங்கு நாம் 427: The try-catch Block பற்றி அறிவோம்'
+description: 'In this post we will see about - 427: The try-catch Block'
 categories:
   - Dot Net
 tags:

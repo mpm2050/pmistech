@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '928: Port Types'
-description: 'இங்கு நாம் 928: Port Types பற்றி அறிவோம்'
+description: 'In this post we will see about - 928: Port Types'
 categories:
   - Dot Net
 tags:

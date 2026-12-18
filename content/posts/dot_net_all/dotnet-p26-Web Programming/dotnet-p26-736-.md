@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '736: '
-description: 'இங்கு நாம் 736:  பற்றி அறிவோம்'
+description: 'In this post we will see about - 736: '
 categories:
   - Dot Net
 tags:

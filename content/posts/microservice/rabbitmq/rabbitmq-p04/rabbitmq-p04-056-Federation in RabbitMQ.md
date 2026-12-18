@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - Clustering and High Availability
 subtitle: '056: Federation in RabbitMQ'
-description: 'இங்கு நாம் 056: Federation in RabbitMQ பற்றி அறிவோம்'
+description: 'In this post we will see about - 056: Federation in RabbitMQ'
 categories:
   - Message Broker
   - RabbitMQ

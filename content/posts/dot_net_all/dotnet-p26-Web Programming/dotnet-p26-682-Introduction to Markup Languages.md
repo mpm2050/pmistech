@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '682: Introduction to Markup Languages'
-description: 'இங்கு நாம் 682: Introduction to Markup Languages பற்றி அறிவோம்'
+description: 'In this post we will see about - 682: Introduction to Markup Languages'
 categories:
   - Dot Net
 tags:

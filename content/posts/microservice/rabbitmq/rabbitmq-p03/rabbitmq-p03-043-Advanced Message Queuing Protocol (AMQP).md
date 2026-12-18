@@ -4,7 +4,7 @@ title: RabbitMQ
 chapters:
   - 03 Architecture and Messaging
 subtitle: '043: Advanced Message Queuing Protocol (AMQP)'
-description: 'இங்கு நாம் 043: Advanced Message Queuing Protocol (AMQP) பற்றி அறிவோம்'
+description: 'In this post we will see about - 043: Advanced Message Queuing Protocol (AMQP)'
 categories:
   - Message Broker
   - RabbitMQ

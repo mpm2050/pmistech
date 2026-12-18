@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 31 Login and Web Parts Controls
 subtitle: '851: Personalization'
-description: 'இங்கு நாம் 851: Personalization பற்றி அறிவோம்'
+description: 'In this post we will see about - 851: Personalization'
 categories:
   - Dot Net
 tags:

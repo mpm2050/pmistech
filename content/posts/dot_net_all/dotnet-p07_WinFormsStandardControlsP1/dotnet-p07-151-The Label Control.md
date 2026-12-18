@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 07 Windows Forms - Standard Controls Part I
 subtitle: '151: The Label Control'
-description: 'இங்கு நாம் 151: The Label Control பற்றி அறிவோம்'
+description: 'In this post we will see about - 151: The Label Control'
 categories:
   - Dot Net
 tags:

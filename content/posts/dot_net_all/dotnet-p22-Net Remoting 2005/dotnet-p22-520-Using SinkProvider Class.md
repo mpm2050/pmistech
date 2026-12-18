@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: '520: Using SinkProvider Class'
-description: 'இங்கு நாம் 520: Using SinkProvider Class பற்றி அறிவோம்'
+description: 'In this post we will see about - 520: Using SinkProvider Class'
 categories:
   - Dot Net
 tags:

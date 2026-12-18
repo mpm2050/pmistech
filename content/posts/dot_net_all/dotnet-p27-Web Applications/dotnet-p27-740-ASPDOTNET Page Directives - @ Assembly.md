@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 27 Web Applications in ASP Dot Net
 subtitle: '740: ASP Dot Net Page Directives - @ Assembly'
-description: 'இங்கு நாம் 740: ASP Dot Net Page Directives - @ Assembly பற்றி அறிவோம்'
+description: 'In this post we will see about - 740: ASP Dot Net Page Directives - @ Assembly'
 categories:
   - Dot Net
 tags:

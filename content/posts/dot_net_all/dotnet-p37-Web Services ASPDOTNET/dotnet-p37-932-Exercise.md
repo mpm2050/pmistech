@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 37 Web Services in ASP Dot Net 2 0
 subtitle: '932: Exercise'
-description: 'இங்கு நாம் 932: Exercise பற்றி அறிவோம்'
+description: 'In this post we will see about - 932: Exercise'
 categories:
   - Dot Net
 tags:

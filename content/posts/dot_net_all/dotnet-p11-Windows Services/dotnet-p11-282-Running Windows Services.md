@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 11 Writing Windows Services
 subtitle: '282: Running Windows Services'
-description: 'இங்கு நாம் 282: Running Windows Services பற்றி அறிவோம்'
+description: 'In this post we will see about - 282: Running Windows Services'
 categories:
   - Dot Net
 tags:

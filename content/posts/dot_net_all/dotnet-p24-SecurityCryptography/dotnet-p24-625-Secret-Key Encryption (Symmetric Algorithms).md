@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: '625: Secret-Key Encryption (Symmetric Algorithms)'
-description: 'இங்கு நாம் 625: Secret-Key Encryption (Symmetric Algorithms) பற்றி அறிவோம்'
+description: 'In this post we will see about - 625: Secret-Key Encryption (Symmetric Algorithms)'
 categories:
   - Dot Net
 tags:

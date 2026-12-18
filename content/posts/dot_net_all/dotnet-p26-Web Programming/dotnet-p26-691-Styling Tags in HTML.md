@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 26 Web Programming
 subtitle: '691: Styling Tags in HTML'
-description: 'இங்கு நாம் 691: Styling Tags in HTML பற்றி அறிவோம்'
+description: 'In this post we will see about - 691: Styling Tags in HTML'
 categories:
   - Dot Net
 tags:
