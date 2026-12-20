@@ -17,3 +17,28 @@ lastmod: 2025-09-25 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
+
+## Configuration file
+
+RabbitMQ configuration is commonly stored in `rabbitmq.conf`. It uses key-value settings:
+
+```ini
+default_user = guest
+default_pass = guest
+listeners.tcp.default = 5672
+management.tcp.port = 15672
+```
+
+The configuration file location depends on the operating system and installation method. View the effective configuration with:
+
+```bash
+rabbitmq-diagnostics environment
+```
+
+Restart RabbitMQ after changing the configuration:
+
+```bash
+rabbitmqctl stop_app
+rabbitmqctl start_app
+```
+

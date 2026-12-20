@@ -18,13 +18,12 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-Now, we are ready to dive into the concepts of the messaging.
-The following screenshot describes the overall picture of messaging concepts. We
-have 
+The following diagram shows the key messaging concepts:
 
-1. Producers, who are responsible for creation of messages; 
-2. Message Brokers, who are responsible for ensuring the message sending from Producer to Consumer;
-3. Consumers, who are responsible for receiving the messages; and messages, who are the entity that will be sent and received.
+1. **Producer:** Creates messages.
+2. **Message broker:** Routes messages from the producer to the consumer.
+3. **Consumer:** Receives messages.
+4. **Message:** The data sent between the producer and consumer.
 
 ```mermaid
 flowchart   

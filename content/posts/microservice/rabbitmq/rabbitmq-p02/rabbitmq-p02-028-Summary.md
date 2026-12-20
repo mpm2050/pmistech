@@ -17,3 +17,10 @@ lastmod: 2025-10-13 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
+
+# Summary
+
+This section summarizes the configuration of RabbitMQ.
+
+It provides a concise review of the setup, security, access, messaging, and performance considerations covered in this folder.
+

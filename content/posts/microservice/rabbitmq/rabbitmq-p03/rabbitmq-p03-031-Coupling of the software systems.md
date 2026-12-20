@@ -18,11 +18,9 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-- Problem Coupling is generally referred to as the expression of **dependency between two modules** with respect to each other
-
-
-* Code level coupling can be solved with dependency injection. 
-* Architectural coupling can be solved with message brokers.
+- Coupling is the **dependency between two modules**.
+- Dependency injection reduces code-level coupling.
+- Message brokers reduce architectural coupling.
 
 ```mermaid
 flowchart   
@@ -43,13 +41,12 @@ flowchart
 end
 ```
 
-- Message Broker is an awesome solution for the well-known problem of high-coupled software systems that is communicated between modules
-- Message Broker creates an abstraction between modules, so that messaging functionality is controlled and managed by the Message Broker itself.
-- Modules are not aware of the sending or receiving of messages; they only send their messages to the right receiver via Message Broker. 
-- Message Broker routes these messages to the right module and transforms them to the appropriate messaging format.
+- A message broker solves tight coupling between communicating modules.
+- It acts as an intermediary, managing messaging between modules.
+- Modules only send messages to the broker; they do not manage the receiver directly.
+- The broker routes messages to the correct module and converts them to the required format.
 
-
-- Message Broker is defined as messaging middleware that simply makes a transition of high-coupled messaging modules to the low-coupled messaging modules by creating the intermediate layer between modules
+- A message broker is middleware that reduces coupling by introducing an intermediate messaging layer.
 
 ```mermaid
 flowchart   

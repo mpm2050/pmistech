@@ -19,15 +19,9 @@ fmContentType: ThingBig_Content_TypeV2
 ---
 
 
-Messages are the main entity in the messaging systems. Producers can send
-messages, Message Brokers then process the messages and route the messages
-through queues, and lastly, consumers listen to the messages. So, every other concept
-in messaging operates with messages.
+Messages are central to messaging systems. Producers send messages, brokers route them through queues, and consumers receive them.
 
-Messages have some information in them. Messages have 
+A message contains:
 
-- headers, which have information about the sender, receiver, and message format. Moreover, messages
-have 
-- bodies, which have the exact information that producers send to the consumers.
-Message bodies could be in 
-- different types of formats such as XML, JSON, binary data, and so on.
+- Headers: Sender, receiver, and format information.
+- Body: The data sent by the producer to the consumer. Formats include XML, JSON, binary data, and more.

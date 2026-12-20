@@ -18,24 +18,23 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-AMQ stands for Advanced Message Queuing,
+AMQP stands for Advanced Message Queuing Protocol.
 
+## AMQP Specification
 
-## AMQP Specification Document:
+* Defines messaging capabilities
+* Uses a network wire-level protocol
 
-* A defined set of messaging capabilities
-* A network wire-level protocol
+## Messaging Model Requirements
 
-## Requirements of the Advanced Message Queuing Model
+* Guarantee interoperability
+* Provide explicit control
+* Support complete configuration
 
-* To guarantee interoperability
-* To provide explicit control
-* To allow complete configuration
+## Transport Layer Requirements
 
-## Requirements of the AMQP transport layer as follows
-
-* To use binary encoding
-* To handle messages
-* To be long-lived
-* To allow asynchronous system
-* To be easily extended
+* Use binary encoding
+* Handle messages
+* Maintain long-lived connections
+* Support asynchronous communication
+* Allow easy extension

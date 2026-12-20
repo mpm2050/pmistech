@@ -3,7 +3,7 @@ url: rabbitmq-p01-013
 title: RabbitMQ
 chapters:
   - 01 Getting Started
-subtitle: '013: Starting RabbitMQ'
+subtitle: '013: Starting RabbitMQ in Docker'
 description: 'In this post we will see about - 013: Starting RabbitMQ'
 categories:
   - Message Broker

@@ -18,32 +18,22 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-producers send message to the
-consumers. Before EDA, consumers always await their incoming messages from
-producers. Then, one of the processes had to control the waiting process. With EDA,
-we have listeners, whose duty is to trigger the listener event whenever a message is
-received.
+EDA uses push-based communication, allowing producers to send messages to consumers
+that react through listeners.
 
-EDA is a push-based communication
-between producer and consumer, which gives reaction to the events.
+EDA consists of four elements:
 
-The structure of EDA consists of four elements: 
-
-1. event creator or producer, 
-2. event consumer, 
-3. event manager, 
-4. and event.
+1. **Event creator:** Produces events.
+2. **Event consumer:** Receives and reacts to events.
+3. **Event manager:** Routes events between creators and consumers.
+4. **Event:** An action detected by an event consumer.
 
 
-* Event creator is just the source of event
-* Event consumer is a listener of event that needs to know the event has
-occurred
-* Event manager is a middleware between creator and consumer, which is the
-controller of the events and triggers the related event consumers
-* Event is an action that is detected by a Event listener or consumer.
-
-
-![](/img/rabbitmq/image.png)
+{{<figure
+src="/img/rabbitmq/image.png"
+alt="EDA consists of four elements"
+title="EDA consists of four elements"
+caption="EDA consists of four elements" >}}
 
 
 ```mermaid

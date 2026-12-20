@@ -18,11 +18,9 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-Message Oriented Middleware is simply defined as a component that allows
-software components, which have been placed on the same or different network, to
-communicate with one another. In a Producer/Consumer pattern, producers send
-their message to different consumers with the help of Message Oriented Middleware,
-guaranteeing the message received as shown in the next screenshot.
+Message-oriented middleware enables software components on the same or different
+networks to communicate. In a producer/consumer pattern, it receives messages
+from producers and routes them to the appropriate consumers.
 
 
 

@@ -20,8 +20,8 @@ fmContentType: ThingBig_Content_TypeV2
 
 ## Message Oriented Middleware
 
-Message Brokers create an abstraction between modules, applications, and processes. The abstraction, which is created with Message Brokers, is simply defined as Message Oriented Middleware.
+Message brokers abstract communication between modules, applications, and processes. This abstraction is known as Message Oriented Middleware.
 
 ## Event Driven Architecture
 
-Message Brokers has a functionality to apply asynchronous patterns on the affected modules,  applications, and processes. Then, it comes to Event Driven Architecture that is strictly related with the asynchronous system.
+Message brokers enable asynchronous communication between modules, applications, and processes. This supports Event Driven Architecture.

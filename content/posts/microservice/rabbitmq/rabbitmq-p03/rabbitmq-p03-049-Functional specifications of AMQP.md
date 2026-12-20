@@ -23,7 +23,7 @@ fmContentType: ThingBig_Content_TypeV2
 1. AMQP messages
 1. Virtual hosts
 1. Exchange types
-  1. The direct exchange type – amq.direct
-  1. The fan-out exchange type – amq.fanout
-  1. The topic exchange type – amq.topic
-  1. The headers exchange type – amq.match
+  - Direct: `amq.direct`
+  - Fan-out: `amq.fanout`
+  - Topic: `amq.topic`
+  - Headers: `amq.match`

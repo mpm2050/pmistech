@@ -32,8 +32,8 @@ classDiagram
       }
 ```
 
-Exchanges are declared with following important properties:
+Exchanges have these properties:
 
-* Name: Usually, server gives its name automatically
-* Durable: Message Queue remains present or not, depending on whether durable is set or transient is set
-* Auto-delete: When all queues finish, exchanges are deleted automatically
+* Name: Automatically assigned by the server
+* Durable: Remains or disappears with the server
+* Auto-delete: Deleted when the last queue is removed

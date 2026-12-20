@@ -17,3 +17,20 @@ lastmod: 2025-09-22 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
+
+## Windows-Specific Default Location
+
+On Windows, RabbitMQ configuration can use:
+
+```text
+%APPDATA%\RabbitMQ\rabbitmq.conf
+```
+
+`%APPDATA%` points to the current user's application data folder.
+
+Verify the active configuration with:
+
+```powershell
+rabbitmq-diagnostics environment
+```
+

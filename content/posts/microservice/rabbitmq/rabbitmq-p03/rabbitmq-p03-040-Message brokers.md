@@ -18,10 +18,10 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-Message Oriented Middleware == Message brokers
+Message-Oriented Middleware == Message brokers
 
-* Ensuring the message sending to the right receiver
-* Routing the message to the right queue and right receiver
-* Supporting the different routing algorithms such as Pub-Sub, Direct, Topic based, and so on
-* Scaling and the Queues
-* Providing the temporary and permanent storage to the messages
+* Sends messages to the correct receivers
+* Routes messages to appropriate queues
+* Supports Pub-Sub, Direct, Topic-based routing, and others
+* Scales queues
+* Stores messages temporarily or permanently

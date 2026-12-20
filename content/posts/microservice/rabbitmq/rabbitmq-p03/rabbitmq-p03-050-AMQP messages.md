@@ -19,9 +19,9 @@ fmContentType: ThingBig_Content_TypeV2
 ---
 
 
-A Message consists of these following attributes:
-* Content that is a binary data
-* Header
+A message contains:
+* Binary content
+* Headers
 * Properties
 
 ```mermaid

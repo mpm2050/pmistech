@@ -18,8 +18,4 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-Clients have an option to select a Virtual Host from the Virtual Host list. The
-command line tool rabbitmqctl manages Virtual Hosts. Authorization mechanism
-of each Virtual Host could be different. Clients have to choose one of the Virtual
-Hosts, since a Client cannot be allowed to connect to another Virtual Host while
-connected to one Virtual Host
+Clients select a Virtual Host from the list. The `rabbitmqctl` command manages Virtual Hosts, whose authorization rules may differ. A client cannot connect to another Virtual Host while connected to one.
