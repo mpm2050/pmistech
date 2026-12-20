@@ -18,22 +18,16 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
 
-Exchanges is a message routing agent within a
-Virtual Host. Exchanges receive the messages and route to the zero or more Message
-Queues.
+An exchange is a message-routing agent in a virtual host. It receives messages and routes them to zero or more queues.
 
-We have five exchanges types
-in AMQP. Note that these are the types by default, but you can extend AMQP and
-create your own type of exchange. Exchange Types with their functionalities are
-listed as follows.
+AMQP provides four default exchange types:
 
+1. Direct – `amq.direct`
+2. Fanout – `amq.fanout`
+2. Topic – `amq.topic`
+2. Headers – `amq.match`
 
-
-1. Exchange types
-  1. The direct exchange type – amq.direct
-  1. The fan-out exchange type – amq.fanout
-  1. The topic exchange type – amq.topic
-  1. The headers exchange type – amq.match
+Custom exchange types are also possible.
 
 
 ## Flow of direct exchange type – amq.direct
@@ -56,9 +50,9 @@ sequenceDiagram
     end
 ```
 
-1. A message queue binds to the exchange using a routing key, K.
-2. Then, a publisher sends the Exchange a message with the routing key, R.
-3. The message is passed to the message queue if K equals to R.
+1. Queue binds to exchange with routing key K.
+2. Publisher sends a message with routing key R.
+3. Message routes to the queue when K equals R.
 
 
 ```mermaid
@@ -88,8 +82,7 @@ end
 
 ## The fan-out exchange type – amq.fanout
 
-1. A message queue binds to the exchange with no arguments.
-2. Whenever a publisher sends the Exchange a message, the message is passed to the message queues unconditionally:
+Queues bind without arguments. All bound queues receive every published message.
 
 ```mermaid
 flowchart LR
@@ -118,28 +111,15 @@ end
 
 ## The topic exchange type – amq.topic
 
-The flow of direct exchange type (as shown in the previous screenshot) is as follows:
+A queue binds to the exchange using a routing pattern, `P`. The publisher sends a message with routing key `R`; the queue receives it when `R` matches `P`.
 
-1. A message queue binds to the Exchange using a routing pattern, P.
-2. A publisher sends the exchange a message with the routing key, R.
-3. The message is passed to the message queue if R matches P.
-4. Matching algorithm works as follows: The routing key used for a topic
-
-exchange must consist of zero or more words delimited by dots such as
-"news.tech". The routing pattern works like a regular expression such as
-"*" matches single word and # matches zero or more words. For instance,
-"news.*" matches the "news.tech".
+The routing key contains dot-separated words, such as `news.tech`. In the pattern, `*` matches one word and `#` matches zero or more words. For example, `news.*` matches `news.tech`.
 
 
 
 ## The headers exchange type – amq.match
 
-Headers Exchange Type is the most powerful exchange type in AMQP. Headers
-exchange route messages based on the matching message headers. Exchange ignores
-the routing key. Whenever creating the exchanges, we specify the related headers
-on the exchanges, so message's headers are matched with the exchange headers
-using "x-match" argument. We will be looking at this Exchange Type in the Client
-Chapters.
+Headers exchanges route messages by matching message headers, ignoring the routing key. The binding headers use the `x-match` argument to require all or any headers to match.
 
 ```mermaid
 flowchart LR

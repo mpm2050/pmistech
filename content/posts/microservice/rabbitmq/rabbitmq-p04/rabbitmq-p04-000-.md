@@ -17,3 +17,12 @@ lastmod: 2026-01-16 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 ---
+
+In 1999, Dan Kegel defined C10K: handling 10K concurrent web clients. Today, systems may need to handle 100K+.
+
+Topics:
+* RabbitMQ reliability
+* Federation
+* Clustering
+* Cluster settings
+* Queue high availability
