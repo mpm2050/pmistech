@@ -30,8 +30,6 @@ have
 flowchart   
     subgraph wcf["Producer, Message Broker and Consumer"]
     
-    
-        
             P[Producer]
             MB[Message Broker] 
             C[Consumer] 

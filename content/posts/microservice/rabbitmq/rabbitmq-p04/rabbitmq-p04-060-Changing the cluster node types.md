@@ -2,7 +2,7 @@
 url: rabbitmq-p04-060
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '060: Changing the cluster node types'
 description: 'In this post we will see about - 060: Changing the cluster node types'
 categories:

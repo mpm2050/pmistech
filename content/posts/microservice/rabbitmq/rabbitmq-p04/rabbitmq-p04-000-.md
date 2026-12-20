@@ -2,7 +2,7 @@
 url: rabbitmq-p04-000
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '000: '
 description: 'In this post we will see about - 000: '
 categories:

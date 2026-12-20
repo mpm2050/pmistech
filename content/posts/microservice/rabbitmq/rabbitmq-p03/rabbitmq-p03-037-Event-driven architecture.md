@@ -45,3 +45,47 @@ controller of the events and triggers the related event consumers
 
 ![](/img/rabbitmq/image.png)
 
+
+```mermaid
+flowchart LR
+    subgraph wcf["Event Driven Architecture"
+]
+
+    subgraph applayer[
+]
+        nh[News Handler]
+        sf[Stock Feed]
+        th[Ticket Handler]
+        dbi[Database Interaction]
+        wi[Web Interaction]
+        ws[Web Service]
+    end
+
+    subgraph systemLayer[
+]
+        esb[ESB]
+    end
+
+    subgraph systemLayer2[
+]
+        nhl[News Listener]
+        sfl[Stock Listener]
+        thl[Ticket Listener]
+        dbli[Database Listener]
+        wil[Web Listener]
+        wsl[Web Listener]
+    end
+
+   nh --> esb --> nhl
+   sf --> esb --> sfl
+   th --> esb --> thl
+   dbi --> esb --> dbli
+   wi --> esb --> wil
+   ws --> esb --> wsl
+   
+   
+   
+
+end
+```
+

@@ -2,7 +2,7 @@
 url: rabbitmq-p04-063
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '063: Load balancing for high availability of queues'
 description: 'In this post we will see about - 063: Load balancing for high availability of queues'
 categories:

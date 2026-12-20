@@ -2,7 +2,7 @@
 url: rabbitmq-p04-064
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '064: Summary'
 description: 'In this post we will see about - 064: Summary'
 categories:

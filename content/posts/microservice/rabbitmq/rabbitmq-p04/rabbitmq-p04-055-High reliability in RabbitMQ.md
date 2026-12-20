@@ -2,7 +2,7 @@
 url: rabbitmq-p04-055
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '055: High reliability in RabbitMQ'
 description: 'In this post we will see about - 055: High reliability in RabbitMQ'
 categories:

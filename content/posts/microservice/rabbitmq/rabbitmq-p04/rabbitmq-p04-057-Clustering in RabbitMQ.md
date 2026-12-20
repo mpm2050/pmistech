@@ -2,7 +2,7 @@
 url: rabbitmq-p04-057
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '057: Clustering in RabbitMQ'
 description: 'In this post we will see about - 057: Clustering in RabbitMQ'
 categories:

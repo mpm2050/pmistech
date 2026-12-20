@@ -2,7 +2,7 @@
 url: rabbitmq-p04-059
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '059: Checking the cluster status'
 description: 'In this post we will see about - 059: Checking the cluster status'
 categories:

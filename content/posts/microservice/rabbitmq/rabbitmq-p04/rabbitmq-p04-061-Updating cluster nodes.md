@@ -2,7 +2,7 @@
 url: rabbitmq-p04-061
 title: RabbitMQ
 chapters:
-  - Clustering and High Availability
+  - 04 Clustering and High Availability
 subtitle: '061: Updating cluster nodes'
 description: 'In this post we will see about - 061: Updating cluster nodes'
 categories:
