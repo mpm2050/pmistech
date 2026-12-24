@@ -14,6 +14,7 @@ date: 2007-05-24 15:00:00
 lastmod: 2007-05-24 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 **Routing in MVC**
 Routing in **ASP.NET MVC** is a mechanism that maps incoming **URLs** to specific **controller actions**. It helps define clean and user-friendly URLs without relying on physical file paths.

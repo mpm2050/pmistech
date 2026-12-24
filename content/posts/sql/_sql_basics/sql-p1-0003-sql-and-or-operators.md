@@ -14,10 +14,11 @@ tags:
   - clause
   - sql
 companies: []
-date: 2024-10-05 09:00:00
-lastmod: 2024-10-05 09:00:00
+date: 2014-10-26 03:00:00
+lastmod: 2014-10-26 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 ஒன்றுக்கு மேற்பட்ட நிபந்தனைகளைக் கொடுத்து அவற்றைத் தெரிவு செய்ய   AND  OR Operators உபயோகம் செய்யப்படுகிறது.     

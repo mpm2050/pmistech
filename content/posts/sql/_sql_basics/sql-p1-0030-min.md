@@ -12,10 +12,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2025-01-11 06:00:00
-lastmod: 2025-01-11 06:00:00
+date: 2015-02-01 00:00:00
+lastmod: 2015-02-01 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    ஒரு தரவு நிரலில் உள்ள குறைந்த மதிப்பைப் பெற MIN உதவுகிறது.  

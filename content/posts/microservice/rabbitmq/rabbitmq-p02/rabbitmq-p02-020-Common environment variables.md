@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-09-14 18:00:00
-lastmod: 2025-09-14 18:00:00
+date: 2025-08-09 12:00:00
+lastmod: 2025-08-09 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 * RABBITMQ_BASE: This variable basically locates the directory of RabbitMQ. This directory has the database and log files.

@@ -13,10 +13,11 @@ tags:
   - design
   - pattern
 companies: []
-date: 2024-09-24 12:00:00
-lastmod: 2024-09-24 12:00:00
+date: 2014-10-15 06:00:00
+lastmod: 2014-10-15 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## ## Definition (வரையறை):
   

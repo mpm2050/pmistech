@@ -10,10 +10,11 @@ categories:
 tags:
   - TempTable-Global
 companies: []
-date: 2025-04-04 15:00:00
-lastmod: 2025-04-04 15:00:00
+date: 2015-04-25 09:00:00
+lastmod: 2015-04-25 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🌐 **Global Temporary Table in SQL Server**
 A **Global Temporary Table** is a type of temporary table that is **accessible to all sessions and connections** until the last session using it is closed.

@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-09-07 12:00:00
-lastmod: 2025-09-07 12:00:00
+date: 2025-08-02 06:00:00
+lastmod: 2025-08-02 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 * Environment variables: These are specified in the networking parameters and file locations

@@ -14,6 +14,7 @@ date: 2007-09-21 06:00:00
 lastmod: 2007-09-21 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Thanks for your patience! Based on the search results, there is **no known tool or framework specifically named "MIMQ"** in the context of .NET microservices. However, it's likely you meant **"MassTransit with RabbitMQ"**, which is a **popular messaging and orchestration toolset** used in .NET microservices for managing communication and consistency.
 Let me clarify both:---

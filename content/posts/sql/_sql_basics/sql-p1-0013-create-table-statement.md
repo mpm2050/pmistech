@@ -12,10 +12,11 @@ tags:
   - table
   - sql
 companies: []
-date: 2024-11-10 15:00:00
-lastmod: 2024-11-10 15:00:00
+date: 2014-12-01 09:00:00
+lastmod: 2014-12-01 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ஒரு குறிப்பிட்ட தரவுத்தளத்தில் (database) புதிய அட்டவணையை உருவாக்க இந்த தரவுக்கட்டளை உபயோகம் செய்யப்படுகிறது.  வரைவுவரி (Syntax):                                  
 CREATE  TABLE table_name           (            column_name1 data_type,            column_name2 data_type,            column_name3 data_type,            ....            )                 உதாரணமாக,  

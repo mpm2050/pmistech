@@ -12,10 +12,11 @@ tags:
   - net
   - extern
 companies: []
-date: 2024-04-07 03:00:00
-lastmod: 2024-04-07 03:00:00
+date: 2014-04-27 21:00:00
+lastmod: 2014-04-27 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 In C#, the extern keyword is used in a few specific scenarios, mainly to indicate that a method or variable is implemented externally, outside of the C# code itself.
 extern திறவுச்சொல்லை DllImport என்னும் குணகம் உடன் உபயோகம் செய்யப்படுகிறது. இங்கு நாம் User32.dl என்னும் விண்டோஸ் dll'யை நமது நிரலுக்கு இறக்கி (import) அதில் உள்ள MessageBox என்னும் நிரல்ச்செயலியை உபயோகம் செய்யப் போகிறோம்.  திறவுச்சொற்கள்:  உதாரணம்:  

@@ -12,10 +12,11 @@ tags:
   - basics
   - sum
 companies: []
-date: 2025-02-12 21:00:00
-lastmod: 2025-02-12 21:00:00
+date: 2015-03-05 15:00:00
+lastmod: 2015-03-05 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    ஒரு நிரலின் மொத்த மதிப்பைப் பெற SUM() உபயோகம் செய்யப்படுகிறது.  

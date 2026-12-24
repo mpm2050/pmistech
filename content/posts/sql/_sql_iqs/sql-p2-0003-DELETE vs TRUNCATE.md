@@ -10,10 +10,11 @@ categories:
 tags:
   - DELETE
 companies: []
-date: 2025-04-19 03:00:00
-lastmod: 2025-04-19 03:00:00
+date: 2015-05-09 21:00:00
+lastmod: 2015-05-09 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### ❌ `DELETE` vs `TRUNCATE` in SQL Server (and applicable to .NET usage)
 

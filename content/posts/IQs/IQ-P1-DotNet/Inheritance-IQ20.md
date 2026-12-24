@@ -12,10 +12,11 @@ tags:
   - Implementation
   - Interface
 companies: []
-date: 2024-05-09 18:00:00
-lastmod: 2024-05-09 18:00:00
+date: 2014-05-30 12:00:00
+lastmod: 2014-05-30 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 1. **Inheritance (General Concept)**
 - **Definition**: ஒரு class மற்றொரு class‑இன் properties மற்றும் methods‑ஐ பெறுவது.  

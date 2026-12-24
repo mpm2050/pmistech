@@ -10,10 +10,11 @@ categories:
 tags:
   - Normalization
 companies: []
-date: 2025-05-10 21:00:00
-lastmod: 2025-05-10 21:00:00
+date: 2015-05-31 15:00:00
+lastmod: 2015-05-31 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 📘 **SQL Normalization: A Clear Overview**
 **Normalization** is the process of organizing data in a relational database to **reduce redundancy** and **improve data integrity**. It involves dividing large tables into smaller, related tables and defining relationships between them.

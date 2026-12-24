@@ -10,10 +10,11 @@ categories:
 tags:
   - Software Design
 companies: []
-date: 2024-08-08 09:00:00
-lastmod: 2024-08-08 09:00:00
+date: 2014-08-29 03:00:00
+lastmod: 2014-08-29 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### ✅ **Best Coding Practices (All Languages)**
 Good coding practices help 

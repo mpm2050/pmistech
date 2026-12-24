@@ -16,10 +16,11 @@ tags:
   - where
   - clause
 companies: []
-date: 2024-12-09 15:00:00
-lastmod: 2024-12-09 15:00:00
+date: 2014-12-30 09:00:00
+lastmod: 2014-12-30 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    group by உபயோகம் செய்யும் பொழுது where CLAUSE உபயோகம் செய்ய முடியாது. அதற்குப் பதிலாக HAVING என்னும் செயலி உபயோகம் செய்யப்படுகிறது.  

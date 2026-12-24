@@ -14,6 +14,7 @@ date: 2008-04-25 18:00:00
 lastmod: 2008-04-25 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 **The term “DevOps” comes from combining** ***Development*** **(Dev) and** ***Operations*** **(Ops), coined around 2009 by Belgian consultant Patrick Debois to describe a cultural and technical movement that bridges the gap between software developers and IT operations.** It was meant to unify two historically siloed groups into one collaborative practice focused on faster, more reliable software delivery.
 ## 📜 Origins of the Name

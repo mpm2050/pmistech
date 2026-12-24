@@ -15,6 +15,7 @@ date: 2007-05-10 03:00:00
 lastmod: 2007-05-10 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ஒரு Controller முழுதும் Authorization என்பதை பயன்படுத்த வேண்டும் என்றால், [Authorize] என்னும் Attribute'யை பயன்படுத்த வேண்டும்.
 இரண்டு வகையான Authorization MVCல் உள்ளது.

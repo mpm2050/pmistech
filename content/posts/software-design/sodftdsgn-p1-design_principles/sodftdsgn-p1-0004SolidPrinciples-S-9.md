@@ -10,10 +10,11 @@ categories:
 tags:
   - SOLID
 companies: []
-date: 2024-09-02 18:00:00
-lastmod: 2024-09-02 18:00:00
+date: 2014-09-23 12:00:00
+lastmod: 2014-09-23 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 ## ✅ 1. Single Responsibility Principle (SRP)

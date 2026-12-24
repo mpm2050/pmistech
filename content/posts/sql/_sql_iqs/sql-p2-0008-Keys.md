@@ -10,10 +10,11 @@ categories:
 tags:
   - Keys
 companies: []
-date: 2025-05-07 06:00:00
-lastmod: 2025-05-07 06:00:00
+date: 2015-05-28 00:00:00
+lastmod: 2015-05-28 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🔑 **SQL Keys Explained**
 In SQL and relational database design, **keys** are used to **uniquely identify rows** in a table and enforce **relationships** and **integrity**.

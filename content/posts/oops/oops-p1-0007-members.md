@@ -14,6 +14,7 @@ date: 2007-11-11 00:00:00
 lastmod: 2007-11-11 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## What?
 Static members belong to the class rather than any instance.

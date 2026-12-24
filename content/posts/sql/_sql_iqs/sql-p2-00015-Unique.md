@@ -10,10 +10,11 @@ categories:
 tags:
   - Unique
 companies: []
-date: 2025-04-11 21:00:00
-lastmod: 2025-04-11 21:00:00
+date: 2015-05-02 15:00:00
+lastmod: 2015-05-02 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🔐 **Unique Key in C# / .NET (Database & Code Perspective)**
 The term **"Unique Key"** typically refers to **database constraints**, but it can also relate to **data structures** or logic in C# ensuring uniqueness.

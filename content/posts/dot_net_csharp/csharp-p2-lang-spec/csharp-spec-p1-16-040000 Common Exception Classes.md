@@ -11,10 +11,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2023-10-12 12:00:00
-lastmod: 2023-10-12 12:00:00
+date: 2013-11-01 06:00:00
+lastmod: 2013-11-01 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 | System.ArithmeticException         | A base class for exceptions that occur during arithmetic<br> operations, such as System.DivideByZeroException<br> and System.OverflowException.         |

@@ -14,6 +14,7 @@ date: 2007-07-18 00:00:00
 lastmod: 2007-07-18 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 Hugo supports multilingual websites natively. You can maintain your **.NET Basic pages in English and Tamil (or any other language)** without duplicating your Hugo templates.

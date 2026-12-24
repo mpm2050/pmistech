@@ -11,10 +11,11 @@ tags:
   - sql
   - unique
 companies: []
-date: 2025-02-27 09:00:00
-lastmod: 2025-02-27 09:00:00
+date: 2015-03-20 03:00:00
+lastmod: 2015-03-20 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ஒரு தரவுஅட்டவணையில் ஒரு குறிபிட்ட தரவுநிரல் ஒரே ஒரு மதிப்பை அந்த அட்டவணை முழுவதும் பெற்று இருக்க வேண்டுமென விதிமுறையை இடும். இதன் மூலம் அந்த ஆடவனையில் இருக்கும் தரவை தனித் தன்மையுடன் கண்டு பிடிக்க உதவும். இதனைச் செய்ய 
 CREATE  TABLE மற்றும் ALTER TABLE உதவுகிறது.  வரைவுவரி (Syntax):                       SQL UNIQUE Constraint on 

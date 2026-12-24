@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-10-28 06:00:00
-lastmod: 2025-10-28 06:00:00
+date: 2025-09-22 00:00:00
+lastmod: 2025-09-22 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 Modern software systems combine technologies such as Java, .NET, and mainframes, along with web and mobile clients. Connecting these diverse technology stacks creates a heterogeneous integration challenge.

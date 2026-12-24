@@ -10,10 +10,11 @@ categories:
 tags:
   - Indexes
 companies: []
-date: 2025-04-30 00:00:00
-lastmod: 2025-04-30 00:00:00
+date: 2015-05-20 18:00:00
+lastmod: 2015-05-20 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Here's a clear comparison between **Clustered Index** and **Non-Clustered Index**, often asked in **database or SQL-related interviews**:---
 ### ? **1. Clustered Index**

@@ -12,10 +12,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-11-28 18:00:00
-lastmod: 2024-11-28 18:00:00
+date: 2014-12-19 12:00:00
+lastmod: 2014-12-19 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    ஒரு தரவுநிரலின் முதல் மதிப்பை அறிய FIRST என்னும் செயலி உபயோகம் செய்யப்படுகிறது.  

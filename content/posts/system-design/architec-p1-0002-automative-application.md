@@ -14,6 +14,7 @@ date: 2008-01-11 15:00:00
 lastmod: 2008-01-11 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 An **automotive application** can mean different things depending on the context—software for vehicles, apps for car owners, or enterprise systems for automotive companies. Let me break it down into clear categories so you can decide which direction you want to explore:
 ### 🚗 Types of Automotive Applications

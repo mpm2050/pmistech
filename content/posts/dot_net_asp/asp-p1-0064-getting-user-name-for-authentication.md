@@ -15,5 +15,6 @@ date: 2007-01-28 15:00:00
 lastmod: 2007-01-28 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Form Based HttpContext.Current.User.Identity.Name  Windows based User.Identity.Name

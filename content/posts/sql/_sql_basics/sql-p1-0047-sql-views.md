@@ -12,10 +12,11 @@ tags:
   - basics
   - view
 companies: []
-date: 2025-03-06 15:00:00
-lastmod: 2025-03-06 15:00:00
+date: 2015-03-27 09:00:00
+lastmod: 2015-03-27 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    VIEWS என்பது மறைமுக அட்டவனையாகும் (Virtual Table). இதன் தரவு மதிப்புகள் அனைத்தும் மற்றொரு உண்மை அட்டவணையில் இருந்து பெறப்பட்டு காண்பிக்கப்படுகிறது.  

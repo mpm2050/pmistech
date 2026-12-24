@@ -10,10 +10,11 @@ categories:
 tags:
   - Salary
 companies: []
-date: 2025-03-24 18:00:00
-lastmod: 2025-03-24 18:00:00
+date: 2015-04-14 12:00:00
+lastmod: 2015-04-14 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Here’s your SQL script and output, professionally formatted for clarity and structured understanding. I've organized it into logical sections with headings and consistent indentation:---
 # 🗃️ Employee Table Setup and Data Manipulation in SQL Server---

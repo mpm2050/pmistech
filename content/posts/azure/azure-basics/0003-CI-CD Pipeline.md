@@ -14,6 +14,7 @@ date: 2008-04-29 09:00:00
 lastmod: 2008-04-29 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 CI/CD Pipeline
 Deploying from **Development (Dev)** to **User Acceptance Testing (UAT)** in **Azure DevOps** involves setting up a **CI/CD pipeline** to automate the process. Here’s a general approach:

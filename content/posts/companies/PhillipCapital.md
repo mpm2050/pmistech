@@ -14,6 +14,7 @@ date: 2006-11-06 06:00:00
 lastmod: 2006-11-06 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Interviewing for a **Senior .NET Programmer** role at **PhillipCapital**? Here's a tailored list of questions you might encounter, blending insights from general .NET senior-level interviews with what’s known about PhillipCapital’s hiring style:
 ### 🧠 Technical Questions

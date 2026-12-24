@@ -16,6 +16,7 @@ date: 2008-01-04 09:00:00
 lastmod: 2008-01-04 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 SSO (Single Sign‑On) is a way to let users log in once and then access multiple applications or systems without needing to re‑enter their credentials each time. It’s widely used in enterprises to simplify authentication and improve security.
 ### 🔑 Core Idea

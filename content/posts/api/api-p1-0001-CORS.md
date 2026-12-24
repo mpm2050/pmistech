@@ -14,6 +14,7 @@ date: 2006-10-15 12:00:00
 lastmod: 2006-10-15 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🌐 What is CORS (Cross-Origin Resource Sharing)?
 **CORS** stands for **Cross-Origin Resource Sharing** — a security feature implemented by **browsers** to **control** which domains (origins) are allowed to **access resources (APIs, fonts, AJAX requests, etc.)** from another domain.

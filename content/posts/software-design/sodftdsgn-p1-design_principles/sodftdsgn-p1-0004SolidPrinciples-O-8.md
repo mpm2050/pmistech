@@ -10,10 +10,11 @@ categories:
 tags:
   - SOLID
 companies: []
-date: 2024-08-30 03:00:00
-lastmod: 2024-08-30 03:00:00
+date: 2014-09-19 21:00:00
+lastmod: 2014-09-19 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 ## ✅ 2. Open/Closed Principle (OCP)

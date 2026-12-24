@@ -14,6 +14,7 @@ date: 2008-01-26 03:00:00
 lastmod: 2008-01-26 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 CAN CAN bus communication ECU

@@ -12,10 +12,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-12-27 18:00:00
-lastmod: 2024-12-27 18:00:00
+date: 2015-01-17 12:00:00
+lastmod: 2015-01-17 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
 

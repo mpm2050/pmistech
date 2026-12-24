@@ -15,6 +15,7 @@ date: 2007-03-13 03:00:00
 lastmod: 2007-03-13 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## அறிமுகம்:
 ASP.NET என்பது அடுத்த தலைமுறைக்கான (generation) ASP ஆகும், 

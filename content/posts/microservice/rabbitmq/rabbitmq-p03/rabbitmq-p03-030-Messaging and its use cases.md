@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-10-21 00:00:00
-lastmod: 2025-10-21 00:00:00
+date: 2025-09-14 18:00:00
+lastmod: 2025-09-14 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 - Messaging is communication between a message producer and a consumer.

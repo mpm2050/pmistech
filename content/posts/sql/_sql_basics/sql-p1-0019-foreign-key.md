@@ -12,10 +12,11 @@ tags:
   - key
   - sql
 companies: []
-date: 2024-12-02 09:00:00
-lastmod: 2024-12-02 09:00:00
+date: 2014-12-23 03:00:00
+lastmod: 2014-12-23 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 SQL foreign key என்பது ஒரு அட்டவணையில் உள்ள PRIMARY KEY ஆகும். இந்த PRIMARY KEY மதிப்பு மற்றொரு அட்டவணையின் ஒரு நிரல் மதிப்பாகக் குறிப்பிடப்படும். இவ்வாறான மதிப்பே foreign key என அழைக்கப்படுகிறது.  உதாரணமாக   select * from customers      select * from orders  cus_id      first_name                last_name                 city
  ------  ---  ---  ----------

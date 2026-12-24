@@ -14,6 +14,7 @@ date: 2006-11-28 00:00:00
 lastmod: 2006-11-28 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 How to start a new web site project?
 through using the following menu we can 

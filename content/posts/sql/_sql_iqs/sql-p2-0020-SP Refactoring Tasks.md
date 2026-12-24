@@ -11,10 +11,11 @@ tags:
   - தரவுத்தள
   - இயல்பாக்கம்
 companies: []
-date: 2025-05-29 00:00:00
-lastmod: 2025-05-29 00:00:00
+date: 2015-06-18 18:00:00
+lastmod: 2015-06-18 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 

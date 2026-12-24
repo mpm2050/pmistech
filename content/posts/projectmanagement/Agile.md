@@ -14,6 +14,7 @@ date: 2007-12-02 18:00:00
 lastmod: 2007-12-02 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 **Agile** is a flexible and collaborative approach to project management and software development. Instead of planning everything upfront, Agile focuses on **iterative progress**, where teams work in short cycles (called **sprints (run at full speed over a short distance)**) to continuously improve and adapt based on feedback.
 It emphasizes:

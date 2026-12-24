@@ -10,10 +10,11 @@ categories:
 tags:
   - CQRS
 companies: []
-date: 2024-09-10 00:00:00
-lastmod: 2024-09-10 00:00:00
+date: 2014-09-30 18:00:00
+lastmod: 2014-09-30 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 **CQRS** stands for **Command Query Responsibility Segregation**. It’s a software design pattern that separates the operations that 
 1. **change data** (commands) from 

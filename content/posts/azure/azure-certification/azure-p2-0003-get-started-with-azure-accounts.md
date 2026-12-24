@@ -14,6 +14,7 @@ date: 2008-05-10 06:00:00
 lastmod: 2008-05-10 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 # Get started with Azure accounts
 Completed100 XP

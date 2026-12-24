@@ -14,6 +14,7 @@ date: 2007-07-10 18:00:00
 lastmod: 2007-07-10 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 To use a **Stored Procedure** with **Entity Framework (EF)** (especially EF Core), you have a few options depending on your EF version and needs. Here's how to do it in **Entity Framework Core** (EF Core 5, 6, or later):---
 ### ✅ 1. **Simple Stored Procedure Call (No Result or Scalar Result)**

@@ -10,10 +10,11 @@ categories:
 tags:
   - Temp Table
 companies: []
-date: 2025-04-08 06:00:00
-lastmod: 2025-04-08 06:00:00
+date: 2015-04-29 00:00:00
+lastmod: 2015-04-29 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🧪 **SQL Temp Table (Temporary Table) — Explained**
 A **temporary table** in SQL Server (or other RDBMS) is a **short-lived table** that is stored in the **tempdb** database and used to store intermediate results for processing.

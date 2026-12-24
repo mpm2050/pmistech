@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-11-15 09:00:00
-lastmod: 2025-11-15 09:00:00
+date: 2025-10-10 03:00:00
+lastmod: 2025-10-10 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 EDA uses push-based communication, allowing producers to send messages to consumers

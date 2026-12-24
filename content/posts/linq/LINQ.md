@@ -14,6 +14,7 @@ date: 2007-09-17 15:00:00
 lastmod: 2007-09-17 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 How to fix the error: LINQ to Entities does not recognize the method get_Item(Int32) method, and this method cannot be translated into a store expression.

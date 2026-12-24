@@ -14,6 +14,7 @@ date: 2007-07-07 03:00:00
 lastmod: 2007-07-07 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 **Entity Framework Core (EF Core)** is a lightweight, cross-platform, open-source **Object-Relational Mapper (ORM)** for .NET Core (and .NET 5/6/7/8+). It allows .NET developers to work with databases using .NET objects, eliminating the need for most data-access code.
 

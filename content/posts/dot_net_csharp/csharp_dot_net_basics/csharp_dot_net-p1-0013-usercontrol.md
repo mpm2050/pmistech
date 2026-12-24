@@ -11,10 +11,11 @@ tags:
   - c
   - net
 companies: []
-date: 2024-04-18 00:00:00
-lastmod: 2024-04-18 00:00:00
+date: 2014-05-08 18:00:00
+lastmod: 2014-05-08 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 It is very difficult job for a reasonable programmer while creating a GUI. In my work experience I got lot of issues based upon the design. But it is very funny one creating a error free design at compile time itself; Here we will try to make a GUI which has; My tester always making issue document uder this very simply.

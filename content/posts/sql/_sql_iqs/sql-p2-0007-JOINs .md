@@ -10,10 +10,11 @@ categories:
 tags:
   - JOINs
 companies: []
-date: 2025-05-03 15:00:00
-lastmod: 2025-05-03 15:00:00
+date: 2015-05-24 09:00:00
+lastmod: 2015-05-24 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🔗 **SQL JOINs Explained (With Examples)**
 JOINs in SQL are used to **combine rows** from two or more tables based on **related columns** (typically primary and foreign keys).

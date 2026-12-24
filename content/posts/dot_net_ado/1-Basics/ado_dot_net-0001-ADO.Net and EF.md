@@ -15,6 +15,7 @@ date: 2008-06-08 06:00:00
 lastmod: 2008-06-08 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Let’s look at **ADO.NET vs Entity Framework (EF)** — both are used for **data access in .NET**, but they serve **different levels of abstraction**.
 

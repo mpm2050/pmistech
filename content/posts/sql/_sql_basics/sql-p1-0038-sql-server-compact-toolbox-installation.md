@@ -10,10 +10,11 @@ categories:
 tags:
   - NoTags
 companies: []
-date: 2025-02-09 06:00:00
-lastmod: 2025-02-09 06:00:00
+date: 2015-03-02 00:00:00
+lastmod: 2015-03-02 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Pitchaimuthu – Software Crafter
 In VS 2019 The Compact Database installation process is given as below.

@@ -13,10 +13,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-12-06 00:00:00
-lastmod: 2024-12-06 00:00:00
+date: 2014-12-26 18:00:00
+lastmod: 2014-12-26 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    Group By – என்பது விளைவுக் கணத்தை குறிபிட்ட தரவுநிரல் (data column) அடிப்படையில் குழுக்களாக மாற்ற உதவுகிறது. இதில் கண்டிப்பாக ஒரு AGGREGATED Function உபயோகம் செய்யப்பட வேண்டும்.  

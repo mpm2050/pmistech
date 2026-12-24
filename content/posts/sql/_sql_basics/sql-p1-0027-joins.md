@@ -11,10 +11,11 @@ tags:
   - joins
   - sql
 companies: []
-date: 2024-12-31 09:00:00
-lastmod: 2024-12-31 09:00:00
+date: 2015-01-21 03:00:00
+lastmod: 2015-01-21 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 சேர்ப்புகள் (JOINS) ஒன்றுக்கு மேற்பட்ட அட்டவணைகளை இணைத்து தேவையான தரவுக்கேள்வியை உருவாக்கப் பயன்படுகிறது. தற்பொழுது இரண்டு வேறுபட்ட அட்டவணைகளை உருவாக்கப் போகிறோம். அவைகள் பின்வருமாறு உள்ளன.     
 CREATE  table customers   (cus_id int,    first_name varchar(25),    last_name varchar(25),    city varchar(15));     

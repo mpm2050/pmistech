@@ -15,6 +15,7 @@ date: 2006-10-04 15:00:00
 lastmod: 2006-10-04 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 MCP
 AI-ML c#, ASP.Net

@@ -14,6 +14,7 @@ date: 2008-05-17 12:00:00
 lastmod: 2008-05-17 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 # Describe Azure management infrastructure
 Completed100 XP

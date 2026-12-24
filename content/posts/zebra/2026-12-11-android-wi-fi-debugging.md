@@ -15,6 +15,7 @@ date: 2008-04-14 21:00:00
 lastmod: 2008-04-14 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 Debugging an Android App over wifi opens up new scenarios that you can't simulate with an emulator or connected device via USB. If you are like me and have custom hardware that requires a large charging cradle, it makes it even harder to test a device in your hand. See my blog about the [Zebra TC70x] which shows you the kind of device I am currently working with.

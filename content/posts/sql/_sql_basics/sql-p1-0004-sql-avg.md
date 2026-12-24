@@ -12,10 +12,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-10-09 00:00:00
-lastmod: 2024-10-09 00:00:00
+date: 2014-10-29 18:00:00
+lastmod: 2014-10-29 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    சராசரியைக் காண AVG() என்னும் செயலி பயன்படுகிறது.  

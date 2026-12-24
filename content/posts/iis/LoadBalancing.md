@@ -14,6 +14,7 @@ date: 2007-07-21 15:00:00
 lastmod: 2007-07-21 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 **Load balancing at the application level** refers to distributing incoming traffic across multiple instances of your application to ensure:
 - High **availability**

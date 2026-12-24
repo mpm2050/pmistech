@@ -16,6 +16,7 @@ date: 2007-12-20 21:00:00
 lastmod: 2007-12-20 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## 🐇 RabbitMQ in Architecture
 - **Category**: Middleware / Messaging Layer.  

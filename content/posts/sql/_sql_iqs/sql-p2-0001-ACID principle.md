@@ -10,10 +10,11 @@ categories:
 tags:
   - ACID
 companies: []
-date: 2025-03-21 03:00:00
-lastmod: 2025-03-21 03:00:00
+date: 2015-04-10 21:00:00
+lastmod: 2015-04-10 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🔐 **ACID Principles in Database Systems**
 **ACID** is a set of properties that guarantee reliable **transaction processing** in a **relational database** system.

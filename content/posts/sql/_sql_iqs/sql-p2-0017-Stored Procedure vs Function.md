@@ -13,9 +13,10 @@ tags:
   - joins
   - sql
 companies: []
-date: 2025-05-18 03:00:00
-lastmod: 2025-05-18 03:00:00
+date: 2015-06-07 21:00:00
+lastmod: 2015-06-07 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 

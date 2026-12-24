@@ -18,6 +18,7 @@ date: 2007-10-13 00:00:00
 lastmod: 2007-10-13 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 The four pillars of Object-Oriented Programming are Encapsulation, Abstraction, Inheritance, and Polymorphism
 

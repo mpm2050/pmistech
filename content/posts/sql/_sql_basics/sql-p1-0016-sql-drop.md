@@ -12,9 +12,10 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-11-21 12:00:00
-lastmod: 2024-11-21 12:00:00
+date: 2014-12-12 06:00:00
+lastmod: 2014-12-12 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 drop தரவுக் கட்டளை ஒரு குறிப்பிட்ட தரவுப் பொருளை அழிக்க உதவுகிறது.  உதாரணமாக ஒரு table பொருளை அழிக்க,  DROP TABLE [TABLE_Name];  இதன் மூலம் ஒரு table அழிக்க முடியும்.  [publicize yahoo]

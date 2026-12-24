@@ -14,6 +14,7 @@ date: 2008-04-18 12:00:00
 lastmod: 2008-04-18 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## AZURE
 **Microsoft Azure** is a **cloud computing platform** developed by Microsoft that provides a wide range of services for building, deploying, and managing applications. It offers solutions for **computing, storage, networking, AI, security, and databases**, making it a powerful tool for businesses and developers.

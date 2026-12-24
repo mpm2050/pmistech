@@ -15,6 +15,7 @@ date: 2008-06-11 21:00:00
 lastmod: 2008-06-11 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Difference between DataReader and DataSet?
 DataReader → fast, forward-only, read-only.

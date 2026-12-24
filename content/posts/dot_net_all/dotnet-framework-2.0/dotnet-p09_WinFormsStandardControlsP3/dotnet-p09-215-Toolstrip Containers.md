@@ -1,0 +1,19 @@
+---
+url: dotnet-p09-215
+title: Dot NET
+chapters:
+  - 09 Windows Forms - Standard Controls Part III
+subtitle: '215: Toolstrip Containers'
+description: 'In this post we will see about - 215: Toolstrip Containers'
+categories:
+  - Dot Net
+tags:
+  - reference
+  - value
+companies: []
+date: 2017-07-29 21:00:00
+lastmod: 2017-07-29 21:00:00
+bannerinline: ''
+fmContentType: ThingBig_Content_TypeV2
+draft: true
+---

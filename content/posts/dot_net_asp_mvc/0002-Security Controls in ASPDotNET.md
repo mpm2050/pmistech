@@ -14,6 +14,7 @@ date: 2007-05-28 06:00:00
 lastmod: 2007-05-28 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ASP.NET provides a wide range of **security controls and features** to help protect web applications from common threats like unauthorized access, data tampering, cross-site scripting (XSS), SQL injection, and more. These controls span multiple categories including authentication, authorization, data protection, input validation, and secure communication.
 

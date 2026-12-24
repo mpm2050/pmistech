@@ -14,10 +14,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-11-07 00:00:00
-lastmod: 2024-11-07 00:00:00
+date: 2014-11-27 18:00:00
+lastmod: 2014-11-27 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
   SQL சுட்டிகள் (Indexes) என்பது தரவுகளை சீக்கிரம் பெற உதவுகிறது. இதன் மூலம் ஒரு அட்டவணையை முழுவதுமாக படிக்காமலேயே (without read) தரவை மிக விரைவாகப் பெற முடியும்.  

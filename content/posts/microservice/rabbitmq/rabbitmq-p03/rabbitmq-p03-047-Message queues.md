@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-12-21 15:00:00
-lastmod: 2025-12-21 15:00:00
+date: 2025-11-15 09:00:00
+lastmod: 2025-11-15 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 ## First-In-First-Out (FIFO)

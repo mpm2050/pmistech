@@ -14,6 +14,7 @@ date: 2007-09-28 12:00:00
 lastmod: 2007-09-28 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Great clarification!
 Let’s now break down what **XSS** and **CSRF** attacks mean **in the context of tokens** (like session tokens, JWTs, or access tokens):---

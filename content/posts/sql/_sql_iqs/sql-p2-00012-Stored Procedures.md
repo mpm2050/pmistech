@@ -10,10 +10,11 @@ categories:
 tags:
   - Stored Procedure
 companies: []
-date: 2025-04-01 00:00:00
-lastmod: 2025-04-01 00:00:00
+date: 2015-04-21 18:00:00
+lastmod: 2015-04-21 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ### 🧾 **What is a Stored Procedure in SQL?**
 A **Stored Procedure** is a **precompiled collection of one or more SQL statements** stored under a name in the database. You can **execute it repeatedly** without rewriting the SQL every time.

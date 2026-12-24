@@ -15,6 +15,7 @@ date: 2007-02-12 03:00:00
 lastmod: 2007-02-12 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Login control  வரைவுவரி (Syntax):  <asp:Login ID="Login1" runat="server">         </asp:Login> இதன் வடிவம்:  மேலும் புதிதாக வந்துள்ள பயனர்கள் புதிய user account உருவாக்கும் link கொடுக்கப்பட வேண்டும். இதனை பின்வருமாறு செய்யலாம். அதற்க்கு முன்னர் 
 CREATE  User Page.aspx, Forget Password Page.aspx ஆகிய பக்கங்களை உருவாக்கி CreateUserWizard, PasswordRecovery controls களை முறையே அவற்றுள் இடவும். பின்வருமாறு பக்கங்கள் வடிவமைப்பு இருக்கும்.  பின்னர் பின்வருமாறு login control properties செட் செய்யவும்.  <asp:Login ID="Login1" runat="server"     CreateUserText="Register New User Account"     CreateUserUrl="~/Login/

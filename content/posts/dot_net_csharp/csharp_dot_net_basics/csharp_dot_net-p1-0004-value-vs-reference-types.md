@@ -10,10 +10,11 @@ categories:
 tags:
   - structs
 companies: []
-date: 2024-03-16 09:00:00
-lastmod: 2024-03-16 09:00:00
+date: 2014-04-06 03:00:00
+lastmod: 2014-04-06 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 C# Concepts: Value vs Reference Types

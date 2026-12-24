@@ -11,9 +11,10 @@ categories:
 tags:
   - sql
 companies: []
-date: 2024-11-25 03:00:00
-lastmod: 2024-11-25 03:00:00
+date: 2014-12-15 21:00:00
+lastmod: 2014-12-15 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 SQL Exists

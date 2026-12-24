@@ -12,9 +12,10 @@ tags:
   - sql
   - basics
 companies: []
-date: 2025-01-04 00:00:00
-lastmod: 2025-01-04 00:00:00
+date: 2015-01-24 18:00:00
+lastmod: 2015-01-24 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ஒரு column உள்ள மதிப்புகளின் நீளத்தைக் கண்டறிய LEN() செயலி பயன்படுகிறது.  SELECT len(last_name) AS [Length Of Last Name] from EMPLOYEES;  Length Of Last Name    --- ------   9    9    9    9    9   (5 row(s) affected) 

@@ -12,10 +12,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-10-27 03:00:00
-lastmod: 2024-10-27 03:00:00
+date: 2014-11-16 21:00:00
+lastmod: 2014-11-16 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
    count() என்னும் செயலி மூலம் விளைவுக்கணத்த்தின் (resultset) தரவுப்பதிவுகளின் எண்ணிக்கையை கணக்கிட முடியும்.  

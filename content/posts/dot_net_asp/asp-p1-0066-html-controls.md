@@ -17,5 +17,6 @@ date: 2007-02-04 21:00:00
 lastmod: 2007-02-04 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ASP.NET தன்னுள்ளே HTML Controls களையும் கொண்டு உள்ளது. பின்வரும் HTML controlsகள் உள்ளன. அவைகள்,     Input Controls              Button         Reset         Submit         Text         File         Password         CheckBox         Radio         Hidden             TextArea     Table     Image     Select     HorizandleLine     Div  

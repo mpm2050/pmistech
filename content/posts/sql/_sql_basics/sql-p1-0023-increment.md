@@ -13,10 +13,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-12-16 21:00:00
-lastmod: 2024-12-16 21:00:00
+date: 2015-01-06 15:00:00
+lastmod: 2015-01-06 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
   IDENDITY மூலம் ஒரு தரவுநிரலின் (data column) மதிப்பை தன்-அதிகரிப்பு (Auto Increment) மூலம் விவரிக்க முடியும்.  

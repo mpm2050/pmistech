@@ -14,6 +14,7 @@ date: 2007-06-29 21:00:00
 lastmod: 2007-06-29 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 If you're using **Entity Framework (EF Core)** and care about performance (you should!), there are many techniques to **optimize query speed**, **reduce memory usage**, and **avoid pitfalls**.

@@ -10,10 +10,11 @@ categories:
 tags:
   - SOLID
 companies: []
-date: 2024-08-26 12:00:00
-lastmod: 2024-08-26 12:00:00
+date: 2014-09-16 06:00:00
+lastmod: 2014-09-16 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 ## ✅ 3. Liskov Substitution Principle (LSP)

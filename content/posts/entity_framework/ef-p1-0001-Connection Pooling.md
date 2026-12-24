@@ -14,6 +14,7 @@ date: 2007-06-22 15:00:00
 lastmod: 2007-06-22 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 In **.NET (ADO.NET)** or **Entity Framework Core**, **connection pooling** is a built-in feature that enhances performance by reusing existing connections to a database rather than creating a new one each time.
 ### ✅ **Requirements & Standard Settings for Connection Pooling**

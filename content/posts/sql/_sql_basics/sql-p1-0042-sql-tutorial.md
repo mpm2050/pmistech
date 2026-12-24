@@ -10,10 +10,11 @@ categories:
 tags:
   - பொருளடக்கம்
 companies: []
-date: 2025-02-20 03:00:00
-lastmod: 2025-02-20 03:00:00
+date: 2015-03-12 21:00:00
+lastmod: 2015-03-12 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 	தரவுத்தளம்
 	SQL Server 2005

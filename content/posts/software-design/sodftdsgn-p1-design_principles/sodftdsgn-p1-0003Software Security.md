@@ -10,8 +10,9 @@ categories:
 tags:
   - Software Design
 companies: []
-date: 2024-08-15 15:00:00
-lastmod: 2024-08-15 15:00:00
+date: 2014-09-05 09:00:00
+lastmod: 2014-09-05 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---

@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-07-26 00:00:00
-lastmod: 2025-07-26 00:00:00
+date: 2025-06-19 18:00:00
+lastmod: 2025-06-19 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 - RabbitMQ is an open source Message Broker software that tries to solve messaging problems by implementing the AMQP

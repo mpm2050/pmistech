@@ -14,6 +14,7 @@ date: 2008-05-06 15:00:00
 lastmod: 2008-05-06 15:00:00
 bannerinline: /img/dot_net_asp/azure-service-categories.png
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Azure is a continually expanding set of cloud services that help you meet current and future IT challenges. Azure gives you the freedom to build, manage, and deploy applications on a massive global network using your favorite tools and frameworks.
 ## What does Azure offer?

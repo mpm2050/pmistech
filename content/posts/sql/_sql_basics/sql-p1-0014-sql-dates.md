@@ -13,10 +13,11 @@ tags:
   - sql
   - basics
 companies: []
-date: 2024-11-14 06:00:00
-lastmod: 2024-11-14 06:00:00
+date: 2014-12-05 00:00:00
+lastmod: 2014-12-05 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## Definition (வரையறை):
   ஒரு தரவுத் தளத்தில் தேதி (date) என்பது முக்கிய பங்கு வகிக்கிறது. எனவே சில தேதி சார்ந்த செயலிகளை மட்டும் இங்கு காண்போம்.  

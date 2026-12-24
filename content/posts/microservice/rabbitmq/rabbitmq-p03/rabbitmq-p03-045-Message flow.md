@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-12-14 09:00:00
-lastmod: 2025-12-14 09:00:00
+date: 2025-11-08 03:00:00
+lastmod: 2025-11-08 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 1. **Message:** Created by the Publisher using an AMQP client, containing content, properties, and routing information.

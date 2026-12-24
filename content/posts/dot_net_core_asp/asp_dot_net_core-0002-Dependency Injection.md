@@ -14,6 +14,7 @@ date: 2007-06-08 03:00:00
 lastmod: 2007-06-08 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ## [Understanding Dependency Injection]()
 **Dependency Injection (DI)** is a design pattern used in software engineering to achieve **loose coupling** between classes and their dependencies. Instead of a class creating its own dependencies, they are provided by an external source, often referred to as an **injector**.

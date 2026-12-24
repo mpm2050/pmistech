@@ -10,10 +10,11 @@ categories:
 tags:
   - sql server 2005
 companies: []
-date: 2025-02-05 15:00:00
-lastmod: 2025-02-05 15:00:00
+date: 2015-02-26 09:00:00
+lastmod: 2015-02-26 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 ## How to start and stop database engine in SQL 2005?  

@@ -14,6 +14,7 @@ date: 2008-04-22 03:00:00
 lastmod: 2008-04-22 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 **Azure Functions** is a **serverless compute** service offered by Microsoft Azure that enables you to run event-driven code without having to explicitly provision or manage infrastructure. It's part of the **Azure Serverless Computing** ecosystem, which includes services like Azure Logic Apps and Azure Event Grid.
 

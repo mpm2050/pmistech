@@ -15,6 +15,7 @@ date: 2007-04-03 21:00:00
 lastmod: 2007-04-03 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 What is it?
 Page directives are the optional settings that are used by the asp.net page and user controls when compilers process the ASP.net web form pages (aspx. files) and user control (.ascx files).

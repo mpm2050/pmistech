@@ -14,6 +14,7 @@ date: 2007-06-19 00:00:00
 lastmod: 2007-06-19 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 In **.NET Core / .NET (5, 6, 7, 8)**, when you register services for **Dependency Injection (DI)**, you must specify a **lifetime**. This lifetime determines **how and when** the object instance is created and reused.
 

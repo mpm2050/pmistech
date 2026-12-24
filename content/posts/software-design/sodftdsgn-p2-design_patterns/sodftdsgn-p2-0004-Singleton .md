@@ -10,10 +10,11 @@ categories:
 tags:
   - tag1
 companies: []
-date: 2024-09-20 21:00:00
-lastmod: 2024-09-20 21:00:00
+date: 2014-10-11 15:00:00
+lastmod: 2014-10-11 15:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Excellent question — knowing **when to use a Singleton** in .NET (especially in ASP.NET Core) is key to managing memory and performance properly.
 

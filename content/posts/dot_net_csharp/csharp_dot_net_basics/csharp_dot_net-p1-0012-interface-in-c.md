@@ -11,10 +11,11 @@ tags:
   - interview
   - questions
 companies: []
-date: 2024-04-14 09:00:00
-lastmod: 2024-04-14 09:00:00
+date: 2014-05-05 03:00:00
+lastmod: 2014-05-05 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 An Interface in C# is created using the interface keyword. An example is shown below.    &lt;span class="kwrd"&gt;using&lt;/span&gt; System;

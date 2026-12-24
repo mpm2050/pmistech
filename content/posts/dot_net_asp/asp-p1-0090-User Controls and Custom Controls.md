@@ -14,6 +14,7 @@ date: 2007-05-17 09:00:00
 lastmod: 2007-05-17 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 In ASP.NET, both **User Controls** and **Custom Controls** are used to 

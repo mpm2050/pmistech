@@ -12,10 +12,11 @@ tags:
   - by
   - sql
 companies: []
-date: 2025-01-22 03:00:00
-lastmod: 2025-01-22 03:00:00
+date: 2015-02-11 21:00:00
+lastmod: 2015-02-11 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ORDER BY திரவிவார்த்தை (keyword) கிடைக்கும் விளைவு அட்டவணையை (resultset) வரிசைப்படுத்தப் பயன்படுகிறது.  
 

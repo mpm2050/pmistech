@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2026-01-08 18:00:00
-lastmod: 2026-01-08 18:00:00
+date: 2025-12-03 12:00:00
+lastmod: 2025-12-03 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 An exchange is a message-routing agent in a virtual host. It receives messages and routes them to zero or more queues.

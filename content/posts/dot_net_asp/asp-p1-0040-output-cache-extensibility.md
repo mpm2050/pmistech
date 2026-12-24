@@ -19,6 +19,7 @@ date: 2006-12-05 06:00:00
 lastmod: 2006-12-05 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 .NET Framework 4.0 , .NET Framework 4.5   ஏன் வெளயீடு-நகல் விரிவாக்கம் (Output cache extensibility) அவசியம்?  &#160;&#160;&#160; முந்தைய asp.net பதிப்புகளில் (3.0,3.5,2.0) நாம் Cache என்னும் Page object'ன் குணகத்தையே உபயோகம் செய்து கொண்டு இருந்தோம். மேலும் Cache class ஒரு பாதுகாக்கப் பட்டதாக (sealed class) இருந்தது எனவே நாம் நமக்குரிய எந்த ஒரு புதிய class உருவாக்க முடியாமல் இருந்தது.   #region Assembly System.Web.dll, v2.0.50727
 // C:\Windows\Microsoft.NET\Framework\v2.0.50727\System.Web.dll

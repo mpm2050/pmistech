@@ -15,6 +15,7 @@ date: 2006-10-01 00:00:00
 lastmod: 2006-10-01 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 * We may have existing Apps running for around 10+ years, But how we can extend existing application to 

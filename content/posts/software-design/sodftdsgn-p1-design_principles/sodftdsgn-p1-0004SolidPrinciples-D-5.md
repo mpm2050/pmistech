@@ -10,10 +10,11 @@ categories:
 tags:
   - SOLID
 companies: []
-date: 2024-08-19 06:00:00
-lastmod: 2024-08-19 06:00:00
+date: 2014-09-09 00:00:00
+lastmod: 2014-09-09 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 ## ✅ 5. Dependency Inversion Principle (DIP)

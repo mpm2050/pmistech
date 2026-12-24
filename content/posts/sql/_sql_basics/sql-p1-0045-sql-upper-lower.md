@@ -13,9 +13,10 @@ tags:
   - basics
   - upper
 companies: []
-date: 2025-03-03 00:00:00
-lastmod: 2025-03-03 00:00:00
+date: 2015-03-23 18:00:00
+lastmod: 2015-03-23 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 SELECT UPPER(last_name) AS UPPEREDNAME from EMPLOYEES;      UPPEREDNAME    ---   LASTNAME1    LASTNAME2    LASTNAME3    LASTNAME4    LASTNAME5   (5 row(s) affected)      SELECT LOWER(last_name) AS LOWEREDNAME from EMPLOYEES;       UPPEREDNAME    ---   lastname1    lastname2    lastname3    lastname4    lastname5   (5 row(s) affected)   இவைகள் முறையே UPPER CASE, மற்றும் LOWER CASE வெளியீடாக மாற்றும்.

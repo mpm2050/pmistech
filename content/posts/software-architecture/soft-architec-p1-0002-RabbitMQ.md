@@ -16,6 +16,7 @@ date: 2007-12-24 12:00:00
 lastmod: 2007-12-24 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 RabbitMQ and Terraform are often used together in modern infrastructure setups, but they serve very different roles:---
 ## 🐇 RabbitMQ

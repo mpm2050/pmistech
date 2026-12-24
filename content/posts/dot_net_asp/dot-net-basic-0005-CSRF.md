@@ -14,6 +14,7 @@ date: 2007-05-21 00:00:00
 lastmod: 2007-05-21 00:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 The correct term you're likely referring to is **Cross-Site Request Forgery (CSRF)**, which is sometimes mistakenly called **"crossed-based posting"** or similar.
 

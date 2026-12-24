@@ -14,6 +14,7 @@ date: 2007-10-02 03:00:00
 lastmod: 2007-10-02 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 மைஎஸ்க்யுஎல் வில் தரவுத்தளம் எப்படி உண்டாக்குவது மற்றும் ஒரு பயனருக்குரிய பயன்பாட்டு நிபந்தனைகளை உண்டாக்குவது எப்படி [How-To create a MySQL database and set privileges to a user]

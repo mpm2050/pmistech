@@ -11,10 +11,11 @@ tags:
   - contstraints
   - sql
 companies: []
-date: 2024-10-23 12:00:00
-lastmod: 2024-10-23 12:00:00
+date: 2014-11-13 06:00:00
+lastmod: 2014-11-13 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 - SQL கட்டுப்பாடுகள் (constraints) என்பது குறிப்பிட்ட நிரல் (column) எவ்வாறு அமைய வேண்டும் என்று கட்டுப்பாடுகளை விதிக்கப்பயன்படுகிறது. இதனை 

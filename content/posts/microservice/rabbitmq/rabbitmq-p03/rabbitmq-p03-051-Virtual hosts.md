@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2026-01-05 03:00:00
-lastmod: 2026-01-05 03:00:00
+date: 2025-11-29 21:00:00
+lastmod: 2025-11-29 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 Clients select a Virtual Host from the list. The `rabbitmqctl` command manages Virtual Hosts, whose authorization rules may differ. A client cannot connect to another Virtual Host while connected to one.

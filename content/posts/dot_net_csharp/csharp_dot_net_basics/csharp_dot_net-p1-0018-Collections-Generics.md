@@ -10,10 +10,11 @@ categories:
 tags:
   - NoTags
 companies: []
-date: 2024-05-06 03:00:00
-lastmod: 2024-05-06 03:00:00
+date: 2014-05-26 21:00:00
+lastmod: 2014-05-26 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 தொகுப்புகள் பற்றிய புரிதல்: (Understanding of Collections)

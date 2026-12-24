@@ -14,6 +14,7 @@ date: 2006-10-19 03:00:00
 lastmod: 2006-10-19 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Here’s a clear and concise overview of **HTTP/HTML Status Codes**, categorized by their type. These are used in web development and APIs to represent the result of an HTTP request.
 

@@ -15,6 +15,7 @@ date: 2007-02-19 09:00:00
 lastmod: 2007-02-19 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Login view, login status, login name: 
 ஒரு மாஸ்டர் page உருவாக்கிக் கொள்ளவும். அதில் loginview, loginstatus loginname போன்ற control’களைச் சேர்க்கவும். மேலும் login செய்பவர் admin roleலாக இருப்பின் admin பக்கத்திற்கு உரிய linkயை loginview display செய்யும், மற்ற பயனர்களுக்கு அவர்களின் login name மற்றும் loginstatus போன்றவற்றை display செய்யும். அது பின்வருமாறு இருக்கும்.

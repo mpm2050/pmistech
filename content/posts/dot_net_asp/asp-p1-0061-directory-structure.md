@@ -15,6 +15,7 @@ date: 2007-01-17 18:00:00
 lastmod: 2007-01-17 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 ASP.Net Directory structure / ASP.Net கோப்புபிரிவுகளின் அமைப்பு
 ASP.NET பல இணையப் பக்கனகளைத் தனகத்தே கொண்டு இருப்பதால் அவற்றின் பயன்பாடு குறித்து சில கோப்பு அமைப்புகளை உருவாக்கி இருக்கிறோம். அவைகள் பின் வருமாறு இருக்கின்றன,

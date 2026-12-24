@@ -15,6 +15,7 @@ date: 2007-07-28 21:00:00
 lastmod: 2007-07-28 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 இந்த நிரல் மூலம் என்னும் tag கொண்ட உள்ளடக்கங்களை அதன் மீது click செய்யும் பொழுது மறையும்படி செய்யப்போகிறோம்.               
 

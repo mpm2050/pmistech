@@ -13,10 +13,11 @@ tags:
   - value
   - type
 companies: []
-date: 2024-03-12 18:00:00
-lastmod: 2024-03-12 18:00:00
+date: 2014-04-02 12:00:00
+lastmod: 2014-04-02 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 The stack is a place in the computer memory where all the variables that are declared and initialized before runtime are stored. The heap is the section of computer memory where all the variables created or initialized at runtime are stored.
 What are the memory segments?

@@ -15,6 +15,7 @@ date: 2006-11-20 18:00:00
 lastmod: 2006-11-20 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Now a days companies catch the customers through net is very simplest way to reach customers home. And making the website is simple task if we have money we can constract an internet website. But maintaining the site is very big task one. and updating the site to the current technologies is also a way to keeping the customers themselves.
 on the way we enter to the new topic which deals with one of the .net technologies; web application technology yes that is ASP.NET. First of all we know about the what are the coding model is available in ASP.NET.

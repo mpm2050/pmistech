@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-11-11 18:00:00
-lastmod: 2025-11-11 18:00:00
+date: 2025-10-06 12:00:00
+lastmod: 2025-10-06 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 Message-oriented middleware enables software components on the same or different

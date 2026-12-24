@@ -12,10 +12,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2025-07-11 12:00:00
-lastmod: 2025-07-11 12:00:00
+date: 2025-06-05 06:00:00
+lastmod: 2025-06-05 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 Recently, software systems evolved dramatically. Applications have to communicate

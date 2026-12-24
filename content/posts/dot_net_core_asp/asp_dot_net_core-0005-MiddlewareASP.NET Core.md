@@ -14,6 +14,7 @@ date: 2007-06-11 18:00:00
 lastmod: 2007-06-11 18:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 In **ASP.NET Core**, **middleware** is a fundamental concept used to handle HTTP requests and responses in a **pipeline-based architecture**.
 

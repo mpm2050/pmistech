@@ -11,10 +11,11 @@ tags:
   - reference
   - value
 companies: []
-date: 2023-08-15 12:00:00
-lastmod: 2023-08-15 12:00:00
+date: 2013-09-04 06:00:00
+lastmod: 2013-09-04 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 
 Like a non-abstract class, an abstract class must provide implementations of all members of the interfaces that are listed in the base class list of the class. However, an abstract class is permitted to map interface methods onto abstract methods. For example

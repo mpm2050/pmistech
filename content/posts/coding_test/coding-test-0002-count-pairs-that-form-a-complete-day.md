@@ -14,6 +14,7 @@ date: 2006-10-26 09:00:00
 lastmod: 2006-10-26 09:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 Given an integer array `hours` representing times in **hours**, return an integer denoting the number of pairs `i`, `j` where `i < j` and `hours[i] + hours[j]` forms a **complete day**.
 A **complete day** is defined as a time duration that is an **exact** **multiple** of 24 hours.

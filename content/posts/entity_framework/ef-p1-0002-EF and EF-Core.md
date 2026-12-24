@@ -14,6 +14,7 @@ date: 2007-06-26 06:00:00
 lastmod: 2007-06-26 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
+draft: true
 ---
 The **difference between Entity Framework (EF)** and **Entity Framework Core (EF Core)** is significant—both conceptually and technically. While they share similar goals (i.e., simplifying data access in .NET applications using ORM), they are **different frameworks** with different architectures and capabilities.
 
