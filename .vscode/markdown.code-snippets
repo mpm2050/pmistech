@@ -37,6 +37,13 @@
 ,"    file=\"DotNetCSharp/$1/Program.cs\""
 ,"    lang=\"csharp\""
 ,">}}"
+
+,"**Output:**"
+,"```plain"
+,""
+,"```"
+
+
     ],
     "description": "Insert Hugo GitHub File shortcode"
   }
