@@ -17,3 +17,22 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 draft: true
 ---
+
+
+using System.Collections;
+
+.NET provide set of general purpose of Collections
+
+1. ArrayList
+2. BitArray
+3. Hashtable
+4. Queue [FIFO]
+5. SortedList
+6. Stack [LIFO]
+7. StringCollections
+
+## Collections do
+
+- Store group of related objects
+- Syste.Collections has classes that managing the group of objects
+- System.Collections.Specialized name space

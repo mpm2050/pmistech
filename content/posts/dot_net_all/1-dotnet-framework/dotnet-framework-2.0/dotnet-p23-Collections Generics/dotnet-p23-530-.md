@@ -17,3 +17,21 @@ bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
 draft: true
 ---
+
+- Collections means holding more than objects which may same type or different type.
+
+## Classic approach
+
+- Holding more than one type is called arrays
+- Arrays not able to redeefine array size
+- To resolve this Collections are come in to C#
+
+## On Windows form
+
+- Window form maintains a collection of all controls using Controls property.
+- Controls property is type os ControlCollection.
+- ControlCollection defined in System.Windows.Forms.Control namespace
+
+
+
+
