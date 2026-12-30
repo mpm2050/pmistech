@@ -43,6 +43,12 @@ after using the using directive we can able to remove the fully qualified name.
 {{<github-code
     repo="mpm2050/pmistech-samplecodes"
     branch="main"
-    file="DotNetCSharp\dotnet-p16-355-v2\Program.cs"
+    file="DotNetCSharp/dotnet-p16-355-v2/Program.cs"
     lang="csharp"
 >}}
+
+## Alias for a namespace
+
+```plain
+using identifier = namespace;
+```
