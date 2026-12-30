@@ -14,7 +14,7 @@ date: 2007-10-20 06:00:00
 lastmod: 2007-10-20 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
-draft: true
+draft: false
 ---
 ## Class
 A class is a blueprint or template that defines the properties and behaviors of an object. It does not occupy memory until an object is created.  

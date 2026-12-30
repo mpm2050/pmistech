@@ -15,7 +15,7 @@ date: 2020-09-10 03:00:00
 lastmod: 2020-09-10 03:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
-draft: true
+draft: false
 ---
 
 - Collections means holding more than objects which may same type or different type.

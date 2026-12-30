@@ -14,7 +14,7 @@ date: 2007-10-27 12:00:00
 lastmod: 2007-10-27 12:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
-draft: true
+draft: false
 ---
 Abstraction hides implementation details and exposes only relevant functionalities, reducing complexity.
 ```csharp

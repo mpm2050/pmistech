@@ -14,7 +14,7 @@ date: 2007-11-18 06:00:00
 lastmod: 2007-11-18 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
-draft: true
+draft: false
 ---
 ## What?
 Properties act as wrappers around private fields, controlling access.

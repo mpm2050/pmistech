@@ -14,7 +14,7 @@ date: 2007-10-23 21:00:00
 lastmod: 2007-10-23 21:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
-draft: true
+draft: false
 ---
 ## What?
 - Encapsulation is the process of hiding data and exposing only necessary functionalities using class. 
