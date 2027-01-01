@@ -31,13 +31,19 @@
    ,"hugogithub": {
     "prefix": "hugogithub",
     "body": [
-"{{<github-code"
+      "**Syntax**"
+      ,""
+      ,"```plain"
+      ,""
+      ,"```"
+      ,""
+,"{{<github-code"
 ,"    repo=\"mpm2050/pmistech-samplecodes\""
 ,"    branch=\"main\""
 ,"    file=\"DotNetCSharp/$1/Program.cs\""
 ,"    lang=\"csharp\""
 ,">}}"
-
+,""
 ,"**Output:**"
 ,"```plain"
 ,""

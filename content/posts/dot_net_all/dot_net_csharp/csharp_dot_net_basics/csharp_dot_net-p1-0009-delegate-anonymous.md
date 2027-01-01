@@ -23,63 +23,36 @@ draft: true
 
 **Anonymous Method in C#**
 
-An **anonymous
-method** is a method **without a name**. It is used when you need a small
-piece of code only once, typically when passing a method as a delegate
+- An **anonymous method** is a method **without a name**. 
+- It is used when you need a small piece of code only once, typically when passing a method as a delegate
 argument.
-
-**Syntax**
-
-C#
-
-delegate(parameters)
-
-{
-
-// code
-
-};
 
 **Example**
 
-Without
-anonymous method:
+Without anonymous method:
 
-C#
+**Syntax**
 
-delegate
-void Display();
-
-class
-Program
-
+```plain
+delegate(parameters) 
 {
+  // code 
+};
+```
 
-static void
-Show()
+{{<github-code
+    repo="mpm2050/pmistech-samplecodes"
+    branch="main"
+    file="csharp_dot_net/csharp_dot_net-p1-0009/Program.cs"
+    lang="csharp"
+>}}
 
-{
+**Output:**
+```plain
 
-Console.WriteLine("Hello");
+```
 
-}
-
-static void
-Main()
-
-{
-
-Display d =
-Show;
-
-d();
-
-}
-
-}
-
-With
-anonymous method:
+With anonymous method:
 
 C#
 
