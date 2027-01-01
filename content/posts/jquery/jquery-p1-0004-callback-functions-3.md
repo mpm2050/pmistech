@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: jQuery Callback Functions
-description: இங்கு நாம் jQuery Callback Functions பற்றி அறிவோம்
+description: In this post We know about **jQuery Callback Functions**
 categories:
   - இணையம்
 tags:

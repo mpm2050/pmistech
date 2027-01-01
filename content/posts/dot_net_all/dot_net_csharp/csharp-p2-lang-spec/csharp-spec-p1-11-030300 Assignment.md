@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-030300 Assignment
-description: இங்கு நாம் 11-030300 Assignment பற்றி அறிவோம்
+description: In this post We know about **11-030300 Assignment**
 categories:
   - Dot Net
 tags:

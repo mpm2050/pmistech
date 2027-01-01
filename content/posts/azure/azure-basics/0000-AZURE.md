@@ -4,7 +4,7 @@ title: AZURE
 chapters:
   - AZURE
 subtitle: Popular Azure Services
-description: இங்கு நாம் Popular Azure Services பற்றி அறிவோம்
+description: In this post We know about **Popular Azure Services**
 categories:
   - Azure
 tags:

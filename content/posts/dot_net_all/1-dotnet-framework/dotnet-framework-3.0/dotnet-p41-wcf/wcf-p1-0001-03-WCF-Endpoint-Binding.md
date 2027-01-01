@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0001-03 Fundamental - EndPoint Binding
-description: இங்கு நாம் 0001-03 Fundamental - EndPoint Binding பற்றி அறிவோம்
+description: In this post We know about **0001-03 Fundamental - EndPoint Binding**
 categories:
   - WCF
 tags:

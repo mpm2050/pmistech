@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-150206 Groupby clauses
-description: இங்கு நாம் 07-150206 Groupby clauses பற்றி அறிவோம்
+description: In this post We know about **07-150206 Groupby clauses**
 categories:
   - Dot Net
 tags:

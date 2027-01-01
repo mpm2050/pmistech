@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Cookies
-description: இங்கு நாம் Cookies பற்றி அறிவோம்
+description: In this post We know about **Cookies**
 categories:
   - ASP.Net
 tags:

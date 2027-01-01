@@ -4,7 +4,7 @@ title: PM Developer
 chapters:
   - PM Developer
 subtitle: Senior C# Developer Checklist
-description: இங்கு நாம் Senior C# Developer Checklist பற்றி அறிவோம்
+description: In this post We know about **Senior C# Developer Checklist**
 categories:
   - Developer
 tags:

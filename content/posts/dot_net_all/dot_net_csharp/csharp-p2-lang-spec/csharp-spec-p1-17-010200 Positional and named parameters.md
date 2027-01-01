@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-010200 Positional and named parameters
-description: இங்கு நாம் 17-010200 Positional and named parameters பற்றி அறிவோம்
+description: In this post We know about **17-010200 Positional and named parameters**
 categories:
   - Dot Net
 tags:

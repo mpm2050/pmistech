@@ -4,7 +4,7 @@ title: Design Patterns
 chapters:
   - Design Patterns
 subtitle: Abstract Factory Design Pattern
-description: இங்கு நாம் Abstract Factory Design Pattern பற்றி அறிவோம்
+description: In this post We know about **Abstract Factory Design Pattern**
 categories:
   - Design Patterns
 tags:

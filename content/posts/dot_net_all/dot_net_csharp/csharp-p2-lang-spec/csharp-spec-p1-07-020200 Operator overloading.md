@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-020200 Operator overloading
-description: இங்கு நாம் 07-020200 Operator overloading பற்றி அறிவோம்
+description: In this post We know about **07-020200 Operator overloading**
 categories:
   - Dot Net
 tags:

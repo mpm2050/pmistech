@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: எ எஸ் பி டாட் நெட் 3.5 அறிமுகம்
-description: இங்கு நாம் எ எஸ் பி டாட் நெட் 3.5 அறிமுகம் பற்றி அறிவோம்
+description: In this post We know about **எ எஸ் பி டாட் நெட் 3.5 அறிமுகம்**
 categories:
   - ASP.Net
 tags:

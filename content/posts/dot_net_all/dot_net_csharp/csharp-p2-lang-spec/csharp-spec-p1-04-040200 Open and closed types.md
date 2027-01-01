@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-040200 Open and closed types
-description: இங்கு நாம் 04-040200 Open and closed types பற்றி அறிவோம்
+description: In this post We know about **04-040200 Open and closed types**
 categories:
   - Dot Net
 tags:

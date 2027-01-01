@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-091000 The is operator
-description: இங்கு நாம் 07-091000 The is operator பற்றி அறிவோம்
+description: In this post We know about **07-091000 The is operator**
 categories:
   - Dot Net
 tags:

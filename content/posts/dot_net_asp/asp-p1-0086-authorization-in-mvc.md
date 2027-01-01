@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Simple Authorization in MVC
-description: இங்கு நாம் Simple Authorization in MVC பற்றி அறிவோம்
+description: In this post We know about **Simple Authorization in MVC**
 categories:
   - ASP.Net
 tags:

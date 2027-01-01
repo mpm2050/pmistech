@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040000 Function members
-description: இங்கு நாம் 07-040000 Function members பற்றி அறிவோம்
+description: In this post We know about **07-040000 Function members**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-080000 Shift operators
-description: இங்கு நாம் 07-080000 Shift operators பற்றி அறிவோம்
+description: In this post We know about **07-080000 Shift operators**
 categories:
   - Dot Net
 tags:

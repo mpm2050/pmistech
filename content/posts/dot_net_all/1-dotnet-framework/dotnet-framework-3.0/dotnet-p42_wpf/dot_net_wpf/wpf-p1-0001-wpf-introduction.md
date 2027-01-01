@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0000. WPF Introduction
-description: இங்கு நாம் 0000. WPF Introduction பற்றி அறிவோம்
+description: In this post We know about **0000. WPF Introduction**
 categories:
   - Dot Net WPF
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: What is WCF
-description: இங்கு நாம் What is WCF பற்றி அறிவோம்
+description: In this post We know about **What is WCF**
 categories:
   - WCF
 tags:

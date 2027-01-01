@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-010500 Type parameter constraints
-description: இங்கு நாம் 10-010500 Type parameter constraints பற்றி அறிவோம்
+description: In this post We know about **10-010500 Type parameter constraints**
 categories:
   - Dot Net
 tags:

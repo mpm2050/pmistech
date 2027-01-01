@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-020000 Pointer types
-description: இங்கு நாம் 18-020000 Pointer types பற்றி அறிவோம்
+description: In this post We know about **18-020000 Pointer types**
 categories:
   - Dot Net
 tags:

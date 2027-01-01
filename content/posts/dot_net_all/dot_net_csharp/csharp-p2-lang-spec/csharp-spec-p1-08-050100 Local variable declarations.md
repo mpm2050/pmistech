@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-050100 Local variable declarations
-description: இங்கு நாம் 08-050100 Local variable declarations பற்றி அறிவோம்
+description: In this post We know about **08-050100 Local variable declarations**
 categories:
   - Dot Net
 tags:

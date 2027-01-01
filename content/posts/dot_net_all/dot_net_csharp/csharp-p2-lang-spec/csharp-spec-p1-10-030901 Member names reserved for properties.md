@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030901 Member names reserved for properties
-description: இங்கு நாம் 10-030901 Member names reserved for properties பற்றி அறிவோம்
+description: In this post We know about **10-030901 Member names reserved for properties**
 categories:
   - Dot Net
 tags:

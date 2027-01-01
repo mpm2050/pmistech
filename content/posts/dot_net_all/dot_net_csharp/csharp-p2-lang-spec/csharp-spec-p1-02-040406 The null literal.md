@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-040406 The null literal
-description: இங்கு நாம் 02-040406 The null literal பற்றி அறிவோம்
+description: In this post We know about **02-040406 The null literal**
 categories:
   - Dot Net
 tags:

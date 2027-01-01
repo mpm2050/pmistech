@@ -4,7 +4,7 @@ title: Software Security
 chapters:
   - Software Security
 subtitle: Authentication
-description: இங்கு நாம் Authentication பற்றி அறிவோம்
+description: In this post We know about **Authentication**
 categories:
   - Software Security
 tags:

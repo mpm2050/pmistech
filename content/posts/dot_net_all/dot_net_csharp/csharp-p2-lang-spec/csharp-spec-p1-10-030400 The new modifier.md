@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030400 The new modifier
-description: இங்கு நாம் 10-030400 The new modifier பற்றி அறிவோம்
+description: In this post We know about **10-030400 The new modifier**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0012   CREATE  Index
-description: இங்கு நாம் 0012   CREATE  Index பற்றி அறிவோம்
+description: In this post We know about **0012   CREATE  Index**
 categories:
   - SQL
 tags:

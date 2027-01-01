@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: C# Delegates
-description: இங்கு நாம் C# Delegates பற்றி அறிவோம்
+description: In this post We know about **C# Delegates**
 categories:
   - Dot Net
 tags:

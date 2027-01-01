@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-100100 Integer logical operators
-description: இங்கு நாம் 07-100100 Integer logical operators பற்றி அறிவோம்
+description: In this post We know about **07-100100 Integer logical operators**
 categories:
   - Dot Net
 tags:

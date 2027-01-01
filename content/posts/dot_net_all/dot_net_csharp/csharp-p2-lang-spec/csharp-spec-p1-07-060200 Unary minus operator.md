@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-060200 Unary minus operator
-description: இங்கு நாம் 07-060200 Unary minus operator பற்றி அறிவோம்
+description: In this post We know about **07-060200 Unary minus operator**
 categories:
   - Dot Net
 tags:

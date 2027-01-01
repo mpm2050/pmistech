@@ -4,7 +4,7 @@ title: Entity Framework
 chapters:
   - Entity Framework
 subtitle: Stored Procedure
-description: இங்கு நாம் Stored Procedure பற்றி அறிவோம்
+description: In this post We know about **Stored Procedure**
 categories:
   - Entity Framework
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-120000 The null coalescing operator
-description: இங்கு நாம் 07-120000 The null coalescing operator பற்றி அறிவோம்
+description: In this post We know about **07-120000 The null coalescing operator**
 categories:
   - Dot Net
 tags:

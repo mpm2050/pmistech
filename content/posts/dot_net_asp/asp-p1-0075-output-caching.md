@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Output Caching
-description: இங்கு நாம் Output Caching பற்றி அறிவோம்
+description: In this post We know about **Output Caching**
 categories:
   - ASP.Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-050100 Conditional compilation symbols
-description: இங்கு நாம் 02-050100 Conditional compilation symbols பற்றி அறிவோம்
+description: In this post We know about **02-050100 Conditional compilation symbols**
 categories:
   - Dot Net
 tags:

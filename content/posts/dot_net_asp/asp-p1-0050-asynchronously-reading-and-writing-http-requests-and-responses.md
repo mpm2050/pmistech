@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: 4.5 - Asynchronously Reading and Writing HTTP Requests and Responses
-description: இங்கு நாம் 4.5 - Asynchronously Reading and Writing HTTP Requests and Responses பற்றி அறிவோம்
+description: In this post We know about **4.5 - Asynchronously Reading and Writing HTTP Requests and Responses**
 categories:
   - ASP.Net
 tags:

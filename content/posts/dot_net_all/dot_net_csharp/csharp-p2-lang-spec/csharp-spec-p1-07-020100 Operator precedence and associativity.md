@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-020100 Operator precedence and associativity
-description: இங்கு நாம் 07-020100 Operator precedence and associativity பற்றி அறிவோம்
+description: In this post We know about **07-020100 Operator precedence and associativity**
 categories:
   - Dot Net
 tags:

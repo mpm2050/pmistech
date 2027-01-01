@@ -4,7 +4,7 @@ title: Design Patterns
 chapters:
   - Design Patterns
 subtitle: 0001 CQRS
-description: இங்கு நாம் 0001 CQRS பற்றி அறிவோம்
+description: In this post We know about **0001 CQRS**
 categories:
   - Design Patterns
 tags:

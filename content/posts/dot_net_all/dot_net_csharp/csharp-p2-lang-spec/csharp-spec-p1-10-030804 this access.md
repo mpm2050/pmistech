@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030804 this access
-description: இங்கு நாம் 10-030804 this access பற்றி அறிவோம்
+description: In this post We know about **10-030804 this access**
 categories:
   - Dot Net
 tags:

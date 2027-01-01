@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0022   IN Operator
-description: இங்கு நாம் 0022   IN Operator பற்றி அறிவோம்
+description: In this post We know about **0022   IN Operator**
 categories:
   - SQL
 tags:

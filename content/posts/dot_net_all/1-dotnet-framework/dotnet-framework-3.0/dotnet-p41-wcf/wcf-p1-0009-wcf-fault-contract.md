@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: WCF Fault Contract நிரல் பிழை ஒப்பந்தி
-description: இங்கு நாம் WCF Fault Contract நிரல் பிழை ஒப்பந்தி பற்றி அறிவோம்
+description: In this post We know about **WCF Fault Contract நிரல் பிழை ஒப்பந்தி**
 categories:
   - WCF
 tags:

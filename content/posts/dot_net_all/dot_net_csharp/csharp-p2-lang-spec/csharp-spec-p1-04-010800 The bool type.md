@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-010800 The bool type
-description: இங்கு நாம் 04-010800 The bool type பற்றி அறிவோம்
+description: In this post We know about **04-010800 The bool type**
 categories:
   - Dot Net
 tags:

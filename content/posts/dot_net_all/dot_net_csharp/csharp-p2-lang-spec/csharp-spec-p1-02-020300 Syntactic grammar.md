@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-020300 Syntactic grammar
-description: இங்கு நாம் 02-020300 Syntactic grammar பற்றி அறிவோம்
+description: In this post We know about **02-020300 Syntactic grammar**
 categories:
   - Dot Net
 tags:

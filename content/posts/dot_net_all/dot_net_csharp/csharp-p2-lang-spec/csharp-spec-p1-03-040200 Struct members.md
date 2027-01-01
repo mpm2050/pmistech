@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-040200 Struct members
-description: இங்கு நாம் 03-040200 Struct members பற்றி அறிவோம்
+description: In this post We know about **03-040200 Struct members**
 categories:
   - Dot Net
 tags:

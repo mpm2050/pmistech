@@ -4,7 +4,7 @@ title: ASP.Net
 chapters:
   - ASP.Net
 subtitle: ASP.NET 4.0 - Session state compression
-description: இங்கு நாம் ASP.NET 4.0 - Session state compression பற்றி அறிவோம்
+description: In this post We know about **ASP.NET 4.0 - Session state compression**
 categories:
   - SQL
 tags:

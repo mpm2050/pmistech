@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-030100 Value semantics
-description: இங்கு நாம் 11-030100 Value semantics பற்றி அறிவோம்
+description: In this post We know about **11-030100 Value semantics**
 categories:
   - Dot Net
 tags:

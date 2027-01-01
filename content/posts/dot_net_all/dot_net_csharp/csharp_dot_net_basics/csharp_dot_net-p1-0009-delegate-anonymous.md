@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: Anonymous Method in C#
-description: இங்கு நாம் Anonymous Method in C# பற்றி அறிவோம்
+description: In this post We know about **Anonymous Method in C#**
 categories:
   - Dot Net
 tags:

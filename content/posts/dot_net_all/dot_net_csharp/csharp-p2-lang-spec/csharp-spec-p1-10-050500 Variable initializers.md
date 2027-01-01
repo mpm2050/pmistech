@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-050500 Variable initializers
-description: இங்கு நாம் 10-050500 Variable initializers பற்றி அறிவோம்
+description: In this post We know about **10-050500 Variable initializers**
 categories:
   - Dot Net
 tags:

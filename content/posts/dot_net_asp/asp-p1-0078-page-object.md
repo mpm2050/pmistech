@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Page object
-description: இங்கு நாம் Page object பற்றி அறிவோம்
+description: In this post We know about **Page object**
 categories:
   - ASP.Net
 tags:

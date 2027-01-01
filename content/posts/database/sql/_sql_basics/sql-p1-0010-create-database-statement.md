@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0010   CREATE  DATABASE Statement
-description: இங்கு நாம் 0010   CREATE  DATABASE Statement பற்றி அறிவோம்
+description: In this post We know about **0010   CREATE  DATABASE Statement**
 categories:
   - SQL
 tags:

@@ -4,7 +4,7 @@ title: SQL
 chapters:
   - SQL
 subtitle: Normalization
-description: இங்கு நாம் Normalization பற்றி அறிவோம்
+description: In this post We know about **Normalization**
 categories:
   - Technical Questions
 tags:

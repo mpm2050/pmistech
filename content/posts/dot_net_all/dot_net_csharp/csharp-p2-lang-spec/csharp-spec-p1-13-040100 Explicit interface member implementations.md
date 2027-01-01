@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-040100 Explicit interface member implementations
-description: இங்கு நாம் 13-040100 Explicit interface member implementations பற்றி அறிவோம்
+description: In this post We know about **13-040100 Explicit interface member implementations**
 categories:
   - Dot Net
 tags:

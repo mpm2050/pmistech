@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-030800 Constructors
-description: இங்கு நாம் 11-030800 Constructors பற்றி அறிவோம்
+description: In this post We know about **11-030800 Constructors**
 categories:
   - Dot Net
 tags:

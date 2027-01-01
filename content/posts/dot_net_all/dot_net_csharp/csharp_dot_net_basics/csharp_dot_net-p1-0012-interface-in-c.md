@@ -4,7 +4,7 @@ title: CSharp
 chapters:
   - CSharp
 subtitle: Explain what is an Interface in C#
-description: இங்கு நாம் Explain what is an Interface in C# பற்றி அறிவோம்
+description: In this post We know about **Explain what is an Interface in C#**
 categories:
   - Dot Net
 tags:

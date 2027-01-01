@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030100 The instance type
-description: இங்கு நாம் 10-030100 The instance type பற்றி அறிவோம்
+description: In this post We know about **10-030100 The instance type**
 categories:
   - Dot Net
 tags:

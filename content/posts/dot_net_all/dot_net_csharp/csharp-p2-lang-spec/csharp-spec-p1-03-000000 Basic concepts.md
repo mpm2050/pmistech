@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-000000 Basic concepts
-description: இங்கு நாம் 03-000000 Basic concepts பற்றி அறிவோம்
+description: In this post We know about **03-000000 Basic concepts**
 categories:
   - Dot Net
 tags:

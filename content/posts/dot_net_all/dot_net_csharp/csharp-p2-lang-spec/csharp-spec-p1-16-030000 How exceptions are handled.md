@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 16-030000 How exceptions are handled
-description: இங்கு நாம் 16-030000 How exceptions are handled பற்றி அறிவோம்
+description: In this post We know about **16-030000 How exceptions are handled**
 categories:
   - Dot Net
 tags:

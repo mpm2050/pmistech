@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-040600 Interface re-implementation
-description: இங்கு நாம் 13-040600 Interface re-implementation பற்றி அறிவோம்
+description: In this post We know about **13-040600 Interface re-implementation**
 categories:
   - Dot Net
 tags:

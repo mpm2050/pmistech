@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-050000 Atomicity of variable references
-description: இங்கு நாம் 05-050000 Atomicity of variable references பற்றி அறிவோம்
+description: In this post We know about **05-050000 Atomicity of variable references**
 categories:
   - Dot Net
 tags:

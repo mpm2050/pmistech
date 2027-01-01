@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: Endponts
-description: இங்கு நாம் Endponts பற்றி அறிவோம்
+description: In this post We know about **Endponts**
 categories:
   - WCF
   - நூல்கள்

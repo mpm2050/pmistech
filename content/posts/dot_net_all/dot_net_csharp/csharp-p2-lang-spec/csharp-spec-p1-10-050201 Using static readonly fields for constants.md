@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-050201 Using static readonly fields for constants
-description: இங்கு நாம் 10-050201 Using static readonly fields for constants பற்றி அறிவோம்
+description: In this post We know about **10-050201 Using static readonly fields for constants**
 categories:
   - Dot Net
 tags:

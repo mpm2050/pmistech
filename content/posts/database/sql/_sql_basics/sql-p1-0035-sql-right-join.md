@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0035 RIGHT JOIN
-description: இங்கு நாம் 0035 RIGHT JOIN பற்றி அறிவோம்
+description: In this post We know about **0035 RIGHT JOIN**
 categories:
   - SQL
 tags:

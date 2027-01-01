@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 01-110000 Delegates
-description: இங்கு நாம் 01-110000 Delegates பற்றி அறிவோம்
+description: In this post We know about **01-110000 Delegates**
 categories:
   - Dot Net
 tags:

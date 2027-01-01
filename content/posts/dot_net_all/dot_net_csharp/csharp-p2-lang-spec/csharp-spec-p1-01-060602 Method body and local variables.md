@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 01-060602 Method body and local variables
-description: இங்கு நாம் 01-060602 Method body and local variables பற்றி அறிவோம்
+description: In this post We know about **01-060602 Method body and local variables**
 categories:
   - Dot Net
 tags:

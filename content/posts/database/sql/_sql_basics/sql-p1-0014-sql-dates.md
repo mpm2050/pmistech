@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0014 Dates
-description: இங்கு நாம் 0014 Dates பற்றி அறிவோம்
+description: In this post We know about **0014 Dates**
 categories:
   - SQL
 tags:

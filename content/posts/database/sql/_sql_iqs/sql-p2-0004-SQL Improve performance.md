@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: SQL performance
-description: இங்கு நாம் SQL performance பற்றி அறிவோம்
+description: In this post We know about **SQL performance**
 categories:
   - SQL
 tags:

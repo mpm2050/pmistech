@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0007 WPF Dependency properties
-description: இங்கு நாம் 0007 WPF Dependency properties பற்றி அறிவோம்
+description: In this post We know about **0007 WPF Dependency properties**
 categories:
   - Dot Net WPF
 tags:

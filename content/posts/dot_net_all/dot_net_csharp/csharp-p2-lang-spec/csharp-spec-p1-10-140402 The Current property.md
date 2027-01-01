@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-140402 The Current property
-description: இங்கு நாம் 10-140402 The Current property பற்றி அறிவோம்
+description: In this post We know about **10-140402 The Current property**
 categories:
   - Dot Net
 tags:

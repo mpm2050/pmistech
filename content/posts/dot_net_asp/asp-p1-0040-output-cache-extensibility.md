@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: 4.0 - Output cache extensibility
-description: இங்கு நாம் 4.0 - Output cache extensibility பற்றி அறிவோம்
+description: In this post We know about **4.0 - Output cache extensibility**
 categories:
   - ASP.Net
 tags:

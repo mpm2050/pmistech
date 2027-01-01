@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: HTML controls
-description: இங்கு நாம் HTML controls பற்றி அறிவோம்
+description: In this post We know about **HTML controls**
 categories:
   - ASP.Net
 tags:

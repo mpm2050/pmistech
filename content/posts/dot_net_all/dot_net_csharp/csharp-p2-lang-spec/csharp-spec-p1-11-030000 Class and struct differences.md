@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-030000 Class and struct differences
-description: இங்கு நாம் 11-030000 Class and struct differences பற்றி அறிவோம்
+description: In this post We know about **11-030000 Class and struct differences**
 categories:
   - Dot Net
 tags:

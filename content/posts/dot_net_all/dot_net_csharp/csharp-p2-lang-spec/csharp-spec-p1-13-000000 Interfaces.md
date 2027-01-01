@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-000000 Interfaces
-description: இங்கு நாம் 13-000000 Interfaces பற்றி அறிவோம்
+description: In this post We know about **13-000000 Interfaces**
 categories:
   - Dot Net
 tags:

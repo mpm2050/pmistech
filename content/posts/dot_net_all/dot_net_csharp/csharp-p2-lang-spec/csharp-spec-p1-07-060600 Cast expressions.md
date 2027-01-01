@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-060600 Cast expressions
-description: இங்கு நாம் 07-060600 Cast expressions பற்றி அறிவோம்
+description: In this post We know about **07-060600 Cast expressions**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-031000 Static constructors
-description: இங்கு நாம் 11-031000 Static constructors பற்றி அறிவோம்
+description: In this post We know about **11-031000 Static constructors**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Entity Framework
 chapters:
   - Entity Framework
 subtitle: Normalization
-description: இங்கு நாம் Normalization பற்றி அறிவோம்
+description: In this post We know about **Normalization**
 categories:
   - Entity Framework
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 01-090000 Interfaces
-description: இங்கு நாம் 01-090000 Interfaces பற்றி அறிவோம்
+description: In this post We know about **01-090000 Interfaces**
 categories:
   - Dot Net
 tags:

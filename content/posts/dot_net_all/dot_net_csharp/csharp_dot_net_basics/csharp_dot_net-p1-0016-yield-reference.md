@@ -4,7 +4,7 @@ title: CSharp
 chapters:
   - CSharp
 subtitle: yield (C# Reference)
-description: இங்கு நாம் yield (C# Reference) பற்றி அறிவோம்
+description: In this post We know about **yield (C# Reference)**
 categories:
   - Dot Net
 tags:

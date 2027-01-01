@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-010000 Unsafe contexts
-description: இங்கு நாம் 18-010000 Unsafe contexts பற்றி அறிவோம்
+description: In this post We know about **18-010000 Unsafe contexts**
 categories:
   - Dot Net
 tags:

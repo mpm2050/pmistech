@@ -4,7 +4,7 @@ title: node js
 chapters:
   - nodejs
 subtitle: yarn important commands
-description: இங்கு நாம் yarn important commands பற்றி அறிவோம்
+description: In this post We know about **yarn important commands**
 categories:
   - nodejs
 tags:

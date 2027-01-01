@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: SQL  Department-wise Hike using query
-description: இங்கு நாம் SQL  Department-wise Hike using query பற்றி அறிவோம்
+description: In this post We know about **SQL  Department-wise Hike using query**
 categories:
   - SQL
 tags:

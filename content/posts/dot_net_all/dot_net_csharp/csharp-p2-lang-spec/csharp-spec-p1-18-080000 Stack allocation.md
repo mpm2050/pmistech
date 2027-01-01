@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-080000 Stack allocation
-description: இங்கு நாம் 18-080000 Stack allocation பற்றி அறிவோம்
+description: In this post We know about **18-080000 Stack allocation**
 categories:
   - Dot Net
 tags:

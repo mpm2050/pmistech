@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Unique
-description: இங்கு நாம் Unique பற்றி அறிவோம்
+description: In this post We know about **Unique**
 categories:
   - SQL
 tags:

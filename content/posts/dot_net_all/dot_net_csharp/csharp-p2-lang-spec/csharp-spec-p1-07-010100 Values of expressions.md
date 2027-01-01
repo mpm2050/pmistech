@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-010100 Values of expressions
-description: இங்கு நாம் 07-010100 Values of expressions பற்றி அறிவோம்
+description: In this post We know about **07-010100 Values of expressions**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: JTABLE click event
-description: இங்கு நாம் JTABLE click event பற்றி அறிவோம்
+description: In this post We know about **JTABLE click event**
 categories:
   - நெட்
 tags:

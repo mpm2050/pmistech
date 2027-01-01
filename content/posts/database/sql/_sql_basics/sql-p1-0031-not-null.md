@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0031   NOT NULL
-description: இங்கு நாம் 0031   NOT NULL பற்றி அறிவோம்
+description: In this post We know about **0031   NOT NULL**
 categories:
   - SQL
 tags:

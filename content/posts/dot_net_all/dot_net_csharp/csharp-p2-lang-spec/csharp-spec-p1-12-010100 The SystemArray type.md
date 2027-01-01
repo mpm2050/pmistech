@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-010100 The SystemArray type
-description: இங்கு நாம் 12-010100 The SystemArray type பற்றி அறிவோம்
+description: In this post We know about **12-010100 The SystemArray type**
 categories:
   - Dot Net
 tags:

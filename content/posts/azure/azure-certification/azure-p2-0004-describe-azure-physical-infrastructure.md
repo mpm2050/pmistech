@@ -4,7 +4,7 @@ title: Azure 2
 chapters:
   - Azure 2
 subtitle: Physical infrastructure
-description: இங்கு நாம் Physical infrastructure பற்றி அறிவோம்
+description: In this post We know about **Physical infrastructure**
 categories:
   - AZURE
 tags:

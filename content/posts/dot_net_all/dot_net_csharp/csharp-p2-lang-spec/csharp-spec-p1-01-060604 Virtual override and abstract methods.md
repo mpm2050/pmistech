@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 01-060604 Virtual override and abstract methods
-description: இங்கு நாம் 01-060604 Virtual override and abstract methods பற்றி அறிவோம்
+description: In this post We know about **01-060604 Virtual override and abstract methods**
 categories:
   - Dot Net
 tags:

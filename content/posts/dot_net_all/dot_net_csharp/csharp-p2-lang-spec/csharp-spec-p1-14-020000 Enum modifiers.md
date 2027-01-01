@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 14-020000 Enum modifiers
-description: இங்கு நாம் 14-020000 Enum modifiers பற்றி அறிவோம்
+description: In this post We know about **14-020000 Enum modifiers**
 categories:
   - Dot Net
 tags:

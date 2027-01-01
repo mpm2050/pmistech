@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0044 UNIQUE
-description: இங்கு நாம் 0044 UNIQUE பற்றி அறிவோம்
+description: In this post We know about **0044 UNIQUE**
 categories:
   - SQL
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-040200 Uniqueness of implemented interfaces
-description: இங்கு நாம் 13-040200 Uniqueness of implemented interfaces பற்றி அறிவோம்
+description: In this post We know about **13-040200 Uniqueness of implemented interfaces**
 categories:
   - Dot Net
 tags:

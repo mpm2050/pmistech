@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: ASHX Handler
-description: இங்கு நாம் ASHX Handler பற்றி அறிவோம்
+description: In this post We know about **ASHX Handler**
 categories:
   - ASP.Net
 tags:

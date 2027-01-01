@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-030100 Line terminators
-description: இங்கு நாம் 02-030100 Line terminators பற்றி அறிவோம்
+description: In this post We know about **02-030100 Line terminators**
 categories:
   - Dot Net
 tags:

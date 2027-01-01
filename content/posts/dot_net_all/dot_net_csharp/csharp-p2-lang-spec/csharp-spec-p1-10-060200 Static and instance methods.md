@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-060200 Static and instance methods
-description: இங்கு நாம் 10-060200 Static and instance methods பற்றி அறிவோம்
+description: In this post We know about **10-060200 Static and instance methods**
 categories:
   - Dot Net
 tags:

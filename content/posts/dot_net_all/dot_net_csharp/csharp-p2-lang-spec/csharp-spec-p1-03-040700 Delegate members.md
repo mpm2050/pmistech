@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-040700 Delegate members
-description: இங்கு நாம் 03-040700 Delegate members பற்றி அறிவோம்
+description: In this post We know about **03-040700 Delegate members**
 categories:
   - Dot Net
 tags:

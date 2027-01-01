@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-040000 Array members
-description: இங்கு நாம் 12-040000 Array members பற்றி அறிவோம்
+description: In this post We know about **12-040000 Array members**
 categories:
   - Dot Net
 tags:

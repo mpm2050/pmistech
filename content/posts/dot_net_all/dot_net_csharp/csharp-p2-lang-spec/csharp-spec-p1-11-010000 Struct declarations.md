@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-010000 Struct declarations
-description: இங்கு நாம் 11-010000 Struct declarations பற்றி அறிவோம்
+description: In this post We know about **11-010000 Struct declarations**
 categories:
   - Dot Net
 tags:

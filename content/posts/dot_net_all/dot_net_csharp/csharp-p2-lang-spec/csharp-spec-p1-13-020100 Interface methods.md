@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-020100 Interface methods
-description: இங்கு நாம் 13-020100 Interface methods பற்றி அறிவோம்
+description: In this post We know about **13-020100 Interface methods**
 categories:
   - Dot Net
 tags:

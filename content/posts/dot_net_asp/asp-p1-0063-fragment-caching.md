@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Fragment Caching
-description: இங்கு நாம் Fragment Caching பற்றி அறிவோம்
+description: In this post We know about **Fragment Caching**
 categories:
   - ASP.Net
 tags:

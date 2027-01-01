@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Temp Table
-description: இங்கு நாம் Temp Table பற்றி அறிவோம்
+description: In this post We know about **Temp Table**
 categories:
   - SQL
 tags:

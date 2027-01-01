@@ -4,7 +4,7 @@ title: MQL
 chapters:
   - MQL
 subtitle: Ccreate a MySQL database and set privileges to a user]
-description: இங்கு நாம் Ccreate a MySQL database and set privileges to a user] பற்றி அறிவோம்
+description: In this post We know about **Ccreate a MySQL database and set privileges to a user]**
 categories:
   - புகைப்படம்
 tags:

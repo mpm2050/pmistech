@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-050502 Extension method invocations
-description: இங்கு நாம் 07-050502 Extension method invocations பற்றி அறிவோம்
+description: In this post We know about **07-050502 Extension method invocations**
 categories:
   - Dot Net
 tags:

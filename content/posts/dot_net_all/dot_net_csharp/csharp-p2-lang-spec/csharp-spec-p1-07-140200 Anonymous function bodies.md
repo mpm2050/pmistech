@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-140200 Anonymous function bodies
-description: இங்கு நாம் 07-140200 Anonymous function bodies பற்றி அறிவோம்
+description: In this post We know about **07-140200 Anonymous function bodies**
 categories:
   - Dot Net
 tags:

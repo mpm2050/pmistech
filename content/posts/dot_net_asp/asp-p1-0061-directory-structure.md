@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Directory structure
-description: இங்கு நாம் Directory structure பற்றி அறிவோம்
+description: In this post We know about **Directory structure**
 categories:
   - ASP.Net
 tags:

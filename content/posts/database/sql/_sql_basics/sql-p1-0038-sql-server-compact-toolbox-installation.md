@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0038 Server Compact toolbox - Installation
-description: இங்கு நாம் 0038 Server Compact toolbox - Installation பற்றி அறிவோம்
+description: In this post We know about **0038 Server Compact toolbox - Installation**
 categories:
   - SQL
 tags:

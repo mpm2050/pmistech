@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Request Object
-description: இங்கு நாம் Request Object பற்றி அறிவோம்
+description: In this post We know about **Request Object**
 categories:
   - ASP.Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 14-040000 The SystemEnum type
-description: இங்கு நாம் 14-040000 The SystemEnum type பற்றி அறிவோம்
+description: In this post We know about **14-040000 The SystemEnum type**
 categories:
   - Dot Net
 tags:

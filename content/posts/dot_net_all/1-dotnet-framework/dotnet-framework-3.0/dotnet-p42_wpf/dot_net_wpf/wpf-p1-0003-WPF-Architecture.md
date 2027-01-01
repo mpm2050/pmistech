@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0003. WPF Architecture
-description: இங்கு நாம் 0003. WPF Architecture பற்றி அறிவோம்
+description: In this post We know about **0003. WPF Architecture**
 categories:
   - Dot Net WPF
 tags:

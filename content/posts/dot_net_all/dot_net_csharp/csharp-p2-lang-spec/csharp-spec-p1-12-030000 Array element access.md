@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-030000 Array element access
-description: இங்கு நாம் 12-030000 Array element access பற்றி அறிவோம்
+description: In this post We know about **12-030000 Array element access**
 categories:
   - Dot Net
 tags:

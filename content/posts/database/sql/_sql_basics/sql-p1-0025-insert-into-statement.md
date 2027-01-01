@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0025 INSERT INTO Statement
-description: இங்கு நாம் 0025 INSERT INTO Statement பற்றி அறிவோம்
+description: In this post We know about **0025 INSERT INTO Statement**
 categories:
   - SQL
 tags:

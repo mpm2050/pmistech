@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-010000 Class declarations
-description: இங்கு நாம் 10-010000 Class declarations பற்றி அறிவோம்
+description: In this post We know about **10-010000 Class declarations**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 16-000000 Exceptions
-description: இங்கு நாம் 16-000000 Exceptions பற்றி அறிவோம்
+description: In this post We know about **16-000000 Exceptions**
 categories:
   - Dot Net
 tags:

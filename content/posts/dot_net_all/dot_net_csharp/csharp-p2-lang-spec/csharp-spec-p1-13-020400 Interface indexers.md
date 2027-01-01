@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-020400 Interface indexers
-description: இங்கு நாம் 13-020400 Interface indexers பற்றி அறிவோம்
+description: In this post We know about **13-020400 Interface indexers**
 categories:
   - Dot Net
 tags:

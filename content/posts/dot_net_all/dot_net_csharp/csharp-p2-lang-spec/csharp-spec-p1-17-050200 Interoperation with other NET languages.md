@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-050200 Interoperation with other NET languages
-description: இங்கு நாம் 17-050200 Interoperation with other NET languages பற்றி அறிவோம்
+description: In this post We know about **17-050200 Interoperation with other NET languages**
 categories:
   - Dot Net
 tags:

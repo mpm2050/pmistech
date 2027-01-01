@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-050000 Attributes for Interoperation
-description: இங்கு நாம் 17-050000 Attributes for Interoperation பற்றி அறிவோம்
+description: In this post We know about **17-050000 Attributes for Interoperation**
 categories:
   - Dot Net
 tags:

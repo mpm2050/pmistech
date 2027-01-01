@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Data Controls 2
-description: இங்கு நாம் Data Controls 2 பற்றி அறிவோம்
+description: In this post We know about **Data Controls 2**
 categories:
   - ASP.Net
 tags:

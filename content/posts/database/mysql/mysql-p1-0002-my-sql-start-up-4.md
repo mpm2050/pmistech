@@ -4,7 +4,7 @@ title: My sql start up
 chapters:
   - My sql start up
 subtitle: My sql start up
-description: இங்கு நாம்  பற்றி அறிவோம்
+description: In this post We know about ****
 categories:
   - புகைப்படம்
 tags:

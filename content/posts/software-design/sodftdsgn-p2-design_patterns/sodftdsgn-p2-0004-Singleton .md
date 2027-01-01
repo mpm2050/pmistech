@@ -4,7 +4,7 @@ title: Design Patterns
 chapters:
   - Design Patterns
 subtitle: 0004 Singleton
-description: இங்கு நாம் 0004 Singleton பற்றி அறிவோம்
+description: In this post We know about **0004 Singleton**
 categories:
   - Design Patterns
 tags:

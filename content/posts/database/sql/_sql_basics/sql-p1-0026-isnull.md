@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0026 isnull()
-description: இங்கு நாம் 0026 isnull() பற்றி அறிவோம்
+description: In this post We know about **0026 isnull()**
 categories:
   - SQL
 tags:

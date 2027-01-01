@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0016 Drop
-description: இங்கு நாம் 0016 Drop பற்றி அறிவோம்
+description: In this post We know about **0016 Drop**
 categories:
   - SQL
 tags:

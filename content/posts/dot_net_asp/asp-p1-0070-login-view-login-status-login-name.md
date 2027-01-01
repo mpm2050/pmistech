@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Login view, login status, login name
-description: இங்கு நாம் Login view, login status, login name பற்றி அறிவோம்
+description: In this post We know about **Login view, login status, login name**
 categories:
   - ASP.Net
 tags:

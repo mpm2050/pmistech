@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-180000 Constant expressions
-description: இங்கு நாம் 07-180000 Constant expressions பற்றி அறிவோம்
+description: In this post We know about **07-180000 Constant expressions**
 categories:
   - Dot Net
 tags:

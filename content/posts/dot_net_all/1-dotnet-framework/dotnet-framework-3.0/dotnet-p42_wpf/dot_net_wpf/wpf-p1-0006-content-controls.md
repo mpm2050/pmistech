@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0004. WPF Content & Controls
-description: இங்கு நாம் 0004. WPF Content & Controls பற்றி அறிவோம்
+description: In this post We know about **0004. WPF Content & Controls**
 categories:
   - Dot Net WPF
 tags:

@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: 0006. Constructor and Destructor
-description: இங்கு நாம் 0006. Constructor and Destructor பற்றி அறிவோம்
+description: In this post We know about **0006. Constructor and Destructor**
 categories:
   - OOPs
 tags:

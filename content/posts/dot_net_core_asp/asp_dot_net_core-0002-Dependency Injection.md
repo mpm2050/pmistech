@@ -4,7 +4,7 @@ title: Dot Net ASP.Net Core
 chapters:
   - ASP.Net Core
 subtitle: Dependency Injection
-description: இங்கு நாம் Dependency Injection பற்றி அறிவோம்
+description: In this post We know about **Dependency Injection**
 categories:
   - ASP.Net Core
 tags:

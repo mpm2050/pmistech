@@ -4,7 +4,7 @@ title: AZURE
 chapters:
   - AZURE
 subtitle: Azure CI/CD
-description: இங்கு நாம் Azure CI/CD பற்றி அறிவோம்
+description: In this post We know about **Azure CI/CD**
 categories:
   - AZURE
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-020100 Statement lists
-description: இங்கு நாம் 08-020100 Statement lists பற்றி அறிவோம்
+description: In this post We know about **08-020100 Statement lists**
 categories:
   - Dot Net
 tags:

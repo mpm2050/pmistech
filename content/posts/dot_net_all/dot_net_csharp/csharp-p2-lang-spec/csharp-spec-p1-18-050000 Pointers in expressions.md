@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-050000 Pointers in expressions
-description: இங்கு நாம் 18-050000 Pointers in expressions பற்றி அறிவோம்
+description: In this post We know about **18-050000 Pointers in expressions**
 categories:
   - Dot Net
 tags:

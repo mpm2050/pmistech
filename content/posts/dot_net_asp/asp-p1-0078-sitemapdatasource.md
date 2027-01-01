@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: SitemapDataSource
-description: இங்கு நாம் SitemapDataSource பற்றி அறிவோம்
+description: In this post We know about **SitemapDataSource**
 categories:
   - ASP.Net
 tags:

@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: State Management View State
-description: இங்கு நாம் State Management View State பற்றி அறிவோம்
+description: In this post We know about **State Management View State**
 categories:
   - ASP.Net
 tags:

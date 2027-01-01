@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: AJAX server controls
-description: இங்கு நாம் AJAX server controls பற்றி அறிவோம்
+description: In this post We know about **AJAX server controls**
 categories:
   - ASP.Net
 tags:

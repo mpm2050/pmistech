@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: AccessDataSource
-description: இங்கு நாம் AccessDataSource பற்றி அறிவோம்
+description: In this post We know about **AccessDataSource**
 categories:
   - ASP.Net
 tags:

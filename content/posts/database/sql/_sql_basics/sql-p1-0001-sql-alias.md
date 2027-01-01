@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0001 Alias
-description: இங்கு நாம் 0001 Alias பற்றி அறிவோம்
+description: In this post We know about **0001 Alias**
 categories:
   - SQL
 tags:

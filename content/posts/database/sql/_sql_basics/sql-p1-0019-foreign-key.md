@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0019FOREIGN KEY
-description: இங்கு நாம் 0019FOREIGN KEY பற்றி அறிவோம்
+description: In this post We know about **0019FOREIGN KEY**
 categories:
   - SQL
 tags:

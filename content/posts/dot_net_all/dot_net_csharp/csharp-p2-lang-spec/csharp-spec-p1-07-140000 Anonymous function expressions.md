@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-140000 Anonymous function expressions
-description: இங்கு நாம் 07-140000 Anonymous function expressions பற்றி அறிவோம்
+description: In this post We know about **07-140000 Anonymous function expressions**
 categories:
   - Dot Net
 tags:

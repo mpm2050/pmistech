@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: jQuery Events
-description: இங்கு நாம் jQuery Events பற்றி அறிவோம்
+description: In this post We know about **jQuery Events**
 categories:
   - இணையம்
 tags:

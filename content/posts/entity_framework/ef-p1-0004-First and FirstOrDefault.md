@@ -4,7 +4,7 @@ title: Entity Framework
 chapters:
   - Entity Framework
 subtitle: 0004 FirstOrDefault() First()
-description: இங்கு நாம் 0004 FirstOrDefault() First() பற்றி அறிவோம்
+description: In this post We know about **0004 FirstOrDefault() First()**
 categories:
   - Entity Framework
 tags:

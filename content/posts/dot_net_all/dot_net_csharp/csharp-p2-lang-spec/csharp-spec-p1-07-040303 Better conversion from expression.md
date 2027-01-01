@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040303 Better conversion from expression
-description: இங்கு நாம் 07-040303 Better conversion from expression பற்றி அறிவோம்
+description: In this post We know about **07-040303 Better conversion from expression**
 categories:
   - Dot Net
 tags:

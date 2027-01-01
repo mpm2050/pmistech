@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: WCF vs Web Services
-description: இங்கு நாம் WCF vs Web Services பற்றி அறிவோம்
+description: In this post We know about **WCF vs Web Services**
 categories:
   - WCF
   - நூல்கள்

@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Dot Net ASP.Net
-description: இங்கு நாம்  பற்றி அறிவோம்
+description: In this post We know about ****
 categories:
   - ASP.Net
 tags:

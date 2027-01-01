@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0002. WPF Overview
-description: இங்கு நாம் 0002. WPF Overview பற்றி அறிவோம்
+description: In this post We know about **0002. WPF Overview**
 categories:
   - Dot Net WPF
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-030100 Compilation of an attribute
-description: இங்கு நாம் 17-030100 Compilation of an attribute பற்றி அறிவோம்
+description: In this post We know about **17-030100 Compilation of an attribute**
 categories:
   - Dot Net
 tags:

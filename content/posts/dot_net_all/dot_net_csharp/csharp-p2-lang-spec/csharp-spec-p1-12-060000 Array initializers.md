@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-060000 Array initializers
-description: இங்கு நாம் 12-060000 Array initializers பற்றி அறிவோம்
+description: In this post We know about **12-060000 Array initializers**
 categories:
   - Dot Net
 tags:

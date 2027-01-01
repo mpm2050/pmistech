@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0006 BETWEEN Operator
-description: இங்கு நாம் 0006 BETWEEN Operator பற்றி அறிவோம்
+description: In this post We know about **0006 BETWEEN Operator**
 categories:
   - SQL
 tags:

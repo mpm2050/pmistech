@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Navigation Controls - உலவிகள்
-description: இங்கு நாம் Navigation Controls - உலவிகள் பற்றி அறிவோம்
+description: In this post We know about **Navigation Controls - உலவிகள்**
 categories:
   - ASP.Net
 tags:

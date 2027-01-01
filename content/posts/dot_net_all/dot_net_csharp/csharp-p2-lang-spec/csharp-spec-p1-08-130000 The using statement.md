@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-130000 The using statement
-description: இங்கு நாம் 08-130000 The using statement பற்றி அறிவோம்
+description: In this post We know about **08-130000 The using statement**
 categories:
   - Dot Net
 tags:

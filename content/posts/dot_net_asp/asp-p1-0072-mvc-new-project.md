@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: MVC புதிய நிரல் திட்டம்
-description: இங்கு நாம் MVC புதிய நிரல் திட்டம் பற்றி அறிவோம்
+description: In this post We know about **MVC புதிய நிரல் திட்டம்**
 categories:
   - ASP.Net
 tags:

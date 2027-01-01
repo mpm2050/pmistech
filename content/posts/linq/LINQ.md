@@ -4,7 +4,7 @@ title: LINQ
 chapters:
   - LINQ
 subtitle: How to fix the error LINQ to Entities
-description: இங்கு நாம் How to fix the error LINQ to Entities பற்றி அறிவோம்
+description: In this post We know about **How to fix the error LINQ to Entities**
 categories:
   - புகைப்படம்
 tags:

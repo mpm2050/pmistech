@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-070200 Accessors
-description: இங்கு நாம் 10-070200 Accessors பற்றி அறிவோம்
+description: In this post We know about **10-070200 Accessors**
 categories:
   - Dot Net
 tags:

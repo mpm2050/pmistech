@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-050700 This access
-description: இங்கு நாம் 07-050700 This access பற்றி அறிவோம்
+description: In this post We know about **07-050700 This access**
 categories:
   - Dot Net
 tags:

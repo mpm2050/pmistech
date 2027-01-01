@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 09-010000 Compilation units
-description: இங்கு நாம் 09-010000 Compilation units பற்றி அறிவோம்
+description: In this post We know about **09-010000 Compilation units**
 categories:
   - Dot Net
 tags:

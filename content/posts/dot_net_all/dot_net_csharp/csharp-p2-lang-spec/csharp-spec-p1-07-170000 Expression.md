@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-170000 Expression
-description: இங்கு நாம் 07-170000 Expression பற்றி அறிவோம்
+description: In this post We know about **07-170000 Expression**
 categories:
   - Dot Net
 tags:

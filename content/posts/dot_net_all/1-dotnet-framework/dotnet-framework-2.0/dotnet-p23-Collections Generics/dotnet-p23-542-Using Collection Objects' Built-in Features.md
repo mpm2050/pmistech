@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 23 Collections and Generics 2005
 subtitle: "542: Using Collection Objects' Built-in Features"
-description: "இங்கு நாம் 542: Using Collection Objects' Built-in Features பற்றி அறிவோம்"
+description: "இங்கு நாம் 542: Using Collection Objects' Built-in Features**"
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot Net ASP.Net Core
 chapters:
   - ASP.Net Core
 subtitle: Middleware
-description: இங்கு நாம் Middleware பற்றி அறிவோம்
+description: In this post We know about **Middleware**
 categories:
   - ASP.Net Core
 tags:

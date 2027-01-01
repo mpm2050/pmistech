@@ -4,7 +4,7 @@ title: 'Microservices '
 chapters:
   - 'Microservices '
 subtitle: XSS & CSRF
-description: இங்கு நாம் XSS & CSRF பற்றி அறிவோம்
+description: In this post We know about **XSS & CSRF**
 categories:
   - Microservices
 tags:

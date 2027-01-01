@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: "130: Setting Control's Tab Order"
-description: "இங்கு நாம் 130: Setting Control's Tab Order பற்றி அறிவோம்"
+description: "இங்கு நாம் 130: Setting Control's Tab Order**"
 categories:
   - Dot Net
 tags:

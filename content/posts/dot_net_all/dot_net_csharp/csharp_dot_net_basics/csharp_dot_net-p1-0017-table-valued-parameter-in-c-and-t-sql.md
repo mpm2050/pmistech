@@ -14,7 +14,7 @@ chapters:
   - Uncategory
   - Uncategory
 subtitle: Creating and Using Table-Valued Parameter in C# and T-SQL
-description: இங்கு நாம் Creating and Using Table-Valued Parameter in C# and T-SQL பற்றி அறிவோம்
+description: In this post We know about **Creating and Using Table-Valued Parameter in C# and T-SQL**
 categories: []
 tags:
   - sql

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-000000 Unsafe code
-description: இங்கு நாம் 18-000000 Unsafe code பற்றி அறிவோம்
+description: In this post We know about **18-000000 Unsafe code**
 categories:
   - Dot Net
 tags:

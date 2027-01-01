@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: The Five Abby-Normal Forms
-description: இங்கு நாம் The Five Abby-Normal Forms பற்றி அறிவோம்
+description: In this post We know about **The Five Abby-Normal Forms**
 categories:
   - SQL
 tags:

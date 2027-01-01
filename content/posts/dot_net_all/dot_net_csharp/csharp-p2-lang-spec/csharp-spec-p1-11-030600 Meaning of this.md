@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-030600 Meaning of this
-description: இங்கு நாம் 11-030600 Meaning of this பற்றி அறிவோம்
+description: In this post We know about **11-030600 Meaning of this**
 categories:
   - Dot Net
 tags:

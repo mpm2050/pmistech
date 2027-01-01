@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 15-040000 Delegate invocation
-description: இங்கு நாம் 15-040000 Delegate invocation பற்றி அறிவோம்
+description: In this post We know about **15-040000 Delegate invocation**
 categories:
   - Dot Net
 tags:

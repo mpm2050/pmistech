@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-060101 Value parameters
-description: இங்கு நாம் 10-060101 Value parameters பற்றி அறிவோம்
+description: In this post We know about **10-060101 Value parameters**
 categories:
   - Dot Net
 tags:

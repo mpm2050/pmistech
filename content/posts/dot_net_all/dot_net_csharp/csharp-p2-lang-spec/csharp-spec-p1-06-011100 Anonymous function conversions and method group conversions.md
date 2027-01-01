@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-011100 Anonymous function conversions and method group conversions
-description: இங்கு நாம் 06-011100 Anonymous function conversions and method group conversions பற்றி அறிவோம்
+description: In this post We know about **06-011100 Anonymous function conversions and method group conversions**
 categories:
   - Dot Net
 tags:

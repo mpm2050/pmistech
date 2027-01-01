@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-020000 Array creation
-description: இங்கு நாம் 12-020000 Array creation பற்றி அறிவோம்
+description: In this post We know about **12-020000 Array creation**
 categories:
   - Dot Net
 tags:

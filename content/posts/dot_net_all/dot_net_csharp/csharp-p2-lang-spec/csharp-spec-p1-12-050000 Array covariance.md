@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-050000 Array covariance
-description: இங்கு நாம் 12-050000 Array covariance பற்றி அறிவோம்
+description: In this post We know about **12-050000 Array covariance**
 categories:
   - Dot Net
 tags:

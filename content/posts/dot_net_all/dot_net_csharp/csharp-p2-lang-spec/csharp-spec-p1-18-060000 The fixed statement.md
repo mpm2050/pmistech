@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-060000 The fixed statement
-description: இங்கு நாம் 18-060000 The fixed statement பற்றி அறிவோம்
+description: In this post We know about **18-060000 The fixed statement**
 categories:
   - Dot Net
 tags:

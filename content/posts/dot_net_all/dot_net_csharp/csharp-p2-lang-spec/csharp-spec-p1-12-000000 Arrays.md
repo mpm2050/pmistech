@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-000000 Arrays
-description: இங்கு நாம் 12-000000 Arrays பற்றி அறிவோம்
+description: In this post We know about **12-000000 Arrays**
 categories:
   - Dot Net
 tags:

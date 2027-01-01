@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-090000 Automatic memory management
-description: இங்கு நாம் 03-090000 Automatic memory management பற்றி அறிவோம்
+description: In this post We know about **03-090000 Automatic memory management**
 categories:
   - Dot Net
 tags:

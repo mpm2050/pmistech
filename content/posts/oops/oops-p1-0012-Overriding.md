@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: 0012. Overriding
-description: இங்கு நாம் 0012. Overriding பற்றி அறிவோம்
+description: In this post We know about **0012. Overriding**
 categories:
   - OOPs
 tags:

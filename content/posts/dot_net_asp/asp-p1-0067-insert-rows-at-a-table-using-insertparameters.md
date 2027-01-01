@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Insert rows at a table using InsertParameters
-description: இங்கு நாம் Insert rows at a table using InsertParameters பற்றி அறிவோம்
+description: In this post We know about **Insert rows at a table using InsertParameters**
 categories:
   - ASP.Net
 tags:

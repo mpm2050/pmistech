@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-110200 User-defined conditional logical operators
-description: இங்கு நாம் 07-110200 User-defined conditional logical operators பற்றி அறிவோம்
+description: In this post We know about **07-110200 User-defined conditional logical operators**
 categories:
   - Dot Net
 tags:

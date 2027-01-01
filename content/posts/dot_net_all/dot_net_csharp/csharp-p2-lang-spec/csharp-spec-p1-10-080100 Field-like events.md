@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-080100 Field-like events
-description: இங்கு நாம் 10-080100 Field-like events பற்றி அறிவோம்
+description: In this post We know about **10-080100 Field-like events**
 categories:
   - Dot Net
 tags:

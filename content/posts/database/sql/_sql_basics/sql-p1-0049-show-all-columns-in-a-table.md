@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: show all columns in a table
-description: இங்கு நாம் show all columns in a table பற்றி அறிவோம்
+description: In this post We know about **show all columns in a table**
 categories:
   - SQL
 tags:

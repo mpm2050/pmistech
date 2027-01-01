@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0028   LEN()
-description: இங்கு நாம் 0028   LEN() பற்றி அறிவோம்
+description: In this post We know about **0028   LEN()**
 categories:
   - SQL
 tags:

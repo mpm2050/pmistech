@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030805 Access to private and protected members of the containing type
-description: இங்கு நாம் 10-030805 Access to private and protected members of the containing type பற்றி அறிவோம்
+description: In this post We know about **10-030805 Access to private and protected members of the containing type**
 categories:
   - Dot Net
 tags:

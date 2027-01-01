@@ -4,7 +4,7 @@ title: Entity Framework
 chapters:
   - Entity Framework
 subtitle: 0001 Connection Pooling
-description: இங்கு நாம் 0001 Connection Pooling பற்றி அறிவோம்
+description: In this post We know about **0001 Connection Pooling**
 categories:
   - Entity Framework
 tags:

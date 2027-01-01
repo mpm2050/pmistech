@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Order count for customers under the age of 20
-description: இங்கு நாம் Order count for customers under the age of 20 பற்றி அறிவோம்
+description: In this post We know about **Order count for customers under the age of 20**
 categories:
   - SQL
 tags:

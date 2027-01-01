@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-040100 Type arguments
-description: இங்கு நாம் 04-040100 Type arguments பற்றி அறிவோம்
+description: In this post We know about **04-040100 Type arguments**
 categories:
   - Dot Net
 tags:

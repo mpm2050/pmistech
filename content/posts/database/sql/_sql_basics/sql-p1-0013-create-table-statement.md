@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0013 CREATE  TABLE Statement
-description: இங்கு நாம் 0013 CREATE  TABLE Statement பற்றி அறிவோம்
+description: In this post We know about **0013 CREATE  TABLE Statement**
 categories:
   - SQL
 tags:

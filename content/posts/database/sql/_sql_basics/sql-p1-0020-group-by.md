@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0020  Group By
-description: இங்கு நாம் 0020  Group By பற்றி அறிவோம்
+description: In this post We know about **0020  Group By**
 categories:
   - SQL
 tags:

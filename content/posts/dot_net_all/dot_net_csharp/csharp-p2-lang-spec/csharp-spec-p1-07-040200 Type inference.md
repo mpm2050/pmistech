@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040200 Type inference
-description: இங்கு நாம் 07-040200 Type inference பற்றி அறிவோம்
+description: In this post We know about **07-040200 Type inference**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0013. WPF Control Templates
-description: இங்கு நாம் 0013. WPF Control Templates பற்றி அறிவோம்
+description: In this post We know about **0013. WPF Control Templates**
 categories:
   - Dot Net
 tags:

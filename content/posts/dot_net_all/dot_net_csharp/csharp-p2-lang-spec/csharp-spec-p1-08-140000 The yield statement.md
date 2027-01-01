@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-140000 The yield statement
-description: இங்கு நாம் 08-140000 The yield statement பற்றி அறிவோம்
+description: In this post We know about **08-140000 The yield statement**
 categories:
   - Dot Net
 tags:

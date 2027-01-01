@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040201 The first phase
-description: இங்கு நாம் 07-040201 The first phase பற்றி அறிவோம்
+description: In this post We know about **07-040201 The first phase**
 categories:
   - Dot Net
 tags:

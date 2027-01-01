@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0048 WHERE Clause
-description: இங்கு நாம் 0048 WHERE Clause பற்றி அறிவோம்
+description: In this post We know about **0048 WHERE Clause**
 categories:
   - SQL
 tags:

@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Nth Highest Salary
-description: இங்கு நாம் Nth Highest Salary பற்றி அறிவோம்
+description: In this post We know about **Nth Highest Salary**
 categories:
   - SQL
 tags:

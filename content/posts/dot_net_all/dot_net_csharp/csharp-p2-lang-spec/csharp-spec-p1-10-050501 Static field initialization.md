@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-050501 Static field initialization
-description: இங்கு நாம் 10-050501 Static field initialization பற்றி அறிவோம்
+description: In this post We know about **10-050501 Static field initialization**
 categories:
   - Dot Net
 tags:

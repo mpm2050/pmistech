@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 09-020000 Namespace declarations
-description: இங்கு நாம் 09-020000 Namespace declarations பற்றி அறிவோம்
+description: In this post We know about **09-020000 Namespace declarations**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Indexes
-description: இங்கு நாம் Indexes பற்றி அறிவோம்
+description: In this post We know about **Indexes**
 categories:
   - SQL
 tags:

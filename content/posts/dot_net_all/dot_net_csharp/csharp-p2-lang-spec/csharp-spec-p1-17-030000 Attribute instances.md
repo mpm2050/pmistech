@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-030000 Attribute instances
-description: இங்கு நாம் 17-030000 Attribute instances பற்றி அறிவோம்
+description: In this post We know about **17-030000 Attribute instances**
 categories:
   - Dot Net
 tags:

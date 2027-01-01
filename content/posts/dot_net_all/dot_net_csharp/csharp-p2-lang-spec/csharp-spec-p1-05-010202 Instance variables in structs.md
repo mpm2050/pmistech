@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-010202 Instance variables in structs
-description: இங்கு நாம் 05-010202 Instance variables in structs பற்றி அறிவோம்
+description: In this post We know about **05-010202 Instance variables in structs**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 15-020000 Delegate compatibility
-description: இங்கு நாம் 15-020000 Delegate compatibility பற்றி அறிவோம்
+description: In this post We know about **15-020000 Delegate compatibility**
 categories:
   - Dot Net
 tags:

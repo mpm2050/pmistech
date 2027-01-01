@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0005 Basics
-description: இங்கு நாம் 0005 Basics பற்றி அறிவோம்
+description: In this post We know about **0005 Basics**
 categories:
   - SQL
 tags:

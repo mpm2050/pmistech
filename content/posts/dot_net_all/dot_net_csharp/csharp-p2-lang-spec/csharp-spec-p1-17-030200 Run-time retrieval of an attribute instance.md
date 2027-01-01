@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-030200 Run-time retrieval of an attribute instance
-description: இங்கு நாம் 17-030200 Run-time retrieval of an attribute instance பற்றி அறிவோம்
+description: In this post We know about **17-030200 Run-time retrieval of an attribute instance**
 categories:
   - Dot Net
 tags:

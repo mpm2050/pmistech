@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-140100 Anonymous function signatures
-description: இங்கு நாம் 07-140100 Anonymous function signatures பற்றி அறிவோம்
+description: In this post We know about **07-140100 Anonymous function signatures**
 categories:
   - Dot Net
 tags:

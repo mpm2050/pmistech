@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-030100 Initially assigned variables
-description: இங்கு நாம் 05-030100 Initially assigned variables பற்றி அறிவோம்
+description: In this post We know about **05-030100 Initially assigned variables**
 categories:
   - Dot Net
 tags:

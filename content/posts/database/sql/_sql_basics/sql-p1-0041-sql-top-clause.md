@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0041 TOP Clause
-description: இங்கு நாம் 0041 TOP Clause பற்றி அறிவோம்
+description: In this post We know about **0041 TOP Clause**
 categories:
   - SQL
 tags:

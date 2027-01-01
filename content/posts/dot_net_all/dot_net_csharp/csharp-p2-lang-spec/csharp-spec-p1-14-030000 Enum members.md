@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 14-030000 Enum members
-description: இங்கு நாம் 14-030000 Enum members பற்றி அறிவோம்
+description: In this post We know about **14-030000 Enum members**
 categories:
   - Dot Net
 tags:

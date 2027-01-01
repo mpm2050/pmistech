@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-020200 The object type
-description: இங்கு நாம் 04-020200 The object type பற்றி அறிவோம்
+description: In this post We know about **04-020200 The object type**
 categories:
   - Dot Net
 tags:

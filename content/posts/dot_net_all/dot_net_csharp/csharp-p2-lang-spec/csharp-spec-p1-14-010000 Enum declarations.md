@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 14-010000 Enum declarations
-description: இங்கு நாம் 14-010000 Enum declarations பற்றி அறிவோம்
+description: In this post We know about **14-010000 Enum declarations**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-140600 Implementation example
-description: இங்கு நாம் 10-140600 Implementation example பற்றி அறிவோம்
+description: In this post We know about **10-140600 Implementation example**
 categories:
   - Dot Net
 tags:

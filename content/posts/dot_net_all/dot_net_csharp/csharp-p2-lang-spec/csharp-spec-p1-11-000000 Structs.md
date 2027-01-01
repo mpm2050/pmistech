@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-000000 Structs
-description: இங்கு நாம் 11-000000 Structs பற்றி அறிவோம்
+description: In this post We know about **11-000000 Structs**
 categories:
   - Dot Net
 tags:

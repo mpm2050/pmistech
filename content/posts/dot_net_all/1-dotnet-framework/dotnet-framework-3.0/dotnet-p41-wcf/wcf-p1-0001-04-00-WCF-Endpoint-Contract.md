@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0004-04 Fundamental - EndPoint Contract
-description: இங்கு நாம் 0004-04 Fundamental - EndPoint Contract பற்றி அறிவோம்
+description: In this post We know about **0004-04 Fundamental - EndPoint Contract**
 categories:
   - WCF
 tags:

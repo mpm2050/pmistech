@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 16-020000 The SystemException class
-description: இங்கு நாம் 16-020000 The SystemException class பற்றி அறிவோம்
+description: In this post We know about **16-020000 The SystemException class**
 categories:
   - Dot Net
 tags:

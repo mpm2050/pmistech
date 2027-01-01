@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0011. WPF Resources
-description: இங்கு நாம் 0011. WPF Resources பற்றி அறிவோம்
+description: In this post We know about **0011. WPF Resources**
 categories:
   - Dot Net WPF
 tags:

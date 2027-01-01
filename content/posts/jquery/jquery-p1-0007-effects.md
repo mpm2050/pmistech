@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: jQuery Effects
-description: இங்கு நாம் jQuery Effects பற்றி அறிவோம்
+description: In this post We know about **jQuery Effects**
 categories:
   - இணையம்
 tags:

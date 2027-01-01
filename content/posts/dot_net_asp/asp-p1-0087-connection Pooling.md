@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: ASP.Net Connection Pooling
-description: இங்கு நாம் ASP.Net Connection Pooling பற்றி அறிவோம்
+description: In this post We know about **ASP.Net Connection Pooling**
 categories:
   - Agile
 tags:

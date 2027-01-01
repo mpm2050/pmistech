@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0005. WPF Layouts
-description: இங்கு நாம் 0005. WPF Layouts பற்றி அறிவோம்
+description: In this post We know about **0005. WPF Layouts**
 categories:
   - Dot Net WPF
 tags:

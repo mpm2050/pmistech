@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-030000 Fully qualified interface member names
-description: இங்கு நாம் 13-030000 Fully qualified interface member names பற்றி அறிவோம்
+description: In this post We know about **13-030000 Fully qualified interface member names**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 09-030000 Extern aliases
-description: இங்கு நாம் 09-030000 Extern aliases பற்றி அறிவோம்
+description: In this post We know about **09-030000 Extern aliases**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: ASP.Net
 chapters:
   - .Net Basic
 subtitle: 0005 Cross-Site Request Forgery (CSRF)
-description: இங்கு நாம் 0005 Cross-Site Request Forgery (CSRF) பற்றி அறிவோம்
+description: In this post We know about **0005 Cross-Site Request Forgery (CSRF)**
 categories:
   - Dot Net Basic
 tags:

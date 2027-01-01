@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Getting user Name for Authentication
-description: இங்கு நாம் Getting user Name for Authentication பற்றி அறிவோம்
+description: In this post We know about **Getting user Name for Authentication**
 categories:
   - ASP.Net
 tags:

@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: c# உபயோகித்து, எக்ஸ்செல்'லை எப்படி XML ஆக மாற்றுவது
-description: இங்கு நாம் c# உபயோகித்து, எக்ஸ்செல்'லை எப்படி XML ஆக மாற்றுவது பற்றி அறிவோம்
+description: In this post We know about **c# உபயோகித்து, எக்ஸ்செல்'லை எப்படி XML ஆக மாற்றுவது**
 categories:
   - Dot Net
 tags:

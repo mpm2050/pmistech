@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: JQuery Syntax
-description: இங்கு நாம் JQuery Syntax பற்றி அறிவோம்
+description: In this post We know about **JQuery Syntax**
 categories:
   - இணையம்
 tags:

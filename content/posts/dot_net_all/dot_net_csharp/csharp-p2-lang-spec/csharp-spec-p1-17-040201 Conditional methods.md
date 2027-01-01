@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-040201 Conditional methods
-description: இங்கு நாம் 17-040201 Conditional methods பற்றி அறிவோம்
+description: In this post We know about **17-040201 Conditional methods**
 categories:
   - Dot Net
 tags:

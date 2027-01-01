@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-070200 Division operator
-description: இங்கு நாம் 07-070200 Division operator பற்றி அறிவோம்
+description: In this post We know about **07-070200 Division operator**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-050700 Pointer comparison
-description: இங்கு நாம் 18-050700 Pointer comparison பற்றி அறிவோம்
+description: In this post We know about **18-050700 Pointer comparison**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 01-060701 Constructors
-description: இங்கு நாம் 01-060701 Constructors பற்றி அறிவோம்
+description: In this post We know about **01-060701 Constructors**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: PreviousPage object
-description: இங்கு நாம் PreviousPage object பற்றி அறிவோம்
+description: In this post We know about **PreviousPage object**
 categories:
   - ASP.Net
 tags:

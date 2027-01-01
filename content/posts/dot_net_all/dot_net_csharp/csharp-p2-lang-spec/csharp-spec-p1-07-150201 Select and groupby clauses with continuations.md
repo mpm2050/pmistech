@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-150201 Select and groupby clauses with continuations
-description: இங்கு நாம் 07-150201 Select and groupby clauses with continuations பற்றி அறிவோம்
+description: In this post We know about **07-150201 Select and groupby clauses with continuations**
 categories:
   - Dot Net
 tags:

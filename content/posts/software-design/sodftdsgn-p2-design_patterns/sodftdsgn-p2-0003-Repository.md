@@ -4,7 +4,7 @@ title: Design Patterns
 chapters:
   - Design Patterns
 subtitle: 0003 Repopsitory
-description: இங்கு நாம் 0003 Repopsitory பற்றி அறிவோம்
+description: In this post We know about **0003 Repopsitory**
 categories:
   - Design Patterns
 tags:

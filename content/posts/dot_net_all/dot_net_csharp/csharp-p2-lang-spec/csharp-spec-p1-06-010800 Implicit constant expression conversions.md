@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-010800 Implicit constant expression conversions
-description: இங்கு நாம் 06-010800 Implicit constant expression conversions பற்றி அறிவோம்
+description: In this post We know about **06-010800 Implicit constant expression conversions**
 categories:
   - Dot Net
 tags:

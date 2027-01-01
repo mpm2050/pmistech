@@ -4,7 +4,7 @@ title: Angular
 chapters:
   - Angular
 subtitle: Install Angular Microsoft Visual Studio 2022
-description: இங்கு நாம் Install Angular Microsoft Visual Studio 2022 பற்றி அறிவோம்
+description: In this post We know about **Install Angular Microsoft Visual Studio 2022**
 categories:
   - Angular
 tags:

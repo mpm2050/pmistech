@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-030321 General rules for expressions with embedded expressions
-description: இங்கு நாம் 05-030321 General rules for expressions with embedded expressions பற்றி அறிவோம்
+description: In this post We know about **05-030321 General rules for expressions with embedded expressions**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-051004 Array creation expressions
-description: இங்கு நாம் 07-051004 Array creation expressions பற்றி அறிவோம்
+description: In this post We know about **07-051004 Array creation expressions**
 categories:
   - Dot Net
 tags:

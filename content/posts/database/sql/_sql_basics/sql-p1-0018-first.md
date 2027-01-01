@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0018   FIRST()
-description: இங்கு நாம் 0018   FIRST() பற்றி அறிவோம்
+description: In this post We know about **0018   FIRST()**
 categories:
   - SQL
 tags:

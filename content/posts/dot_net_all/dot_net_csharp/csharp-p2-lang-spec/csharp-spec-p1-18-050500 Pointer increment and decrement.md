@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-050500 Pointer increment and decrement
-description: இங்கு நாம் 18-050500 Pointer increment and decrement பற்றி அறிவோம்
+description: In this post We know about **18-050500 Pointer increment and decrement**
 categories:
   - Dot Net
 tags:

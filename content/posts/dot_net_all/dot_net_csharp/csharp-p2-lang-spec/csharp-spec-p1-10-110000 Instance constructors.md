@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-110000 Instance constructors
-description: இங்கு நாம் 10-110000 Instance constructors பற்றி அறிவோம்
+description: In this post We know about **10-110000 Instance constructors**
 categories:
   - Dot Net
 tags:

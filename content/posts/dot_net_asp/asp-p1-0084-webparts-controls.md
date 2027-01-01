@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: WebParts Controls
-description: இங்கு நாம் WebParts Controls பற்றி அறிவோம்
+description: In this post We know about **WebParts Controls**
 categories:
   - ASP.Net
 tags:

@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: 0004. Inheritance
-description: இங்கு நாம் 0004. Inheritance பற்றி அறிவோம்
+description: In this post We know about **0004. Inheritance**
 categories:
   - OOPs
 tags:

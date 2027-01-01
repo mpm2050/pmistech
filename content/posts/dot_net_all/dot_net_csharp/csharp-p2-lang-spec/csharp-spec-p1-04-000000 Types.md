@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-000000 Types
-description: இங்கு நாம் 04-000000 Types பற்றி அறிவோம்
+description: In this post We know about **04-000000 Types**
 categories:
   - Dot Net
 tags:

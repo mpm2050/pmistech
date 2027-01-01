@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 06 Windows Programming
 subtitle: "124: Setting a Form's Border"
-description: "இங்கு நாம் 124: Setting a Form's Border பற்றி அறிவோம்"
+description: "இங்கு நாம் 124: Setting a Form's Border**"
 categories:
   - Dot Net
 tags:

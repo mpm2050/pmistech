@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: C# extern
-description: இங்கு நாம் C# extern பற்றி அறிவோம்
+description: In this post We know about **C# extern**
 categories:
   - Dot Net
 tags:

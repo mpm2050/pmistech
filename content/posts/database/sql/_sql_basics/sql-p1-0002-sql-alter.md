@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0002 Alter
-description: இங்கு நாம் 0002 Alter பற்றி அறிவோம்
+description: In this post We know about **0002 Alter**
 categories:
   - SQL
 tags:

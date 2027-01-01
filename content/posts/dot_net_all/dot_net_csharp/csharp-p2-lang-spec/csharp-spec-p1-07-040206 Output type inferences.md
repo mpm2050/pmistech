@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040206 Output type inferences
-description: இங்கு நாம் 07-040206 Output type inferences பற்றி அறிவோம்
+description: In this post We know about **07-040206 Output type inferences**
 categories:
   - Dot Net
 tags:

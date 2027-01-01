@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-020200 Lexical grammar
-description: இங்கு நாம் 02-020200 Lexical grammar பற்றி அறிவோம்
+description: In this post We know about **02-020200 Lexical grammar**
 categories:
   - Dot Net
 tags:

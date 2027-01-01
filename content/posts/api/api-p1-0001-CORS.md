@@ -4,7 +4,7 @@ title: API
 chapters:
   - API
 subtitle: CORS (Cross-Origin Resource Sharing)
-description: இங்கு நாம் CORS (Cross-Origin Resource Sharing) பற்றி அறிவோம்
+description: In this post We know about **CORS (Cross-Origin Resource Sharing)**
 categories:
   - API
 tags:

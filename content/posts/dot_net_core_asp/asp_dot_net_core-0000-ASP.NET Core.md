@@ -4,7 +4,7 @@ title: Dot Net ASP.Net Core
 chapters:
   - ASP.Net Core
 subtitle: Basic concepts
-description: இங்கு நாம் Basic concepts பற்றி அறிவோம்
+description: In this post We know about **Basic concepts**
 categories:
   - ASP.Net Core
 tags:

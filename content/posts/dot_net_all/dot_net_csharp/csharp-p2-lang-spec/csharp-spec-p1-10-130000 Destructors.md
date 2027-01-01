@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-130000 Destructors
-description: இங்கு நாம் 10-130000 Destructors பற்றி அறிவோம்
+description: In this post We know about **10-130000 Destructors**
 categories:
   - Dot Net
 tags:

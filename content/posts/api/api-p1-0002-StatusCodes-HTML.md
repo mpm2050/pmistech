@@ -4,7 +4,7 @@ title: API
 chapters:
   - API
 subtitle: HTTP/HTML Status Codes
-description: இங்கு நாம் HTTP/HTML Status Codes பற்றி அறிவோம்
+description: In this post We know about **HTTP/HTML Status Codes**
 categories:
   - API
 tags:

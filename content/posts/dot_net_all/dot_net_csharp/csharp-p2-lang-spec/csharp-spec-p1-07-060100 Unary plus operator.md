@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-060100 Unary plus operator
-description: இங்கு நாம் 07-060100 Unary plus operator பற்றி அறிவோம்
+description: In this post We know about **07-060100 Unary plus operator**
 categories:
   - Dot Net
 tags:

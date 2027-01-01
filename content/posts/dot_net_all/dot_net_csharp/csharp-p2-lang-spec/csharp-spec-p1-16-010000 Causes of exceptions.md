@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 16-010000 Causes of exceptions
-description: இங்கு நாம் 16-010000 Causes of exceptions பற்றி அறிவோம்
+description: In this post We know about **16-010000 Causes of exceptions**
 categories:
   - Dot Net
 tags:

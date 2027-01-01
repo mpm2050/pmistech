@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-030200 Standard explicit conversions
-description: இங்கு நாம் 06-030200 Standard explicit conversions பற்றி அறிவோம்
+description: In this post We know about **06-030200 Standard explicit conversions**
 categories:
   - Dot Net
 tags:

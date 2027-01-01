@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: 0007. Static Members
-description: இங்கு நாம் 0007. Static Members பற்றி அறிவோம்
+description: In this post We know about **0007. Static Members**
 categories:
   - OOPs
 tags:

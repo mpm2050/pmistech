@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-100300 Conversion operators
-description: இங்கு நாம் 10-100300 Conversion operators பற்றி அறிவோம்
+description: In this post We know about **10-100300 Conversion operators**
 categories:
   - Dot Net
 tags:

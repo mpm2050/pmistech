@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: C# volatile
-description: இங்கு நாம் C# volatile பற்றி அறிவோம்
+description: In this post We know about **C# volatile**
 categories:
   - Dot Net
 tags:

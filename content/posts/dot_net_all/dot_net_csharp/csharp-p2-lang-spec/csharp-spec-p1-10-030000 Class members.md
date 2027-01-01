@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030000 Class members
-description: இங்கு நாம் 10-030000 Class members பற்றி அறிவோம்
+description: In this post We know about **10-030000 Class members**
 categories:
   - Dot Net
 tags:

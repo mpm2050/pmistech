@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-010000 Array types
-description: இங்கு நாம் 12-010000 Array types பற்றி அறிவோம்
+description: In this post We know about **12-010000 Array types**
 categories:
   - Dot Net
 tags:

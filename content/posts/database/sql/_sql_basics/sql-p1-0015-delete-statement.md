@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0015   DELETE Statement
-description: இங்கு நாம் 0015   DELETE Statement பற்றி அறிவோம்
+description: In this post We know about **0015   DELETE Statement**
 categories:
   - SQL
 tags:

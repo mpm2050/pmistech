@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-020000 Interface members
-description: இங்கு நாம் 13-020000 Interface members பற்றி அறிவோம்
+description: In this post We know about **13-020000 Interface members**
 categories:
   - Dot Net
 tags:

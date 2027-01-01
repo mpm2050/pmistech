@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0027   Joins
-description: இங்கு நாம் 0027   Joins பற்றி அறிவோம்
+description: In this post We know about **0027   Joins**
 categories:
   - SQL
 tags:

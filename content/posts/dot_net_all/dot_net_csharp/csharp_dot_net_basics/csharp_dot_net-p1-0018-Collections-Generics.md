@@ -4,7 +4,7 @@ title: CSharp
 chapters:
   - CSharp
 subtitle: Collections and Generics in C# 2005
-description: இங்கு நாம் Collections and Generics in C# 2005 பற்றி அறிவோம்
+description: In this post We know about **Collections and Generics in C# 2005**
 categories:
   - Pictures
 tags:

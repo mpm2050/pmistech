@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-040000 Struct examples
-description: இங்கு நாம் 11-040000 Struct examples பற்றி அறிவோம்
+description: In this post We know about **11-040000 Struct examples**
 categories:
   - Dot Net
 tags:

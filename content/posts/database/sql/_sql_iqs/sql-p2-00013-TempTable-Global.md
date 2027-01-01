@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: TempTable-Global
-description: இங்கு நாம் TempTable-Global பற்றி அறிவோம்
+description: In this post We know about **TempTable-Global**
 categories:
   - SQL
 tags:

@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: '`DELETE` vs `TRUNCATE`'
-description: இங்கு நாம் `DELETE` vs `TRUNCATE` பற்றி அறிவோம்
+description: In this post We know about **`DELETE` vs `TRUNCATE`**
 categories:
   - SQL
 tags:

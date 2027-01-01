@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-010600 Class body
-description: இங்கு நாம் 10-010600 Class body பற்றி அறிவோம்
+description: In this post We know about **10-010600 Class body**
 categories:
   - Dot Net
 tags:

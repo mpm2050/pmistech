@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-010500 Null literal conversions
-description: இங்கு நாம் 06-010500 Null literal conversions பற்றி அறிவோம்
+description: In this post We know about **06-010500 Null literal conversions**
 categories:
   - Dot Net
 tags:

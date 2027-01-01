@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-070000 Scopes
-description: இங்கு நாம் 03-070000 Scopes பற்றி அறிவோம்
+description: In this post We know about **03-070000 Scopes**
 categories:
   - Dot Net
 tags:

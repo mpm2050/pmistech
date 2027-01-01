@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: CreateUserWizard
-description: இங்கு நாம் CreateUserWizard பற்றி அறிவோம்
+description: In this post We know about **CreateUserWizard**
 categories:
   - ASP.Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-040100 Unicode character escape sequences
-description: இங்கு நாம் 02-040100 Unicode character escape sequences பற்றி அறிவோம்
+description: In this post We know about **02-040100 Unicode character escape sequences**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040300 Overload resolution
-description: இங்கு நாம் 07-040300 Overload resolution பற்றி அறிவோம்
+description: In this post We know about **07-040300 Overload resolution**
 categories:
   - Dot Net
 tags:

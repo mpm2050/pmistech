@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0037 Server 2005 Start and Stop database engine
-description: இங்கு நாம் 0037 Server 2005 Start and Stop database engine பற்றி அறிவோம்
+description: In this post We know about **0037 Server 2005 Start and Stop database engine**
 categories:
   - SQL
 tags:

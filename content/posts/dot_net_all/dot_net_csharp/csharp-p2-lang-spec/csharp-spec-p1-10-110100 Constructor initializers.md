@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-110100 Constructor initializers
-description: இங்கு நாம் 10-110100 Constructor initializers பற்றி அறிவோம்
+description: In this post We know about **10-110100 Constructor initializers**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-010900 Implicit conversions involving type parameters
-description: இங்கு நாம் 06-010900 Implicit conversions involving type parameters பற்றி அறிவோம்
+description: In this post We know about **06-010900 Implicit conversions involving type parameters**
 categories:
   - Dot Net
 tags:

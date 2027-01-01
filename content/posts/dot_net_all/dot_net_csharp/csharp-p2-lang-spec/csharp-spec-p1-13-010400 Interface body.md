@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-010400 Interface body
-description: இங்கு நாம் 13-010400 Interface body பற்றி அறிவோம்
+description: In this post We know about **13-010400 Interface body**
 categories:
   - Dot Net
 tags:

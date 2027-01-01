@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-110000 Conditional logical operators
-description: இங்கு நாம் 07-110000 Conditional logical operators பற்றி அறிவோம்
+description: In this post We know about **07-110000 Conditional logical operators**
 categories:
   - Dot Net
 tags:

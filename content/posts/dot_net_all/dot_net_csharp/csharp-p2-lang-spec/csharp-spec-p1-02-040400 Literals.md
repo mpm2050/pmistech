@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-040400 Literals
-description: இங்கு நாம் 02-040400 Literals பற்றி அறிவோம்
+description: In this post We know about **02-040400 Literals**
 categories:
   - Dot Net
 tags:

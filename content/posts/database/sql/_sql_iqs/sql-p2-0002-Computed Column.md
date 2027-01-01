@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Computed Column
-description: இங்கு நாம் Computed Column பற்றி அறிவோம்
+description: In this post We know about **Computed Column**
 categories:
   - SQL
 tags:

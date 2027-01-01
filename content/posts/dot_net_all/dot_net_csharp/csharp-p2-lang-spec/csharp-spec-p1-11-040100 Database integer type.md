@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-040100 Database integer type
-description: இங்கு நாம் 11-040100 Database integer type பற்றி அறிவோம்
+description: In this post We know about **11-040100 Database integer type**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp
 chapters:
   - CSharp
 subtitle: How to create a customized input using UserControl at C#
-description: இங்கு நாம் How to create a customized input using UserControl at C# பற்றி அறிவோம்
+description: In this post We know about **How to create a customized input using UserControl at C#**
 categories:
   - Dot Net
 tags:

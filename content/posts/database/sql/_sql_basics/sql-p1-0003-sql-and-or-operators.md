@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0003 AND OR Operators
-description: இங்கு நாம் 0003 AND OR Operators பற்றி அறிவோம்
+description: In this post We know about **0003 AND OR Operators**
 categories:
   - SQL
 tags:

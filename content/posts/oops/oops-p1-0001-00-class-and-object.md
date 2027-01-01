@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: 0001. Class and Object
-description: இங்கு நாம் 0001. Class and Object பற்றி அறிவோம்
+description: In this post We know about **0001. Class and Object**
 categories:
   - OOPs
 tags:

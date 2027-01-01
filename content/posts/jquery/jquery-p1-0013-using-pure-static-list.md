@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: Jtable Using Pure static List
-description: இங்கு நாம் Jtable Using Pure static List பற்றி அறிவோம்
+description: In this post We know about **Jtable Using Pure static List**
 categories:
   - நெட்
 tags:

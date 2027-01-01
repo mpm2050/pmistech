@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Coding - Compilation models
-description: இங்கு நாம் Coding - Compilation models பற்றி அறிவோம்
+description: In this post We know about **Coding - Compilation models**
 categories:
   - ASP.Net
 tags:

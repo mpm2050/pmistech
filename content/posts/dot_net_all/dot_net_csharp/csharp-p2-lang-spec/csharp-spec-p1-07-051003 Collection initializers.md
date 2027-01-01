@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-051003 Collection initializers
-description: இங்கு நாம் 07-051003 Collection initializers பற்றி அறிவோம்
+description: In this post We know about **07-051003 Collection initializers**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040211 Inferred return type
-description: இங்கு நாம் 07-040211 Inferred return type பற்றி அறிவோம்
+description: In this post We know about **07-040211 Inferred return type**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Design Patterns
 chapters:
   - Design Patterns
 subtitle: 0002 Factory
-description: இங்கு நாம் 0002 Factory பற்றி அறிவோம்
+description: In this post We know about **0002 Factory**
 categories:
   - Design Patterns
 tags:

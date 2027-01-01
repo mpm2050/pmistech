@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0004-02 WCF ARCHITECTURE ServiceRuntime
-description: இங்கு நாம் 0004-02 WCF ARCHITECTURE ServiceRuntime பற்றி அறிவோம்
+description: In this post We know about **0004-02 WCF ARCHITECTURE ServiceRuntime**
 categories:
   - WCF
 tags:

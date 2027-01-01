@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 01-040000 Expressions
-description: இங்கு நாம் 01-040000 Expressions பற்றி அறிவோம்
+description: In this post We know about **01-040000 Expressions**
 categories:
   - Dot Net
 tags:

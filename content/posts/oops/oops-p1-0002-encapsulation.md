@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: 0002. Encapsulation
-description: இங்கு நாம் 0002. Encapsulation பற்றி அறிவோம்
+description: In this post We know about **0002. Encapsulation**
 categories:
   - OOPs
 tags:

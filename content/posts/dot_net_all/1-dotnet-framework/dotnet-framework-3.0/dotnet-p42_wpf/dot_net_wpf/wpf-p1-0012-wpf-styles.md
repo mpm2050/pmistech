@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WPF
 subtitle: 0012. WPF Styles
-description: இங்கு நாம் 0012. WPF Styles பற்றி அறிவோம்
+description: In this post We know about **0012. WPF Styles**
 categories:
   - Dot Net
 tags:

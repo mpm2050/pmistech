@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-120000 The lock statement
-description: இங்கு நாம் 08-120000 The lock statement பற்றி அறிவோம்
+description: In this post We know about **08-120000 The lock statement**
 categories:
   - Dot Net
 tags:

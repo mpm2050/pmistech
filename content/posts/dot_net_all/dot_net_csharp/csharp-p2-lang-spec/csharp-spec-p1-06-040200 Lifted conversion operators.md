@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-040200 Lifted conversion operators
-description: இங்கு நாம் 06-040200 Lifted conversion operators பற்றி அறிவோம்
+description: In this post We know about **06-040200 Lifted conversion operators**
 categories:
   - Dot Net
 tags:

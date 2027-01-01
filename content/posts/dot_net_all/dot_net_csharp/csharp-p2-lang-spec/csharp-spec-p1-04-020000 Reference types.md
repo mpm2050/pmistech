@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-020000 Reference types
-description: இங்கு நாம் 04-020000 Reference types பற்றி அறிவோம்
+description: In this post We know about **04-020000 Reference types**
 categories:
   - Dot Net
 tags:

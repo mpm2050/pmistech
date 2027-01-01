@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-040500 Interface implementation inheritance
-description: இங்கு நாம் 13-040500 Interface implementation inheritance பற்றி அறிவோம்
+description: In this post We know about **13-040500 Interface implementation inheritance**
 categories:
   - Dot Net
 tags:

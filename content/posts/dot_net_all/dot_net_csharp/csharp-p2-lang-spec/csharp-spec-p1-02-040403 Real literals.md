@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-040403 Real literals
-description: இங்கு நாம் 02-040403 Real literals பற்றி அறிவோம்
+description: In this post We know about **02-040403 Real literals**
 categories:
   - Dot Net
 tags:

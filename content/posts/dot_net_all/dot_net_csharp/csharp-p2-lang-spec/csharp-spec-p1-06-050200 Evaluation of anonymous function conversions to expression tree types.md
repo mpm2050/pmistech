@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-050200 Evaluation of anonymous function conversions to expression tree types
-description: இங்கு நாம் 06-050200 Evaluation of anonymous function conversions to expression tree types பற்றி அறிவோம்
+description: In this post We know about **06-050200 Evaluation of anonymous function conversions to expression tree types**
 categories:
   - Dot Net
 tags:

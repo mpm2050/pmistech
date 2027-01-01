@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-010201 Instance variables in classes
-description: இங்கு நாம் 05-010201 Instance variables in classes பற்றி அறிவோம்
+description: In this post We know about **05-010201 Instance variables in classes**
 categories:
   - Dot Net
 tags:

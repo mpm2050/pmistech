@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-020200 Interface properties
-description: இங்கு நாம் 13-020200 Interface properties பற்றி அறிவோம்
+description: In this post We know about **13-020200 Interface properties**
 categories:
   - Dot Net
 tags:

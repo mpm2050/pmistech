@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-070100 Multiplication operator
-description: இங்கு நாம் 07-070100 Multiplication operator பற்றி அறிவோம்
+description: In this post We know about **07-070100 Multiplication operator**
 categories:
   - Dot Net
 tags:

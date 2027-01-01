@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-060104 Parameter arrays
-description: இங்கு நாம் 10-060104 Parameter arrays பற்றி அறிவோம்
+description: In this post We know about **10-060104 Parameter arrays**
 categories:
   - Dot Net
 tags:

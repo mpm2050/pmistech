@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-010500 Integral types
-description: இங்கு நாம் 04-010500 Integral types பற்றி அறிவோம்
+description: In this post We know about **04-010500 Integral types**
 categories:
   - Dot Net
 tags:

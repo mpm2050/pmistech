@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-010100 Identity conversion
-description: இங்கு நாம் 06-010100 Identity conversion பற்றி அறிவோம்
+description: In this post We know about **06-010100 Identity conversion**
 categories:
   - Dot Net
 tags:

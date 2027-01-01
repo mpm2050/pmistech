@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: தரவுத் தளத்தை உருவாக்கல்
-description: இங்கு நாம் தரவுத் தளத்தை உருவாக்கல் பற்றி அறிவோம்
+description: In this post We know about **தரவுத் தளத்தை உருவாக்கல்**
 categories:
   - ASP.Net
 tags:

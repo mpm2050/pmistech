@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-030000 Fixed and moveable variables
-description: இங்கு நாம் 18-030000 Fixed and moveable variables பற்றி அறிவோம்
+description: In this post We know about **18-030000 Fixed and moveable variables**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: ACID Principle
-description: இங்கு நாம் ACID Principle பற்றி அறிவோம்
+description: In this post We know about **ACID Principle**
 categories:
   - SQL
 tags:

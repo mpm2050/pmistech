@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-070000 Fixed size buffers
-description: இங்கு நாம் 18-070000 Fixed size buffers பற்றி அறிவோம்
+description: In this post We know about **18-070000 Fixed size buffers**
 categories:
   - Dot Net
 tags:

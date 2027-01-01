@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-040000 Constants
-description: இங்கு நாம் 10-040000 Constants பற்றி அறிவோம்
+description: In this post We know about **10-040000 Constants**
 categories:
   - Dot Net
 tags:

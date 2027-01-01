@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-040400 User-defined implicit conversions
-description: இங்கு நாம் 06-040400 User-defined implicit conversions பற்றி அறிவோம்
+description: In this post We know about **06-040400 User-defined implicit conversions**
 categories:
   - Dot Net
 tags:

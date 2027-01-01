@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-000000 Conversions
-description: இங்கு நாம் 06-000000 Conversions பற்றி அறிவோம்
+description: In this post We know about **06-000000 Conversions**
 categories:
   - Dot Net
 tags:

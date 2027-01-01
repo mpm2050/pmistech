@@ -4,7 +4,7 @@ title: System Design
 chapters:
   - System Design
 subtitle: automotive application
-description: இங்கு நாம் automotive application பற்றி அறிவோம்
+description: In this post We know about **automotive application**
 categories:
   - Architectural
 tags:

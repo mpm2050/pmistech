@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-020500 Interface member access
-description: இங்கு நாம் 13-020500 Interface member access பற்றி அறிவோம்
+description: In this post We know about **13-020500 Interface member access**
 categories:
   - Dot Net
 tags:

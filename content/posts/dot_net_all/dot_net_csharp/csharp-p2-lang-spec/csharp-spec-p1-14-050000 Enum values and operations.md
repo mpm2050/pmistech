@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 14-050000 Enum values and operations
-description: இங்கு நாம் 14-050000 Enum values and operations பற்றி அறிவோம்
+description: In this post We know about **14-050000 Enum values and operations**
 categories:
   - Dot Net
 tags:

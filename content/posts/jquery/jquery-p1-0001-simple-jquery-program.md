@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: A simple JQuery Program
-description: இங்கு நாம் A simple JQuery Program பற்றி அறிவோம்
+description: In this post We know about **A simple JQuery Program**
 categories:
   - இணையம்
 tags:

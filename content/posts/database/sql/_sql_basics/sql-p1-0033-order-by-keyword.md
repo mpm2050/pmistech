@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0033 ORDER BY Keyword
-description: இங்கு நாம் 0033 ORDER BY Keyword பற்றி அறிவோம்
+description: In this post We know about **0033 ORDER BY Keyword**
 categories:
   - SQL
 tags:

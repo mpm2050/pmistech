@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: 3. Data Caching - தரவு நகலாக்கம்
-description: இங்கு நாம் 3. Data Caching - தரவு நகலாக்கம் பற்றி அறிவோம்
+description: In this post We know about **3. Data Caching - தரவு நகலாக்கம்**
 categories:
   - ASP.Net
 tags:

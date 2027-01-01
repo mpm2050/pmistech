@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: Order tab index using C#Net
-description: இங்கு நாம் Order tab index using C#Net பற்றி அறிவோம்
+description: In this post We know about **Order tab index using C#Net**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-050100 Interoperation with COM and Win32 components
-description: இங்கு நாம் 17-050100 Interoperation with COM and Win32 components பற்றி அறிவோம்
+description: In this post We know about **17-050100 Interoperation with COM and Win32 components**
 categories:
   - Dot Net
 tags:

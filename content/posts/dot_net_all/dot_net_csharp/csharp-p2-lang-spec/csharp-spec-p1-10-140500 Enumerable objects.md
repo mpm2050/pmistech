@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-140500 Enumerable objects
-description: இங்கு நாம் 10-140500 Enumerable objects பற்றி அறிவோம்
+description: In this post We know about **10-140500 Enumerable objects**
 categories:
   - Dot Net
 tags:

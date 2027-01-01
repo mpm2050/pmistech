@@ -4,7 +4,7 @@ title: CSharp
 chapters:
   - CSharp
 subtitle: RegularExpressions On C#
-description: இங்கு நாம் RegularExpressions On C# பற்றி அறிவோம்
+description: In this post We know about **RegularExpressions On C#**
 categories:
   - Dot Net
 tags:

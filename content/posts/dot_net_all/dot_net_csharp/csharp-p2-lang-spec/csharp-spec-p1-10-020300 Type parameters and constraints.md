@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-020300 Type parameters and constraints
-description: இங்கு நாம் 10-020300 Type parameters and constraints பற்றி அறிவோம்
+description: In this post We know about **10-020300 Type parameters and constraints**
 categories:
   - Dot Net
 tags:

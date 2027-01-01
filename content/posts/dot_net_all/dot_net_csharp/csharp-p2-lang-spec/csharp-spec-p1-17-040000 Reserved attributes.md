@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-040000 Reserved attributes
-description: இங்கு நாம் 17-040000 Reserved attributes பற்றி அறிவோம்
+description: In this post We know about **17-040000 Reserved attributes**
 categories:
   - Dot Net
 tags:

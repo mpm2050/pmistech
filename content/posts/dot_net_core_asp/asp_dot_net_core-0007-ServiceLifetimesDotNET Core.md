@@ -4,7 +4,7 @@ title: Dot Net ASP.Net Core
 chapters:
   - ASP.Net Core
 subtitle: Service Lifetimes
-description: இங்கு நாம் Service Lifetimes பற்றி அறிவோம்
+description: In this post We know about **Service Lifetimes**
 categories:
   - ASP.Net Core
 tags:

@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: AutoEventWireUp Property
-description: இங்கு நாம் AutoEventWireUp Property பற்றி அறிவோம்
+description: In this post We know about **AutoEventWireUp Property**
 categories:
   - ASP.Net
 tags:

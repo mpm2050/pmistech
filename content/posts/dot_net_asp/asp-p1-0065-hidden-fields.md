@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Hidden Fields
-description: இங்கு நாம் Hidden Fields பற்றி அறிவோம்
+description: In this post We know about **Hidden Fields**
 categories:
   - ASP.Net
 tags:

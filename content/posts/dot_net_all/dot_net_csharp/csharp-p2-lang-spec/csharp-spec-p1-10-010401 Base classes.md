@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-010401 Base classes
-description: இங்கு நாம் 10-010401 Base classes பற்றி அறிவோம்
+description: In this post We know about **10-010401 Base classes**
 categories:
   - Dot Net
 tags:

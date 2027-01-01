@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0009 count()
-description: இங்கு நாம் 0009 count() பற்றி அறிவோம்
+description: In this post We know about **0009 count()**
 categories:
   - SQL
 tags:

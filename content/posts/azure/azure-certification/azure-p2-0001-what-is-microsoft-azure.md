@@ -4,7 +4,7 @@ title: Azure 2
 chapters:
   - Azure 2
 subtitle: Azure offer?
-description: இங்கு நாம் Azure offer? பற்றி அறிவோம்
+description: In this post We know about **Azure offer?**
 categories:
   - AZURE
 tags:

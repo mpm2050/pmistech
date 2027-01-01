@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0008 Constraints
-description: இங்கு நாம் 0008 Constraints பற்றி அறிவோம்
+description: In this post We know about **0008 Constraints**
 categories:
   - SQL
 tags:

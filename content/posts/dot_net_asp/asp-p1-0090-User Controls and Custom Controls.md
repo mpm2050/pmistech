@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: 0001 **User Controls** and **Custom Controls**
-description: இங்கு நாம் 0001 **User Controls** and **Custom Controls** பற்றி அறிவோம்
+description: In this post We know about **0001 **User Controls** and **Custom Controls****
 categories:
   - Agile
 tags:

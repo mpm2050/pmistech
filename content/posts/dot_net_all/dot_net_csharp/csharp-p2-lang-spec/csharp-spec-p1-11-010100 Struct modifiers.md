@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-010100 Struct modifiers
-description: இங்கு நாம் 11-010100 Struct modifiers பற்றி அறிவோம்
+description: In this post We know about **11-010100 Struct modifiers**
 categories:
   - Dot Net
 tags:

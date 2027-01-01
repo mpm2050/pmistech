@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-090100 Indexer overloading
-description: இங்கு நாம் 10-090100 Indexer overloading பற்றி அறிவோம்
+description: In this post We know about **10-090100 Indexer overloading**
 categories:
   - Dot Net
 tags:

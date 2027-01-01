@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Page directives
-description: இங்கு நாம் Page directives பற்றி அறிவோம்
+description: In this post We know about **Page directives**
 categories:
   - ASP.Net
 tags:

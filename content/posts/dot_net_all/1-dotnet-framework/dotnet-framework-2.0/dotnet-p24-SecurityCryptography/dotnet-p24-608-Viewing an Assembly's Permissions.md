@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 24 Security and Cryptography
 subtitle: "608: Viewing an Assembly's Permissions"
-description: "இங்கு நாம் 608: Viewing an Assembly's Permissions பற்றி அறிவோம்"
+description: "இங்கு நாம் 608: Viewing an Assembly's Permissions**"
 categories:
   - Dot Net
 tags:

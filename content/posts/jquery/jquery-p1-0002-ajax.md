@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: jQuery AJAX
-description: இங்கு நாம் jQuery AJAX பற்றி அறிவோம்
+description: In this post We know about **jQuery AJAX**
 categories:
   - இணையம்
 tags:

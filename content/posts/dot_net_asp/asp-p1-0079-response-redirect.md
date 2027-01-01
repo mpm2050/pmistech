@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Response.Redirect
-description: இங்கு நாம் Response.Redirect பற்றி அறிவோம்
+description: In this post We know about **Response.Redirect**
 categories:
   - ASP.Net
 tags:

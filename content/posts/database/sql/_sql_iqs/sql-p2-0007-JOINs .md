@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: JOINs
-description: இங்கு நாம் JOINs பற்றி அறிவோம்
+description: In this post We know about **JOINs**
 categories:
   - SQL
 tags:

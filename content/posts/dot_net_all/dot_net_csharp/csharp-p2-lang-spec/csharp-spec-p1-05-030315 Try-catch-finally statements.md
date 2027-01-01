@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-030315 Try-catch-finally statements
-description: இங்கு நாம் 05-030315 Try-catch-finally statements பற்றி அறிவோம்
+description: In this post We know about **05-030315 Try-catch-finally statements**
 categories:
   - Dot Net
 tags:

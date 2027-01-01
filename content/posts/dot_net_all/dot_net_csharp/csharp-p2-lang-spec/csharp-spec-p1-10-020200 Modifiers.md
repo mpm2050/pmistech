@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-020200 Modifiers
-description: இங்கு நாம் 10-020200 Modifiers பற்றி அறிவோம்
+description: In this post We know about **10-020200 Modifiers**
 categories:
   - Dot Net
 tags:

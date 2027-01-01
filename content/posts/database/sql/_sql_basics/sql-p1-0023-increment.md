@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0023  Increment
-description: இங்கு நாம் 0023  Increment பற்றி அறிவோம்
+description: In this post We know about **0023  Increment**
 categories:
   - SQL
 tags:

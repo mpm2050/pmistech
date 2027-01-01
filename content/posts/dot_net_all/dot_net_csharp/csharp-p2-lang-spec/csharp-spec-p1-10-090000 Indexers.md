@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-090000 Indexers
-description: இங்கு நாம் 10-090000 Indexers பற்றி அறிவோம்
+description: In this post We know about **10-090000 Indexers**
 categories:
   - Dot Net
 tags:

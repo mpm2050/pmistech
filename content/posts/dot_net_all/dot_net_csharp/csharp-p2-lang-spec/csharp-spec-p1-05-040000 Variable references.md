@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-040000 Variable references
-description: இங்கு நாம் 05-040000 Variable references பற்றி அறிவோம்
+description: In this post We know about **05-040000 Variable references**
 categories:
   - Dot Net
 tags:

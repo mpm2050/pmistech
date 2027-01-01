@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-030300 White space
-description: இங்கு நாம் 02-030300 White space பற்றி அறிவோம்
+description: In this post We know about **02-030300 White space**
 categories:
   - Dot Net
 tags:

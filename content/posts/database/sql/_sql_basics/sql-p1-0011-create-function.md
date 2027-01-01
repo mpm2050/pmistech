@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0011   CREATE  Function
-description: இங்கு நாம் 0011   CREATE  Function பற்றி அறிவோம்
+description: In this post We know about **0011   CREATE  Function**
 categories:
   - SQL
 tags:

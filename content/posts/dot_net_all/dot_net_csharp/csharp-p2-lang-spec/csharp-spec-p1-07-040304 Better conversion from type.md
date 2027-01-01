@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040304 Better conversion from type
-description: இங்கு நாம் 07-040304 Better conversion from type பற்றி அறிவோம்
+description: In this post We know about **07-040304 Better conversion from type**
 categories:
   - Dot Net
 tags:

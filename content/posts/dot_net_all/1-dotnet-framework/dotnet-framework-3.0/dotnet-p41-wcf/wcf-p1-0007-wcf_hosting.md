@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0007 WCF Hosting
-description: இங்கு நாம் 0007 WCF Hosting பற்றி அறிவோம்
+description: In this post We know about **0007 WCF Hosting**
 categories:
   - WCF
 tags:

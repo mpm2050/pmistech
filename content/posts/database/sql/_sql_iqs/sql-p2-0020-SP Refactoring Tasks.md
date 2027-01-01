@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Common SP Refactoring Tasks
-description: இங்கு நாம் Common SP Refactoring Tasks பற்றி அறிவோம்
+description: In this post We know about **Common SP Refactoring Tasks**
 categories:
   - SQL
 tags:

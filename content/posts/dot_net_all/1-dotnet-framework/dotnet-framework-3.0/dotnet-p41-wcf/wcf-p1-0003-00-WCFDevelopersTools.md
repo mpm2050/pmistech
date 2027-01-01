@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0003 Developers Tools
-description: இங்கு நாம் 0003 Developers Tools பற்றி அறிவோம்
+description: In this post We know about **0003 Developers Tools**
 categories:
   - WCF
 tags:

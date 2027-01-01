@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-140400 Outer variables
-description: இங்கு நாம் 07-140400 Outer variables பற்றி அறிவோம்
+description: In this post We know about **07-140400 Outer variables**
 categories:
   - Dot Net
 tags:

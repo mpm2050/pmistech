@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-160300 Event assignment
-description: இங்கு நாம் 07-160300 Event assignment பற்றி அறிவோம்
+description: In this post We know about **07-160300 Event assignment**
 categories:
   - Dot Net
 tags:

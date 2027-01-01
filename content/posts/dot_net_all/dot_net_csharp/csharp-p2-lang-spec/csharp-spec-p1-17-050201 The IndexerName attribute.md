@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-050201 The IndexerName attribute
-description: இங்கு நாம் 17-050201 The IndexerName attribute பற்றி அறிவோம்
+description: In this post We know about **17-050201 The IndexerName attribute**
 categories:
   - Dot Net
 tags:

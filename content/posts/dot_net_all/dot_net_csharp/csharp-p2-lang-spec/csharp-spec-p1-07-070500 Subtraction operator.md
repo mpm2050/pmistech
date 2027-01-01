@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-070500 Subtraction operator
-description: இங்கு நாம் 07-070500 Subtraction operator பற்றி அறிவோம்
+description: In this post We know about **07-070500 Subtraction operator**
 categories:
   - Dot Net
 tags:

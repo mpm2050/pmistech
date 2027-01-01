@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0042 Tutorial
-description: இங்கு நாம் 0042 Tutorial பற்றி அறிவோம்
+description: In this post We know about **0042 Tutorial**
 categories:
   - SQL
 tags:

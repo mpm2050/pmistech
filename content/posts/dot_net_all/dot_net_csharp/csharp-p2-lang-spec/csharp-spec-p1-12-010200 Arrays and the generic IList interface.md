@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 12-010200 Arrays and the generic IList interface
-description: இங்கு நாம் 12-010200 Arrays and the generic IList interface பற்றி அறிவோம்
+description: In this post We know about **12-010200 Arrays and the generic IList interface**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-040300 Bound and unbound types
-description: இங்கு நாம் 04-040300 Bound and unbound types பற்றி அறிவோம்
+description: In this post We know about **04-040300 Bound and unbound types**
 categories:
   - Dot Net
 tags:

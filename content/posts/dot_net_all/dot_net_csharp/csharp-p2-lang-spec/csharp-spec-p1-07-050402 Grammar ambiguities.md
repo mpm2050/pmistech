@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-050402 Grammar ambiguities
-description: இங்கு நாம் 07-050402 Grammar ambiguities பற்றி அறிவோம்
+description: In this post We know about **07-050402 Grammar ambiguities**
 categories:
   - Dot Net
 tags:

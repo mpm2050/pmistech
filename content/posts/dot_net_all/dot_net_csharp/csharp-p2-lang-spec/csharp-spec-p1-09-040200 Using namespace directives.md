@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 09-040200 Using namespace directives
-description: இங்கு நாம் 09-040200 Using namespace directives பற்றி அறிவோம்
+description: In this post We know about **09-040200 Using namespace directives**
 categories:
   - Dot Net
 tags:

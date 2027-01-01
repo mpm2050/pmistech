@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-010700 Local variables
-description: இங்கு நாம் 05-010700 Local variables பற்றி அறிவோம்
+description: In this post We know about **05-010700 Local variables**
 categories:
   - Dot Net
 tags:

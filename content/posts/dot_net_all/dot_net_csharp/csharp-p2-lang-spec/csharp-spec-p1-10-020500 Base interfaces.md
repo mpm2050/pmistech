@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-020500 Base interfaces
-description: இங்கு நாம் 10-020500 Base interfaces பற்றி அறிவோம்
+description: In this post We know about **10-020500 Base interfaces**
 categories:
   - Dot Net
 tags:

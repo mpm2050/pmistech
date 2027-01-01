@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0034 PRIMARY KEY CONSTRAINT
-description: இங்கு நாம் 0034 PRIMARY KEY CONSTRAINT பற்றி அறிவோம்
+description: In this post We know about **0034 PRIMARY KEY CONSTRAINT**
 categories:
   - SQL
 tags:

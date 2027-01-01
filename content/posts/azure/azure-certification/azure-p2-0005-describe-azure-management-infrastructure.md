@@ -4,7 +4,7 @@ title: Azure 2
 chapters:
   - Azure 2
 subtitle: Azure management infrastructure
-description: இங்கு நாம் Azure management infrastructure பற்றி அறிவோம்
+description: In this post We know about **Azure management infrastructure**
 categories:
   - AZURE
 tags:

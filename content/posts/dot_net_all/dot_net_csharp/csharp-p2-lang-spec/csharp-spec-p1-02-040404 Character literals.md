@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-040404 Character literals
-description: இங்கு நாம் 02-040404 Character literals பற்றி அறிவோம்
+description: In this post We know about **02-040404 Character literals**
 categories:
   - Dot Net
 tags:

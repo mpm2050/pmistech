@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-070100 Fixed size buffer declarations
-description: இங்கு நாம் 18-070100 Fixed size buffer declarations பற்றி அறிவோம்
+description: In this post We know about **18-070100 Fixed size buffer declarations**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-061000 Method body
-description: இங்கு நாம் 10-061000 Method body பற்றி அறிவோம்
+description: In this post We know about **10-061000 Method body**
 categories:
   - Dot Net
 tags:

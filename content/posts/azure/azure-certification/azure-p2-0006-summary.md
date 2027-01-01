@@ -4,7 +4,7 @@ title: Azure 2
 chapters:
   - Azure 2
 subtitle: Summary Core architectural components
-description: இங்கு நாம் Summary Core architectural components பற்றி அறிவோம்
+description: In this post We know about **Summary Core architectural components**
 categories:
   - AZURE
 tags:

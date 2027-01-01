@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: C# Events  -  நிகழ்த்திகள்&hellip;
-description: இங்கு நாம் C# Events  -  நிகழ்த்திகள்&hellip; பற்றி அறிவோம்
+description: In this post We know about **C# Events  -  நிகழ்த்திகள்&hellip;**
 categories:
   - Dot Net
 tags:

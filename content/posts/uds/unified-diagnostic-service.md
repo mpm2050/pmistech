@@ -4,7 +4,7 @@ title: UDS
 chapters:
   - UDS
 subtitle: 0001 Agile
-description: இங்கு நாம் 0001 Agile பற்றி அறிவோம்
+description: In this post We know about **0001 Agile**
 categories:
   - Agile
 tags:

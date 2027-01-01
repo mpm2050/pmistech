@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-040300 Evaluation of user-defined conversions
-description: இங்கு நாம் 06-040300 Evaluation of user-defined conversions பற்றி அறிவோம்
+description: In this post We know about **06-040300 Evaluation of user-defined conversions**
 categories:
   - Dot Net
 tags:

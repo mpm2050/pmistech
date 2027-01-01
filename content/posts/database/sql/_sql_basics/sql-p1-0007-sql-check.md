@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0007   CHECK
-description: இங்கு நாம் 0007   CHECK பற்றி அறிவோம்
+description: In this post We know about **0007   CHECK**
 categories:
   - SQL
 tags:

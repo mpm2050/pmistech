@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-010000 Interface declarations
-description: இங்கு நாம் 13-010000 Interface declarations பற்றி அறிவோம்
+description: In this post We know about **13-010000 Interface declarations**
 categories:
   - Dot Net
 tags:

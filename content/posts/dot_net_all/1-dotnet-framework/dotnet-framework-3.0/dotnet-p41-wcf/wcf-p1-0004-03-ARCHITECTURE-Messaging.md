@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0004-03 WCF ARCHITECTURE Messaging
-description: இங்கு நாம் 0004-03 WCF ARCHITECTURE Messaging பற்றி அறிவோம்
+description: In this post We know about **0004-03 WCF ARCHITECTURE Messaging**
 categories:
   - WCF
 tags:

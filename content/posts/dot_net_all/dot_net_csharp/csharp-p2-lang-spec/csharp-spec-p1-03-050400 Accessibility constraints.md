@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-050400 Accessibility constraints
-description: இங்கு நாம் 03-050400 Accessibility constraints பற்றி அறிவோம்
+description: In this post We know about **03-050400 Accessibility constraints**
 categories:
   - Dot Net
 tags:

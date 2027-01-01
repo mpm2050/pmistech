@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-080100 The while statement
-description: இங்கு நாம் 08-080100 The while statement பற்றி அறிவோம்
+description: In this post We know about **08-080100 The while statement**
 categories:
   - Dot Net
 tags:

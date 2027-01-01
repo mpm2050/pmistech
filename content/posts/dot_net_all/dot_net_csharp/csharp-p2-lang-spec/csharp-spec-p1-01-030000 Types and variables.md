@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 01-030000 Types and variables
-description: இங்கு நாம் 01-030000 Types and variables பற்றி அறிவோம்
+description: In this post We know about **01-030000 Types and variables**
 categories:
   - Dot Net
 tags:

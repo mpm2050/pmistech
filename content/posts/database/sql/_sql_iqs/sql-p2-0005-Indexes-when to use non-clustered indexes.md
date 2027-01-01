@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: non-clustered index
-description: இங்கு நாம் non-clustered index பற்றி அறிவோம்
+description: In this post We know about **non-clustered index**
 categories:
   - SQL
 tags:

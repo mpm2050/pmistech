@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0045 UPPER, LOWER
-description: இங்கு நாம் 0045 UPPER, LOWER பற்றி அறிவோம்
+description: In this post We know about **0045 UPPER, LOWER**
 categories:
   - SQL
 tags:

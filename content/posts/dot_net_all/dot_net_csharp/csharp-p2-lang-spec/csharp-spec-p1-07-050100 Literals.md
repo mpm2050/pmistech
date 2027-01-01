@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-050100 Literals
-description: இங்கு நாம் 07-050100 Literals பற்றி அறிவோம்
+description: In this post We know about **07-050100 Literals**
 categories:
   - Dot Net
 tags:

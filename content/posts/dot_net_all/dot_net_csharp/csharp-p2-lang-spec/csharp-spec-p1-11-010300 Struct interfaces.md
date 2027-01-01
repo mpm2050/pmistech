@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-010300 Struct interfaces
-description: இங்கு நாம் 11-010300 Struct interfaces பற்றி அறிவோம்
+description: In this post We know about **11-010300 Struct interfaces**
 categories:
   - Dot Net
 tags:

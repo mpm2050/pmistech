@@ -4,7 +4,7 @@ title: Coding Test IQs
 chapters:
   - Coding Test IQs
 subtitle: Calculate each user lent borrowed with net amount
-description: இங்கு நாம் Calculate each user lent borrowed with net amount பற்றி அறிவோம்
+description: In this post We know about **Calculate each user lent borrowed with net amount**
 categories:
   - Algorithms
 tags:

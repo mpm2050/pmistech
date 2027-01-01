@@ -4,7 +4,7 @@ title: ADO.NET
 chapters:
   - ADO.NET
 subtitle: ADO.NET vs Entity Framework
-description: இங்கு நாம் ADO.NET vs Entity Framework பற்றி அறிவோம்
+description: In this post We know about **ADO.NET vs Entity Framework**
 categories:
   - ADO.NET
 tags:

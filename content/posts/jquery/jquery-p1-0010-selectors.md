@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: JQuery Selectors
-description: இங்கு நாம் JQuery Selectors பற்றி அறிவோம்
+description: In this post We know about **JQuery Selectors**
 categories:
   - இணையம்
 tags:

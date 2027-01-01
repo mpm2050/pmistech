@@ -4,7 +4,7 @@ title: IIS
 chapters:
   - IIS
 subtitle: Load Balancing
-description: இங்கு நாம் Load Balancing பற்றி அறிவோம்
+description: In this post We know about **Load Balancing**
 categories:
   - IIS
 tags:

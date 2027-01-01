@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Employee Management Syatem
-description: இங்கு நாம் Employee Management Syatem பற்றி அறிவோம்
+description: In this post We know about **Employee Management Syatem**
 categories:
   - ASP.Net
 tags:

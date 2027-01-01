@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 18-040000 Pointer conversions
-description: இங்கு நாம் 18-040000 Pointer conversions பற்றி அறிவோம்
+description: In this post We know about **18-040000 Pointer conversions**
 categories:
   - Dot Net
 tags:

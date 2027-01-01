@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-140501 The GetEnumerator method
-description: இங்கு நாம் 10-140501 The GetEnumerator method பற்றி அறிவோம்
+description: In this post We know about **10-140501 The GetEnumerator method**
 categories:
   - Dot Net
 tags:

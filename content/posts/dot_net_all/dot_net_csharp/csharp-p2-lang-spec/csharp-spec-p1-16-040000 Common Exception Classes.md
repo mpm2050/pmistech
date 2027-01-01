@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 16-040000 Common Exception Classes
-description: இங்கு நாம் 16-040000 Common Exception Classes பற்றி அறிவோம்
+description: In this post We know about **16-040000 Common Exception Classes**
 categories:
   - Dot Net
 tags:

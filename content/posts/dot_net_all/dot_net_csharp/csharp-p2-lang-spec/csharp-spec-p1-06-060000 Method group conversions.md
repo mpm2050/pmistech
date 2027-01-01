@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-060000 Method group conversions
-description: இங்கு நாம் 06-060000 Method group conversions பற்றி அறிவோம்
+description: In this post We know about **06-060000 Method group conversions**
 categories:
   - Dot Net
 tags:

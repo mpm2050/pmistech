@@ -4,7 +4,7 @@ title: HUGO
 chapters:
   - Entity Framework
 subtitle: 0001 Hugo
-description: இங்கு நாம் 0001 Hugo பற்றி அறிவோம்
+description: In this post We know about **0001 Hugo**
 categories:
   - Entity Framework
 tags:

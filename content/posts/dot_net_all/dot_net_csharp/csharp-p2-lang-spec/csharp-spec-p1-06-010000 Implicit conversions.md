@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-010000 Implicit conversions
-description: இங்கு நாம் 06-010000 Implicit conversions பற்றி அறிவோம்
+description: In this post We know about **06-010000 Implicit conversions**
 categories:
   - Dot Net
 tags:

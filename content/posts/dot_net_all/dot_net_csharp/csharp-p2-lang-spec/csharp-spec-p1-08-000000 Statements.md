@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-000000 Statements
-description: இங்கு நாம் 08-000000 Statements பற்றி அறிவோம்
+description: In this post We know about **08-000000 Statements**
 categories:
   - Dot Net
 tags:

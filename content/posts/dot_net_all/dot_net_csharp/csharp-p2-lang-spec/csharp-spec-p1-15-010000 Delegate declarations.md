@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 15-010000 Delegate declarations
-description: இங்கு நாம் 15-010000 Delegate declarations பற்றி அறிவோம்
+description: In this post We know about **15-010000 Delegate declarations**
 categories:
   - Dot Net
 tags:

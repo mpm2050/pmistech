@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-010000 Expression classifications
-description: இங்கு நாம் 07-010000 Expression classifications பற்றி அறிவோம்
+description: In this post We know about **07-010000 Expression classifications**
 categories:
   - Dot Net
 tags:

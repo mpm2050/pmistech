@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-020100 Grammar notation
-description: இங்கு நாம் 02-020100 Grammar notation பற்றி அறிவோம்
+description: In this post We know about **02-020100 Grammar notation**
 categories:
   - Dot Net
 tags:

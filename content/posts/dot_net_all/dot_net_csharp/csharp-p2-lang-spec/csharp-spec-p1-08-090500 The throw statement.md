@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-090500 The throw statement
-description: இங்கு நாம் 08-090500 The throw statement பற்றி அறிவோம்
+description: In this post We know about **08-090500 The throw statement**
 categories:
   - Dot Net
 tags:

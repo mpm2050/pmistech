@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-050201 Invariant meaning in blocks
-description: இங்கு நாம் 07-050201 Invariant meaning in blocks பற்றி அறிவோம்
+description: In this post We know about **07-050201 Invariant meaning in blocks**
 categories:
   - Dot Net
 tags:

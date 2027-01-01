@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030700 Static and instance members
-description: இங்கு நாம் 10-030700 Static and instance members பற்றி அறிவோம்
+description: In this post We know about **10-030700 Static and instance members**
 categories:
   - Dot Net
 tags:

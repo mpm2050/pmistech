@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-120000 Static constructors
-description: இங்கு நாம் 10-120000 Static constructors பற்றி அறிவோம்
+description: In this post We know about **10-120000 Static constructors**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-050100 Declared accessibility
-description: இங்கு நாம் 03-050100 Declared accessibility பற்றி அறிவோம்
+description: In this post We know about **03-050100 Declared accessibility**
 categories:
   - Dot Net
 tags:

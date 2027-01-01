@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-100300 Boolean logical operators
-description: இங்கு நாம் 07-100300 Boolean logical operators பற்றி அறிவோம்
+description: In this post We know about **07-100300 Boolean logical operators**
 categories:
   - Dot Net
 tags:

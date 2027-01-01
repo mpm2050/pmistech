@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-020700 User-defined explicit conversions
-description: இங்கு நாம் 06-020700 User-defined explicit conversions பற்றி அறிவோம்
+description: In this post We know about **06-020700 User-defined explicit conversions**
 categories:
   - Dot Net
 tags:

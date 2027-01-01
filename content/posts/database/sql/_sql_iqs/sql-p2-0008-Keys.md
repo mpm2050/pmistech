@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: Keys
-description: இங்கு நாம் Keys பற்றி அறிவோம்
+description: In this post We know about **Keys**
 categories:
   - SQL
 tags:

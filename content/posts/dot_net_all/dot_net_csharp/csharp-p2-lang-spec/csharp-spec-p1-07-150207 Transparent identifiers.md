@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-150207 Transparent identifiers
-description: இங்கு நாம் 07-150207 Transparent identifiers பற்றி அறிவோம்
+description: In this post We know about **07-150207 Transparent identifiers**
 categories:
   - Dot Net
 tags:

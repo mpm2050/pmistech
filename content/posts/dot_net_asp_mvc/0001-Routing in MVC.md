@@ -4,7 +4,7 @@ title: Dot Net ASP.Net MVC
 chapters:
   - ASP.Net MVC
 subtitle: Routing in MVC*
-description: இங்கு நாம் Routing in MVC* பற்றி அறிவோம்
+description: In this post We know about **Routing in MVC***
 categories:
   - ASP.Net MVC
 tags:

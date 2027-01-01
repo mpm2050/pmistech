@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-000000 Variables
-description: இங்கு நாம் 05-000000 Variables பற்றி அறிவோம்
+description: In this post We know about **05-000000 Variables**
 categories:
   - Dot Net
 tags:

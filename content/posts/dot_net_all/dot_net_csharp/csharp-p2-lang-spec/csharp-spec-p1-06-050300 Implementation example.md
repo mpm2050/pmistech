@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-050300 Implementation example
-description: இங்கு நாம் 06-050300 Implementation example பற்றி அறிவோம்
+description: In this post We know about **06-050300 Implementation example**
 categories:
   - Dot Net
 tags:

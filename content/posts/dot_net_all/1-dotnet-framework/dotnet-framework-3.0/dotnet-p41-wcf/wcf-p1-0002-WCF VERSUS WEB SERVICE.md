@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0002 WCF VERSUS WEB SERVICE
-description: இங்கு நாம் 0002 WCF VERSUS WEB SERVICE பற்றி அறிவோம்
+description: In this post We know about **0002 WCF VERSUS WEB SERVICE**
 categories:
   - WCF
 tags:

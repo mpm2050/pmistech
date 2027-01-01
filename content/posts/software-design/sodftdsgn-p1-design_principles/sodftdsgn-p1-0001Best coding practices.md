@@ -4,7 +4,7 @@ title: Software Design
 chapters:
   - Software Design
 subtitle: Best Coding Practices
-description: இங்கு நாம் Best Coding Practices பற்றி அறிவோம்
+description: In this post We know about **Best Coding Practices**
 categories:
   - Software Design
 tags:

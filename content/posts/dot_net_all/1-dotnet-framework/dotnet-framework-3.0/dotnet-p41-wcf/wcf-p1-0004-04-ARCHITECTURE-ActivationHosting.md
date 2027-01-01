@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0004-04 WCF ARCHITECTURE ActivationHosting
-description: இங்கு நாம் 0004-04 WCF ARCHITECTURE ActivationHosting பற்றி அறிவோம்
+description: In this post We know about **0004-04 WCF ARCHITECTURE ActivationHosting**
 categories:
   - WCF
 tags:

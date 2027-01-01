@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 17. WCF EXCEPTION HANDLING
-description: இங்கு நாம் 17. WCF EXCEPTION HANDLING பற்றி அறிவோம்
+description: In this post We know about **17. WCF EXCEPTION HANDLING**
 categories:
   - WCF
 tags:

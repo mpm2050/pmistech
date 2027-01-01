@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: ObjectDataSource
-description: இங்கு நாம் ObjectDataSource பற்றி அறிவோம்
+description: In this post We know about **ObjectDataSource**
 categories:
   - ASP.Net
 tags:

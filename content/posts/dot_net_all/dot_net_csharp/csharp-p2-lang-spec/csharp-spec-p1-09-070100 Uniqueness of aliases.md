@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 09-070100 Uniqueness of aliases
-description: இங்கு நாம் 09-070100 Uniqueness of aliases பற்றி அறிவோம்
+description: In this post We know about **09-070100 Uniqueness of aliases**
 categories:
   - Dot Net
 tags:

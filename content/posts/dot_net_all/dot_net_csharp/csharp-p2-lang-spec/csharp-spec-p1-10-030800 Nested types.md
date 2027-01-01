@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-030800 Nested types
-description: இங்கு நாம் 10-030800 Nested types பற்றி அறிவோம்
+description: In this post We know about **10-030800 Nested types**
 categories:
   - Dot Net
 tags:

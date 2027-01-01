@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Page Directives - இணையப்பக்க வழிகாட்டிகள்
-description: இங்கு நாம் Page Directives - இணையப்பக்க வழிகாட்டிகள் பற்றி அறிவோம்
+description: In this post We know about **Page Directives - இணையப்பக்க வழிகாட்டிகள்**
 categories:
   - ASP.Net
 tags:

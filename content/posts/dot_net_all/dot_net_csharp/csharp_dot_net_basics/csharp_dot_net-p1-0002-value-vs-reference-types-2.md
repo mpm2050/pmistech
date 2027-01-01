@@ -4,7 +4,7 @@ title: Dot Net CSharp
 chapters:
   - CSharp.Net
 subtitle: C# Concepts Value vs Reference Types Part 2
-description: இங்கு நாம் C# Concepts Value vs Reference Types Part 2 பற்றி அறிவோம்
+description: In this post We know about **C# Concepts Value vs Reference Types Part 2**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-150100 Ambiguities in query expressions
-description: இங்கு நாம் 07-150100 Ambiguities in query expressions பற்றி அறிவோம்
+description: In this post We know about **07-150100 Ambiguities in query expressions**
 categories:
   - Dot Net
 tags:

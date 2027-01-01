@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: SqlDataSource
-description: இங்கு நாம் SqlDataSource பற்றி அறிவோம்
+description: In this post We know about **SqlDataSource**
 categories:
   - ASP.Net
 tags:

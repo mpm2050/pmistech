@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-090300 Decimal comparison operators
-description: இங்கு நாம் 07-090300 Decimal comparison operators பற்றி அறிவோம்
+description: In this post We know about **07-090300 Decimal comparison operators**
 categories:
   - Dot Net
 tags:

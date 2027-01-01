@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0036 Select
-description: இங்கு நாம் 0036 Select பற்றி அறிவோம்
+description: In this post We know about **0036 Select**
 categories:
   - SQL
 tags:

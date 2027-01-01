@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0001-02 Fundamental - EndPoint Address
-description: இங்கு நாம் 0001-02 Fundamental - EndPoint Address பற்றி அறிவோம்
+description: In this post We know about **0001-02 Fundamental - EndPoint Address**
 categories:
   - WCF
 tags:

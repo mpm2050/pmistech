@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-100000 The try statement
-description: இங்கு நாம் 08-100000 The try statement பற்றி அறிவோம்
+description: In this post We know about **08-100000 The try statement**
 categories:
   - Dot Net
 tags:

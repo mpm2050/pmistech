@@ -4,7 +4,7 @@ title: Microservices
 chapters:
   - Microservices
 subtitle: MIMQ
-description: இங்கு நாம் MIMQ பற்றி அறிவோம்
+description: In this post We know about **MIMQ**
 categories:
   - Microservices
 tags:

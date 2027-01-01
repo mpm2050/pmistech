@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: '0005. Polymorphism '
-description: இங்கு நாம் 0005. Polymorphism  பற்றி அறிவோம்
+description: In this post We know about **0005. Polymorphism **
 categories:
   - OOPs
 tags:

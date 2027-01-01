@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-011000 Nullable types
-description: இங்கு நாம் 04-011000 Nullable types பற்றி அறிவோம்
+description: In this post We know about **04-011000 Nullable types**
 categories:
   - Dot Net
 tags:

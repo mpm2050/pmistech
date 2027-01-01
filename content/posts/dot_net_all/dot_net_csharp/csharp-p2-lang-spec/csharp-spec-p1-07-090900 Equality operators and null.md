@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-090900 Equality operators and null
-description: இங்கு நாம் 07-090900 Equality operators and null பற்றி அறிவோம்
+description: In this post We know about **07-090900 Equality operators and null**
 categories:
   - Dot Net
 tags:

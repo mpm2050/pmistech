@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-040305 Overloading in generic classes
-description: இங்கு நாம் 07-040305 Overloading in generic classes பற்றி அறிவோம்
+description: In this post We know about **07-040305 Overloading in generic classes**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-030000 Member lookup
-description: இங்கு நாம் 07-030000 Member lookup பற்றி அறிவோம்
+description: In this post We know about **07-030000 Member lookup**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-080200 The do statement
-description: இங்கு நாம் 08-080200 The do statement பற்றி அறிவோம்
+description: In this post We know about **08-080200 The do statement**
 categories:
   - Dot Net
 tags:

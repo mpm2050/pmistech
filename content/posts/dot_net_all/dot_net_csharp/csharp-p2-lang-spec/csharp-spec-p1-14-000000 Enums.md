@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 14-000000 Enums
-description: இங்கு நாம் 14-000000 Enums பற்றி அறிவோம்
+description: In this post We know about **14-000000 Enums**
 categories:
   - Dot Net
 tags:

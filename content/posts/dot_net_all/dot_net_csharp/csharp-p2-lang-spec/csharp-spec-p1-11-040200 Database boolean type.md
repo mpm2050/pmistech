@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 11-040200 Database boolean type
-description: இங்கு நாம் 11-040200 Database boolean type பற்றி அறிவோம்
+description: In this post We know about **11-040200 Database boolean type**
 categories:
   - Dot Net
 tags:

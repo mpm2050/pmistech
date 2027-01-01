@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-070101 Hiding through nesting
-description: இங்கு நாம் 03-070101 Hiding through nesting பற்றி அறிவோம்
+description: In this post We know about **03-070101 Hiding through nesting**
 categories:
   - Dot Net
 tags:

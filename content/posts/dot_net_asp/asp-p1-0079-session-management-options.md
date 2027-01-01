@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Session management options
-description: இங்கு நாம் Session management options பற்றி அறிவோம்
+description: In this post We know about **Session management options**
 categories:
   - ASP.Net
 tags:

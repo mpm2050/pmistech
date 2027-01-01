@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-140300 Yield type
-description: இங்கு நாம் 10-140300 Yield type பற்றி அறிவோம்
+description: In this post We know about **10-140300 Yield type**
 categories:
   - Dot Net
 tags:

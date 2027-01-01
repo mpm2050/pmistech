@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-030302 Block statements checked and unchecked statements
-description: இங்கு நாம் 05-030302 Block statements checked and unchecked statements பற்றி அறிவோம்
+description: In this post We know about **05-030302 Block statements checked and unchecked statements**
 categories:
   - Dot Net
 tags:

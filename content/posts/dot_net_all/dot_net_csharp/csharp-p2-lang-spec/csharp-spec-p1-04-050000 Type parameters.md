@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 04-050000 Type parameters
-description: இங்கு நாம் 04-050000 Type parameters பற்றி அறிவோம்
+description: In this post We know about **04-050000 Type parameters**
 categories:
   - Dot Net
 tags:

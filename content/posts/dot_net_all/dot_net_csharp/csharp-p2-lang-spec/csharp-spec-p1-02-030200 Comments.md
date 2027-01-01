@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-030200 Comments
-description: இங்கு நாம் 02-030200 Comments பற்றி அறிவோம்
+description: In this post We know about **02-030200 Comments**
 categories:
   - Dot Net
 tags:

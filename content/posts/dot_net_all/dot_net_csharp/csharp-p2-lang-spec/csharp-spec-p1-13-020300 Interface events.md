@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 13-020300 Interface events
-description: இங்கு நாம் 13-020300 Interface events பற்றி அறிவோம்
+description: In this post We know about **13-020300 Interface events**
 categories:
   - Dot Net
 tags:

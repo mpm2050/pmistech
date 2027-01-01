@@ -4,7 +4,7 @@ title: SQL BASICS
 chapters:
   - SQL BASICS
 subtitle: 0043 Union
-description: இங்கு நாம் 0043 Union பற்றி அறிவோம்
+description: In this post We know about **0043 Union**
 categories:
   - SQL
 tags:

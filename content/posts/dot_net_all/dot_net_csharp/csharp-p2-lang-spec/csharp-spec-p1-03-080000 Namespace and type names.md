@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-080000 Namespace and type names
-description: இங்கு நாம் 03-080000 Namespace and type names பற்றி அறிவோம்
+description: In this post We know about **03-080000 Namespace and type names**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-150205 Select clauses
-description: இங்கு நாம் 07-150205 Select clauses பற்றி அறிவோம்
+description: In this post We know about **07-150205 Select clauses**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: State Management Introductions
-description: இங்கு நாம் State Management Introductions பற்றி அறிவோம்
+description: In this post We know about **State Management Introductions**
 categories:
   - ASP.Net
 tags:

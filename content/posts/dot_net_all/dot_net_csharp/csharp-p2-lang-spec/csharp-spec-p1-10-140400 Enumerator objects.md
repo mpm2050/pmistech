@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-140400 Enumerator objects
-description: இங்கு நாம் 10-140400 Enumerator objects பற்றி அறிவோம்
+description: In this post We know about **10-140400 Enumerator objects**
 categories:
   - Dot Net
 tags:

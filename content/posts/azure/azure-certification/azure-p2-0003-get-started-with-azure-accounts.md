@@ -4,7 +4,7 @@ title: Azure 2
 chapters:
   - Azure 2
 subtitle: Azure account
-description: இங்கு நாம் Azure account பற்றி அறிவோம்
+description: In this post We know about **Azure account**
 categories:
   - AZURE
 tags:

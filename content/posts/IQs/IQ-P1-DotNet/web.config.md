@@ -4,7 +4,7 @@ title: Interview Questions
 chapters:
   - Interview Questions
 subtitle: Interview Questions
-description: இங்கு நாம் Interview Questions பற்றி அறிவோம்
+description: In this post We know about **Interview Questions**
 categories:
   - Dot Net
 tags:

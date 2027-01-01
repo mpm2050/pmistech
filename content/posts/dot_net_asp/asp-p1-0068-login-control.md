@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Login control
-description: இங்கு நாம் Login control பற்றி அறிவோம்
+description: In this post We know about **Login control**
 categories:
   - ASP.Net
 tags:

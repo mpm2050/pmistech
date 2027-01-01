@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 06-050000 Anonymous function conversions
-description: இங்கு நாம் 06-050000 Anonymous function conversions பற்றி அறிவோம்
+description: In this post We know about **06-050000 Anonymous function conversions**
 categories:
   - Dot Net
 tags:

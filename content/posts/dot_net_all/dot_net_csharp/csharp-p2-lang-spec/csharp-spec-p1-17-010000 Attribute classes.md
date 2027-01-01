@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-010000 Attribute classes
-description: இங்கு நாம் 17-010000 Attribute classes பற்றி அறிவோம்
+description: In this post We know about **17-010000 Attribute classes**
 categories:
   - Dot Net
 tags:

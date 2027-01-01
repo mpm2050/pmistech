@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 07-050600 Element access
-description: இங்கு நாம் 07-050600 Element access பற்றி அறிவோம்
+description: In this post We know about **07-050600 Element access**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 17-010300 Attribute parameter types
-description: இங்கு நாம் 17-010300 Attribute parameter types பற்றி அறிவோம்
+description: In this post We know about **17-010300 Attribute parameter types**
 categories:
   - Dot Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 09-070000 Namespace alias qualifiers
-description: இங்கு நாம் 09-070000 Namespace alias qualifiers பற்றி அறிவோம்
+description: In this post We know about **09-070000 Namespace alias qualifiers**
 categories:
   - Dot Net
 tags:

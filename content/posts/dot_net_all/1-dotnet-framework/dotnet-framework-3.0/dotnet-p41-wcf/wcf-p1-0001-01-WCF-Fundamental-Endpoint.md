@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0001-01 Fundamental Of WCF - EndPoint
-description: இங்கு நாம் 0001-01 Fundamental Of WCF - EndPoint பற்றி அறிவோம்
+description: In this post We know about **0001-01 Fundamental Of WCF - EndPoint**
 categories:
   - WCF
 tags:

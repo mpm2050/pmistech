@@ -4,7 +4,7 @@ title: AZURE
 chapters:
   - AZURE
 subtitle: Azure Functions
-description: இங்கு நாம் Azure Functions பற்றி அறிவோம்
+description: In this post We know about **Azure Functions**
 categories:
   - AZURE
 tags:

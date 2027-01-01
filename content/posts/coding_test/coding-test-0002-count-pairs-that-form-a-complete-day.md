@@ -4,7 +4,7 @@ title: Coding Test IQs
 chapters:
   - Coding Test IQs
 subtitle: 0002 Count Pairs That Form a Complete Day
-description: இங்கு நாம் 0002 Count Pairs That Form a Complete Day பற்றி அறிவோம்
+description: In this post We know about **0002 Count Pairs That Form a Complete Day**
 categories:
   - Algorithms
 tags:

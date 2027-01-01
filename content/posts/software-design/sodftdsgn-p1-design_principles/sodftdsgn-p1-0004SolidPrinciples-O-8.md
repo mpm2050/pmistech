@@ -4,7 +4,7 @@ title: Software Design
 chapters:
   - Software Design
 subtitle: SOLID principles - O Means
-description: இங்கு நாம் SOLID principles - O Means பற்றி அறிவோம்
+description: In this post We know about **SOLID principles - O Means**
 categories:
   - Software Design
 tags:

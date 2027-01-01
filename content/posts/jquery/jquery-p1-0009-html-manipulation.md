@@ -4,7 +4,7 @@ title: jQuery
 chapters:
   - jQuery
 subtitle: jQuery HTML Manipulation
-description: இங்கு நாம் jQuery HTML Manipulation பற்றி அறிவோம்
+description: In this post We know about **jQuery HTML Manipulation**
 categories:
   - இணையம்
 tags:

@@ -4,7 +4,7 @@ title: Software Design
 chapters:
   - Software Design
 subtitle: Design Patterns vs. Design Principles
-description: இங்கு நாம் Design Patterns vs. Design Principles பற்றி அறிவோம்
+description: In this post We know about **Design Patterns vs. Design Principles**
 categories:
   - Software Design
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 15-030000 Delegate instantiation
-description: இங்கு நாம் 15-030000 Delegate instantiation பற்றி அறிவோம்
+description: In this post We know about **15-030000 Delegate instantiation**
 categories:
   - Dot Net
 tags:

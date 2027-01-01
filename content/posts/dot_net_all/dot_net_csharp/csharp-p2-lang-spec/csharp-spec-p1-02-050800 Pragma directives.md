@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 02-050800 Pragma directives
-description: இங்கு நாம் 02-050800 Pragma directives பற்றி அறிவோம்
+description: In this post We know about **02-050800 Pragma directives**
 categories:
   - Dot Net
 tags:

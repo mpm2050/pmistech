@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 10-010400 Class base specification
-description: இங்கு நாம் 10-010400 Class base specification பற்றி அறிவோம்
+description: In this post We know about **10-010400 Class base specification**
 categories:
   - Dot Net
 tags:

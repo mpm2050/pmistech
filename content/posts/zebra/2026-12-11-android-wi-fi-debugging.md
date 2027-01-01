@@ -4,7 +4,7 @@ title: Android
 chapters:
   - Android
 subtitle: '1. Android Wi-Fi Debugging with ADB and Xamarin Visual Studio '
-description: இங்கு நாம் 1. Android Wi-Fi Debugging with ADB and Xamarin Visual Studio  பற்றி அறிவோம்
+description: In this post We know about **1. Android Wi-Fi Debugging with ADB and Xamarin Visual Studio **
 categories:
   - Android
 tags:

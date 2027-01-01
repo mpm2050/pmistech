@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - WCF
 subtitle: 0005 CREATING WCF SERVICE
-description: இங்கு நாம் 0005 CREATING WCF SERVICE பற்றி அறிவோம்
+description: In this post We know about **0005 CREATING WCF SERVICE**
 categories:
   - WCF
 tags:

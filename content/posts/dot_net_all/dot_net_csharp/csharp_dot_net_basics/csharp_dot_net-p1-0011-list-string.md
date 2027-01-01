@@ -4,7 +4,7 @@ title: CSharp
 chapters:
   - CSharp
 subtitle: Convert a list to a string in C#
-description: இங்கு நாம் Convert a list to a string in C# பற்றி அறிவோம்
+description: In this post We know about **Convert a list to a string in C#**
 categories:
   - Pictures
 tags:

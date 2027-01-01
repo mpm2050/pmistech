@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 05-030303 Expression statements
-description: இங்கு நாம் 05-030303 Expression statements பற்றி அறிவோம்
+description: In this post We know about **05-030303 Expression statements**
 categories:
   - Dot Net
 tags:

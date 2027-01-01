@@ -4,7 +4,7 @@ title: Dot Net ASP.Net
 chapters:
   - ASP.Net
 subtitle: Authentication and authorization
-description: இங்கு நாம் Authentication and authorization பற்றி அறிவோம்
+description: In this post We know about **Authentication and authorization**
 categories:
   - ASP.Net
 tags:

@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 08-070000 Selection statements
-description: இங்கு நாம் 08-070000 Selection statements பற்றி அறிவோம்
+description: In this post We know about **08-070000 Selection statements**
 categories:
   - Dot Net
 tags:

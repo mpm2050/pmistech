@@ -4,7 +4,7 @@ title: Dot Net ASP.Net MVC
 chapters:
   - ASP.Net MVC
 subtitle: Security Controls in ASP.NET
-description: இங்கு நாம் Security Controls in ASP.NET பற்றி அறிவோம்
+description: In this post We know about **Security Controls in ASP.NET**
 categories:
   - ASP.Net MVC
 tags:

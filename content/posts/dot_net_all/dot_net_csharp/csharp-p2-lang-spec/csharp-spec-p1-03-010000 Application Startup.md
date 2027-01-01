@@ -4,7 +4,7 @@ title: CSharp Specification
 chapters:
   - CSharp Specification
 subtitle: 03-010000 Application Startup
-description: இங்கு நாம் 03-010000 Application Startup பற்றி அறிவோம்
+description: In this post We know about **03-010000 Application Startup**
 categories:
   - Dot Net
 tags:

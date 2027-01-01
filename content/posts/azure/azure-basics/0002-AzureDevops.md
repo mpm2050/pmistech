@@ -4,7 +4,7 @@ title: AZURE
 chapters:
   - AZURE
 subtitle: Azure DevOps
-description: இங்கு நாம் Azure DevOps பற்றி அறிவோம்
+description: In this post We know about **Azure DevOps**
 categories:
   - AZURE
 tags:

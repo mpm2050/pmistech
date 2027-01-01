@@ -4,7 +4,7 @@ title: SQL Practical
 chapters:
   - SQL Practical
 subtitle: SQL Using Joins find out who don't have any orders
-description: இங்கு நாம் SQL Using Joins find out who don't have any orders பற்றி அறிவோம்
+description: In this post We know about **SQL Using Joins find out who don't have any orders**
 categories:
   - SQL
 tags:

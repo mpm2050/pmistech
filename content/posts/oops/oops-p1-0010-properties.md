@@ -4,7 +4,7 @@ title: OOPS
 chapters:
   - OOPS
 subtitle: 0010. Properties
-description: இங்கு நாம் 0010. Properties பற்றி அறிவோம்
+description: In this post We know about **0010. Properties**
 categories:
   - OOPs
 tags:
