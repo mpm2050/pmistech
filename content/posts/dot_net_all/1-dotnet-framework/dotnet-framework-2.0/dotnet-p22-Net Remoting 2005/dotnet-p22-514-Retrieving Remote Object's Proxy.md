@@ -4,7 +4,7 @@ title: Dot NET
 chapters:
   - 22 Remoting 2005
 subtitle: "514: Retrieving Remote Object's Proxy"
-description: "இங்கு நாம் 514: Retrieving Remote Object's Proxy**"
+description: "In this post we learn about  514: Retrieving Remote Object's Proxy**"
 categories:
   - Dot Net
 tags:
