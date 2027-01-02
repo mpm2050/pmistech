@@ -10,7 +10,6 @@ categories:
 tags:
   - cSharp net
   - delegates
-  - ஒப்படைவி
 companies: []
 date: 2014-04-09 18:00:00
 lastmod: 2014-04-09 18:00:00

@@ -8,9 +8,8 @@ description: In this post We know about **Anonymous Method in C#**
 categories:
   - Dot Net
 tags:
-  - c
-  - net
-  - excel
+  - Anonymous
+  - Delegates
 companies: []
 date: 2014-04-24 06:00:00
 lastmod: 2014-04-24 06:00:00
