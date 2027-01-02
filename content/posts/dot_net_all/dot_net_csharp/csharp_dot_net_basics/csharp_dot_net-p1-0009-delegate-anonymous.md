@@ -16,10 +16,10 @@ date: 2014-04-24 06:00:00
 lastmod: 2014-04-24 06:00:00
 bannerinline: ''
 fmContentType: ThingBig_Content_TypeV2
-draft: true
+seemorepages:
+    - csharp_dot_net-p1-0005
+draft: false
 ---
-
-
 
 **Anonymous Method in C#**
 
@@ -29,7 +29,7 @@ argument.
 
 **Example**
 
-Without anonymous method:
+### Without anonymous method:
 
 **Syntax**
 
@@ -49,120 +49,72 @@ delegate(parameters)
 
 **Output:**
 ```plain
+Hello
+```
+
+### With anonymous method:
+
+**Syntax**
+
+```plain
+delegate void DelegateName();
+DelegateName objDelegateName = delegate () { 
+  //DelegateName Body
+};
 
 ```
 
-With anonymous method:
+{{<github-code
+    repo="mpm2050/pmistech-samplecodes"
+    branch="main"
+    file="csharp_dot_net/csharp_dot_net-p1-0009-v2/Program.cs"
+    lang="csharp"
+>}}
 
-C#
-
-delegate
-void Display();
-
-class
-Program
-
-{
-
-static void
-Main()
-
-{
-
-Display d =
-delegate ()
-
-{
-
-Console.WriteLine("Hello");
-
-};
-
-d();
-
-}
-
-}
+**Output:**
+```plain
+Hello, World!
+```
 
 **With Parameters**
 
-C#
+**Syntax**
 
-delegate
-void Add(int a, int b);
 
-Add add =
-delegate (int x, int y)
-
-{
-
-Console.WriteLine(x
-
-+ y);
-
+```plain
+DelegateName objDelegateName = 
+delegate (type1 param1, .. typen paramn) { 
+  //DelegateName Body
 };
 
-add(10, 20);
-
-**Anonymous Method vs Lambda Expression**
-
-Anonymous
-Method:
-
-C#
-
-Func<int,
-int> square = delegate (int x)
-
-{
-
-return x *
-x;
-
+DelegateName objDelegateNameUsingLambdaExpression = 
+(type1 param1, .. typen paramn) => { // => means delegate operator; no need to define after =
+  //DelegateName Body
 };
+```
 
-Equivalent
-Lambda:
+{{<github-code
+    repo="mpm2050/pmistech-samplecodes"
+    branch="main"
+    file="DotNetCSharp//Program.cs"
+    lang="csharp"
+>}}
 
-C#
+**Output:**
+```plain
+Hello, World!
+Addition 2 + 5 = 7
+Subtraction 5 - 2 = 3
+Subtraction 5 - 2 = 3
+```
 
-Func<int,
-int> square = x => x * x;
-
-**Why use Lambda instead nowadays?**
-
-Lambda
-expressions are:
-
-- Shorter
-- Easier to read
-- More commonly used in LINQ
-
-Example:
-
-C#
-
-var
-evenNumbers = numbers.Where(x => x % 2 == 0);
-
-instead of:
-
-C#
-
-var
-evenNumbers = numbers.Where(delegate(int x)
-
-{
-
-return x % 2
-== 0;
-
-});
 
 **Simple Interview Answer**
 
-An anonymous
-method is a method without a name that can be assigned to a delegate. It was
-introduced to avoid creating separate methods for small delegate
-implementations. Today, lambda expressions are generally preferred because they
-are more concise and readable.
+- An anonymousmethod is a method without a name that can be assigned to a delegate. 
+- It was introduced to avoid creating separate methods for small delegate implementations. 
+- Today, lambda expressions are generally preferred because they are more concise and readable.
+
+
+[See more](../csharp_dot_net-p1-0005)
+
